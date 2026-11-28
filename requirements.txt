@@ -1,0 +1,13 @@
+# Python 3.10+ ; Java 17 hoặc 21 (bắt buộc cho Spark)
+pyspark==4.0.1
+pandas>=2.2
+pyarrow>=16
+numpy>=1.26
+requests>=2.31
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+streamlit>=1.38
+scikit-learn>=1.4
+jupyter>=1.0
+pillow>=10

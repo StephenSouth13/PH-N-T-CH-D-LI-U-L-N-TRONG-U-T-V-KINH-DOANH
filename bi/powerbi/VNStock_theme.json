@@ -1,0 +1,29 @@
+{
+  "name": "VN Stock Big Data – UEH",
+  "dataColors": ["#0B3D91", "#0E9F9A", "#F28C28", "#D7263D", "#6C5CE7", "#8A8F98", "#2D3436", "#00B894", "#FDCB6E", "#E17055"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2D3D",
+  "tableAccent": "#0B3D91",
+  "good": "#0E9F9A",
+  "neutral": "#F28C28",
+  "bad": "#D7263D",
+  "maximum": "#0E9F9A",
+  "center": "#FFFFFF",
+  "minimum": "#D7263D",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0B3D91"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2D3D"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#1F2D3D"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#0B3D91"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "border": [{"show": true, "color": {"solid": {"color": "#E3E8F0"}}, "radius": 8}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}}],
+      "dropShadow": [{"show": false}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F4F7FB"}}, "transparency": 0}]}},
+    "card": {"*": {"labels": [{"color": {"solid": {"color": "#0B3D91"}}, "fontSize": 26}], "categoryLabels": [{"show": true, "fontSize": 10}]}},
+    "slicer": {"*": {"header": [{"fontColor": {"solid": {"color": "#0B3D91"}}}]}}
+  }
+}

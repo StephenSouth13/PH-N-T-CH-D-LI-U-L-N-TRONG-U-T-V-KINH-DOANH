@@ -1,0 +1,42 @@
+// ======================= DAX MEASURES – VN Stock Big Data =======================
+// Tạo bảng rỗng _Measures (Enter data) rồi thêm các measure dưới đây.
+// ---- Thị trường (fact_market_daily) ----
+VNIndex Last = CALCULATE ( LASTNONBLANKVALUE ( fact_market_daily[date], MAX ( fact_market_daily[VNINDEX] ) ) )
+VNIndex First = CALCULATE ( FIRSTNONBLANKVALUE ( fact_market_daily[date], MAX ( fact_market_daily[VNINDEX] ) ) )
+VNIndex Return % = DIVIDE ( [VNIndex Last], [VNIndex First] ) - 1
+VNIndex CAGR % =
+VAR d0 = CALCULATE ( MIN ( fact_market_daily[date] ), NOT ISBLANK ( fact_market_daily[VNINDEX] ) )
+VAR d1 = CALCULATE ( MAX ( fact_market_daily[date] ), NOT ISBLANK ( fact_market_daily[VNINDEX] ) )
+RETURN POWER ( DIVIDE ( [VNIndex Last], [VNIndex First] ), DIVIDE ( 365.25, d1 - d0 ) ) - 1
+VNIndex Max Drawdown % = MIN ( fact_market_daily[vnindex_dd] )
+Avg Daily Value (bn VND) = AVERAGE ( fact_market_daily[value_bn] )
+Total Value (bn VND) = SUM ( fact_market_daily[value_bn] )
+Breadth % Up = AVERAGE ( fact_market_daily[pct_up] )
+% Above MA200 = AVERAGE ( fact_market_daily[pct_above_ma200] )
+// ---- Ngành (kpi_sector, sector_year, fact_sector_daily) ----
+Sector CAGR % = AVERAGE ( kpi_sector[cagr] )
+Sector Vol % = AVERAGE ( kpi_sector[ann_vol] )
+Sector Sharpe = AVERAGE ( kpi_sector[sharpe] )
+Sector MaxDD % = AVERAGE ( kpi_sector[max_drawdown] )
+Best Sector (Sharpe) = CALCULATE ( FIRSTNONBLANK ( kpi_sector[sector_vi], 1 ), TOPN ( 1, kpi_sector, kpi_sector[sharpe], DESC ) )
+Sector Year Return % = AVERAGE ( sector_year[ret] )
+Sector Index = AVERAGE ( fact_sector_daily[idx_ew] )
+// ---- Cổ phiếu (fact_ticker_month + dim_ticker) ----
+Tickers = DISTINCTCOUNT ( fact_ticker_month[ticker] )
+Avg Monthly Return % = AVERAGE ( fact_ticker_month[m_ret] )
+Compounded Return % = PRODUCTX ( VALUES ( fact_ticker_month[ym] ), 1 + CALCULATE ( AVERAGE ( fact_ticker_month[m_ret] ) ) ) - 1
+Value Traded (bn VND) = SUM ( fact_ticker_month[m_value_bn] )
+Avg ADTV (bn VND) = AVERAGE ( fact_ticker_month[m_adtv_bn] )
+Liquidity Share % = DIVIDE ( [Value Traded (bn VND)], CALCULATE ( [Value Traded (bn VND)], ALL ( dim_ticker ) ) )
+Avg Volatility % = AVERAGE ( fact_ticker_month[vol20] )
+Avg Beta = AVERAGE ( fact_ticker_month[beta250] )
+// ---- Chiến lược (fact_strategy_monthly) ----
+Strategy Equity = LASTNONBLANKVALUE ( fact_strategy_monthly[period_date], MAX ( fact_strategy_monthly[equity] ) )
+Strategy CAGR % =
+VAR n = COUNTROWS ( fact_strategy_monthly )
+VAR g = PRODUCTX ( fact_strategy_monthly, 1 + fact_strategy_monthly[net_ret] )
+RETURN IF ( n > 0, POWER ( g, DIVIDE ( 12, n ) ) - 1 )
+Strategy Vol % = STDEV.S ( fact_strategy_monthly[net_ret] ) * SQRT ( 12 )
+Strategy Sharpe = DIVIDE ( [Strategy CAGR %] - 0.03, [Strategy Vol %] )
+Strategy MaxDD % = MIN ( fact_strategy_monthly[drawdown] )
+Avg Turnover % = AVERAGE ( fact_strategy_monthly[turnover] )

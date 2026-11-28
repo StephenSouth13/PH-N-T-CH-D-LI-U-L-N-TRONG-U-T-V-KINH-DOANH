@@ -1,0 +1,86 @@
+{
+  "bronze_rows": 1739930,
+  "bronze_tickers": 711,
+  "bronze_files": 711,
+  "null_counts": {
+    "ticker": 0,
+    "date": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "volume": 0
+  },
+  "duplicate_keys": 687,
+  "rule_violations": {
+    "close_le_0": 0,
+    "high_lt_low": 1,
+    "close_outside_range": 1642,
+    "neg_volume": 0,
+    "zero_volume": 191719,
+    "min_date": "2015-01-05",
+    "max_date": "2026-11-27"
+  },
+  "rows_not_in_trading_calendar": 0,
+  "off_calendar_examples": [],
+  "outlier_returns": 7239,
+  "outlier_examples": [
+    {
+      "ticker": "PRC",
+      "date": "2023-03-29",
+      "ret": 1.1066
+    },
+    {
+      "ticker": "BPC",
+      "date": "2021-07-14",
+      "ret": 0.8784
+    },
+    {
+      "ticker": "PTX",
+      "date": "2021-10-25",
+      "ret": 0.6667
+    },
+    {
+      "ticker": "CCR",
+      "date": "2017-08-30",
+      "ret": 0.6663
+    },
+    {
+      "ticker": "PRC",
+      "date": "2023-03-30",
+      "ret": -0.5438
+    },
+    {
+      "ticker": "SGR",
+      "date": "2017-06-26",
+      "ret": -0.5154
+    },
+    {
+      "ticker": "D2D",
+      "date": "2016-05-19",
+      "ret": 0.5
+    },
+    {
+      "ticker": "PTX",
+      "date": "2020-07-27",
+      "ret": -0.4545
+    }
+  ],
+  "missing_sessions": {
+    "missing": 138633,
+    "expected": 1877876,
+    "pct": 7.382
+  },
+  "cross_source_vn30": {
+    "n": 74124,
+    "mape": 0.00286,
+    "median": 0.00024,
+    "match_0_5pct": 0.92418,
+    "volume_exact": 0.94856
+  },
+  "silver_rows": 1739243,
+  "silver_tickers": 711,
+  "removed_rows": 687,
+  "trading_sessions": 2971,
+  "vnindex_missing_sessions": 35
+}

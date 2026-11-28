@@ -1,0 +1,712 @@
+ticker,short_name,company_name,exchange,icb_code2,sector_vi,sector_en,is_vn30
+ABS,DV Nông nghiệp Bình Thuận,Công ty Cổ phần Dịch vụ Nông nghiệp Bình Thuận,HSX,1300,Hoá chất,Chemicals,false
+ADC,Mĩ thuật và Truyền thông,Công ty Cổ phần Mĩ thuật và Truyền thông,HNX,5500,Truyền thông,Media,false
+ASM,Tập đoàn Sao Mai,Công ty Cổ phần Tập đoàn Sao Mai,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+ASP,Dầu khí An Pha,Công ty Cổ phần Tập đoàn Dầu khí An Pha,HSX,7500,Tiện ích,Utilities,false
+BBS,Bao bì Xi măng Bút Sơn,Công ty Cổ phần VICEM Bao bì Bút Sơn,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CCR,Cảng Cam Ranh,Công ty Cổ phần Cảng Cam Ranh,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DBT,Dược phẩm Bến Tre,Công ty Cổ phần Dược phẩm Bến Tre,HSX,4500,Y tế,Health Care,false
+DNP,DNP Holding,Công ty Cổ phần DNP Holding,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DVP,ĐT và PT Cảng Đình Vũ,Công ty Cổ phần Đầu tư và Phát triển Cảng Đình Vũ,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DXS,Dịch vụ BĐS Đất Xanh,Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh,HSX,8600,Bất động sản,Real Estate,false
+FIT,Tập đoàn F.I.T,Công ty Cổ phần Tập đoàn F.I.T,HSX,4500,Y tế,Health Care,false
+GMA,G-Automobile,Công ty Cổ phần G-Automobile,HNX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+KSV,Khoáng sản TKV,Tổng Công ty Khoáng sản TKV - Công ty Cổ phần,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+L10,LILAMA 10,Công ty Cổ phần Lilama 10,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+LDG,Đầu tư LDG,Công ty Cổ phần Đầu tư LDG,HSX,8600,Bất động sản,Real Estate,false
+MBS,Chứng khoán MB,Công ty Cổ phần Chứng khoán MB,HNX,8700,Dịch vụ tài chính,Financial Services,false
+NDX,Phát triển Nhà Đà Nẵng,Công ty Cổ phần Xây lắp Phát triển Nhà Đà Nẵng,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NHT,Sản xuất và Thương mại Nam Hoa,Công ty Cổ phần Sản xuất và Thương mại Nam Hoa,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+NTL,Đô thị Từ Liêm,Công ty Cổ phần Phát triển Đô thị Từ Liêm,HSX,8600,Bất động sản,Real Estate,false
+OCB,Ngân hàng Phương Đông,Ngân hàng Thương mại Cổ phần Phương Đông,HSX,8300,Ngân hàng,Banks,false
+PDR,BĐS Phát Đạt,Công ty Cổ phần Phát triển Bất động sản Phát Đạt,HSX,8600,Bất động sản,Real Estate,false
+PGT,PGT Holdings,Công ty Cổ phần PGT Holdings,HNX,5700,Du lịch & Giải trí,Travel & Leisure,false
+PHC,Xây dựng Phục Hưng Holdings,Công ty Cổ phần Xây dựng Phục Hưng Holdings,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PMP,Bao bì Đạm Phú Mỹ,Công ty Cổ phần Bao bì Đạm Phú Mỹ,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PTL,Victory Group,Công ty Cổ phần Victory Group,HSX,8600,Bất động sản,Real Estate,false
+PVC,Hóa chất và Dịch vụ Dầu khí,Tổng Công ty Hóa chất và Dịch vụ Dầu khí - Công ty Cổ phần,HNX,0500,Dầu khí,Oil & Gas,false
+SAF,Thực Phẩm SAFOCO,Công ty Cổ phần Lương thực Thực phẩm SAFOCO,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+SHE,PT Năng Lượng Sơn Hà,Công ty Cổ phần Phát triển Năng Lượng Sơn Hà,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+SHI,Quốc tế Sơn Hà,Công ty Cổ phần Quốc tế Sơn Hà,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+TCR,Gốm sứ TAICERA,Công ty Cổ phần Công nghiệp Gốm sứ TAICERA,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TCT,Cáp treo Tây Ninh,Công ty Cổ phần Cáp treo Núi Bà Tây Ninh,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+TIG,Tập đoàn Đầu tư Thăng Long,Công ty Cổ phần Tập đoàn Đầu tư Thăng Long,HNX,8600,Bất động sản,Real Estate,false
+VBB,VietBank,Ngân hàng Thương mại Cổ phần Việt Nam Thương Tín,HSX,8300,Ngân hàng,Banks,false
+VGP,Cảng Rau Quả,Công ty Cổ phần Cảng Rau Quả,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VIC,VinGroup,Tập đoàn Vingroup - Công ty CP,HSX,8600,Bất động sản,Real Estate,true
+VID,Viễn Đông,Công ty Cổ phần Đầu tư Phát triển Thương mại Viễn Đông,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+VIX,Chứng khoán VIX,Công ty Cổ phần Chứng khoán VIX,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VRC,Bất động sản và Đầu tư VRC,Công ty Cổ phần Bất động sản và Đầu tư VRC,HSX,8600,Bất động sản,Real Estate,false
+AAT,Tập đoàn Tiên Sơn Thanh Hóa,Công ty Cổ phần Tập đoàn Tiên Sơn Thanh Hóa,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+ABR,Đầu tư Nhãn Hiệu Việt,Công ty Cổ phần Đầu tư Nhãn Hiệu Việt,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+ADP,Sơn Á Đông,Công ty Cổ phần Sơn Á Đông,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BRC,Cao su Bến Thành,Công ty Cổ phần Cao su Bến Thành,HSX,1300,Hoá chất,Chemicals,false
+BWE,Nước - Môi trường Bình Dương,Công ty Cổ phần - Tổng công ty Nước - Môi trường Bình Dương,HSX,7500,Tiện ích,Utilities,false
+CKG,Tập đoàn CIC,Công ty Cổ phần Tập đoàn CIC,HSX,8600,Bất động sản,Real Estate,false
+DLG,Đức Long Gia Lai,Công ty Cổ phần Tập đoàn Đức Long Gia Lai,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DS3,Quản lý Đường sông số 3,Công ty Cổ phần DS3,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DXG,Bluemarq Group,Công ty Cổ phần Bluemarq Group,HSX,8600,Bất động sản,Real Estate,false
+FCM,Bê tông Phan Vũ Hà Nam,Công ty Cổ phần Bê tông Phan Vũ Hà Nam,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+GDT,Gỗ Đức Thành,Công ty Cổ phần Chế biến Gỗ Đức Thành,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+GMD,Tập đoàn Gemadept,Công ty Cổ phần Tập đoàn Gemadept,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+GMX,Gạch ngói Mỹ Xuân,Công ty Cổ phần Gạch ngói Gốm xây dựng Mỹ Xuân,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+GVR,Tập đoàn CN Cao su VN,Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần,HSX,1300,Hoá chất,Chemicals,true
+HTV,Logistics Vicem,Công ty Cổ phần Logistics Vicem,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+IMP,Dược phẩm Imexpharm,Công ty Cổ phần Dược phẩm Imexpharm,HSX,4500,Y tế,Health Care,false
+JVC,ĐT&PT Y tế Việt Nhật,Công ty Cổ phần Đầu tư và Phát triển Y tế Việt Nhật,HSX,4500,Y tế,Health Care,false
+KST,KASATI,Công ty Cổ phần KASATI,HNX,9500,Công nghệ thông tin,Technology,false
+LDP,Dược Lâm Đồng - Ladophar,Công ty Cổ phần Dược Lâm Đồng - Ladophar,HNX,4500,Y tế,Health Care,false
+MBB,MBBank,Ngân hàng Thương mại Cổ phần Quân đội,HSX,8300,Ngân hàng,Banks,true
+NBB,577 CORP,Công ty Cổ phần Đầu tư Năm Bảy Bảy,HSX,8600,Bất động sản,Real Estate,false
+NHA,PT Nhà và Đô thị Nam HN,Tổng Công ty Đầu tư Phát triển Nhà và Đô thị Nam Hà Nội,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NSH,Nhôm Sông Hồng,Công ty Cổ phần Tập đoàn Nhôm Sông Hồng Shalumi,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+PJT,Vận tải thủy PETROLIMEX,Công ty Cổ phần Vận tải Xăng dầu đường thủy Petrolimex,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+POT,Thiết bị Bưu điện Postef,Công ty Cổ phần Thiết bị Bưu điện,HNX,9500,Công nghệ thông tin,Technology,false
+PTD,Thiết kế-XD-TM Phúc Thịnh,Công ty Cổ phần Thiết kế - Xây dựng - Thương mại Phúc Thịnh,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PTX,VT Petrolimex Nghệ Tĩnh,Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Nghệ Tĩnh,HNX,7500,Tiện ích,Utilities,false
+SBA,Sông Ba JSC,Công ty Cổ phần Sông Ba,HSX,7500,Tiện ích,Utilities,false
+TBC,Thủy điện Thác Bà,Công ty Cổ phần Thủy điện Thác Bà,HSX,7500,Tiện ích,Utilities,false
+TCB,Techcombank,Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam,HSX,8300,Ngân hàng,Banks,true
+TN1,Rox Key Holdings,Công ty Cổ phần Rox Key Holdings,HSX,8600,Bất động sản,Real Estate,false
+VHM,Vinhomes,Công ty Cổ phần Vinhomes,HSX,8600,Bất động sản,Real Estate,true
+VND,Chứng khoán VNDIRECT,Công ty Cổ phần Chứng khoán VNDIRECT,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VOS,Vận tải Biển Việt Nam,Công ty Cổ phần Vận tải Biển Việt Nam,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VTO,VITACO,Công ty Cổ phần Vận tải Xăng dầu VITACO,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+ABT,Thủy sản Bến Tre,Công ty Cổ phần Xuất nhập khẩu Thủy sản Bến Tre,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+ACB,ACB,Ngân hàng Thương mại Cổ phần Á Châu,HSX,8300,Ngân hàng,Banks,true
+BIC,Bảo hiểm BIDV,Tổng Công ty Cổ phần Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam,HSX,8500,Bảo hiểm,Insurance,false
+BVB,Ngân hàng Bản Việt - BVBank,Ngân hàng Thương mại Cổ phần Bản Việt,HSX,8300,Ngân hàng,Banks,false
+CKV,CokyVina,Công ty Cổ phần CokyVina,HNX,9500,Công nghệ thông tin,Technology,false
+CSC,Tập đoàn COTANA,Công ty Cổ phần Tập đoàn COTANA,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CTT,Chế tạo máy - Vinacomin,Công ty Cổ phần Chế tạo máy - Vinacomin,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DGW,Thế Giới Số,Công ty Cổ phần Thế Giới Số,HSX,5300,Bán lẻ,Retail,false
+DP3,Dược Phẩm TW3,Công ty Cổ Phần Dược Phẩm Trung Ương 3,HNX,4500,Y tế,Health Care,false
+GHC,Thủy điện Gia Lai,Công ty Cổ phần Thủy điện Gia Lai,HSX,7500,Tiện ích,Utilities,false
+HAT,TM Bia Hà Nội,Công ty Cổ phần Thương mại Bia Hà Nội,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+HCC,Bê tông Hòa Cầm,Công ty Cổ phần Bê tông Hòa Cầm - Intimex,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HVT,Hóa chất Việt trì,Công ty Cổ phần Hóa chất Việt Trì,HNX,1300,Hoá chất,Chemicals,false
+ITC,Đầu tư kinh doanh Nhà,Công ty Cổ phần Đầu tư - Kinh doanh nhà,HSX,8600,Bất động sản,Real Estate,false
+L18,LICOGI - 18,Công ty Cổ phần Đầu tư và Xây dựng số 18,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LGL,Long Giang Land,Công ty Cổ phần Đầu tư và Phát triển Đô thị Long Giang,HSX,8600,Bất động sản,Real Estate,false
+MCP,In và Bao bì Mỹ Châu,Công ty Cổ phần In và Bao bì Mỹ Châu,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+MEL,Thép Mê Lin,Công ty Cổ phần Thép Mê Lin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+MST,Đầu tư MST,Công ty Cổ phần Đầu tư MST,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NKG,Thép Nam Kim,Công ty Cổ phần Thép Nam Kim,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+NO1,Tập đoàn 911,Công ty Cổ phần Tập đoàn 911,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PAC,Pin Ắc quy Miền Nam,Công ty Cổ phần Pin Ắc quy Miền Nam,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PGD,PV GAS D,Công ty Cổ phần Phân phối khí thấp áp dầu khí Việt Nam,HSX,7500,Tiện ích,Utilities,false
+PHR,Cao su Phước Hòa,Công ty Cổ phần Cao su Phước Hòa,HSX,1300,Hoá chất,Chemicals,false
+POW,Điện lực Dầu khí Việt Nam,Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP,HSX,7500,Tiện ích,Utilities,false
+QST,Sách Quảng Ninh,Công ty Cổ phần Sách và Thiết bị trường học Quảng Ninh,HNX,5500,Truyền thông,Media,false
+SAB,SABECO,Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,true
+SBT,Mía đường Thành Thành Công - Biên Hòa,Công ty Cổ phần Thành Thành Công - Biên Hòa,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+SGH,Khách sạn Sài Gòn,Công ty Cổ phần Khách sạn Sài Gòn,HNX,5700,Du lịch & Giải trí,Travel & Leisure,false
+SMN,Sách và thiết bị GD miền Nam,Công ty Cổ phần Sách và thiết bị giáo dục Miền Nam,HNX,5500,Truyền thông,Media,false
+TDG,Đầu tư TDG Global,Công ty Cổ phần Đầu tư TDG Global,HSX,7500,Tiện ích,Utilities,false
+TTT,Du lịch - Thương Mại Tây Ninh,Công ty Cổ phần Du Lịch - Thương Mại Tây Ninh,HNX,5700,Du lịch & Giải trí,Travel & Leisure,false
+VIT,Viglacera Tiên Sơn,Công ty Cổ phần Viglacera Tiên Sơn,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+X20,May mặc X20,Công ty Cổ phần X20,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+ATS,Tập đoàn Đầu tư ATS,Công ty Cổ phần Tập đoàn Đầu tư ATS,HNX,5700,Du lịch & Giải trí,Travel & Leisure,false
+BTT,TM - DV Bến Thành,Công ty Cổ phần Thương mại - Dịch vụ Bến Thành,HSX,5300,Bán lẻ,Retail,false
+CCL,ĐT & PT Đô thị Dầu khí Cửu Long,Công ty Cổ phần Đầu tư và Phát triển Đô thị Dầu khí Cửu Long,HSX,8600,Bất động sản,Real Estate,false
+CJC,Cơ điện Miền Trung,Công ty Cổ phần Cơ điện Miền Trung,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CLM,Xuất nhập khẩu Than - Vinacomin,Công ty Cổ phần Xuất nhập khẩu Than - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+CRE,Bất động sản Thế Kỷ,Công ty Cổ phần Bất động sản Thế Kỷ,HSX,8600,Bất động sản,Real Estate,false
+CST,Than Cao Sơn - TKV,Công ty Cổ phần Than Cao Sơn - TKV,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+CSV,Hóa chất Cơ bản miền Nam,Công ty Cổ phần Hóa chất Cơ bản miền Nam,HSX,1300,Hoá chất,Chemicals,false
+CTF,City Auto,Công ty Cổ phần City Auto,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+CTR,Công trình Viettel,Tổng Công ty Cổ phần Công trình Viettel,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+D11,Địa ốc 11,Công ty Cổ phần Địa ốc 11,HNX,8600,Bất động sản,Real Estate,false
+DBC,Tập đoàn DABACO,Công ty Cổ phần Tập đoàn Dabaco Việt Nam,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+DRH,DRH Holdings,Công ty Cổ phần DRH Holdings,HSX,8600,Bất động sản,Real Estate,false
+ECI,Bản đồ và tranh ảnh GD,Công ty Cổ phần Tập đoàn ECI,HNX,5500,Truyền thông,Media,false
+EIB,Eximbank,Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam,HSX,8300,Ngân hàng,Banks,false
+HID,Halcom Vietnam,Công ty Cổ phần Halcom Vietnam,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HKT,QP Holdings,Công ty Cổ phần QP Holdings,HNX,8600,Bất động sản,Real Estate,false
+LAF,Chế biến Hàng XK Long An,Công ty Cổ phần Chế biến Hàng Xuất khẩu Long An,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+LCD,Thí nghiệm cơ điện,Công ty Cổ phần Lắp máy - Thí nghiệm cơ điện,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LM8,LILAMA 18,Công ty Cổ phần Lilama 18,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+MCO,BDC Việt Nam,Công ty Cổ phần Đầu tư và Xây dựng BDC Việt Nam,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NNC,Đá Núi Nhỏ,Công ty Cổ phần Đá Núi Nhỏ,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NT2,Điện lực Nhơn Trạch 2,Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2,HSX,7500,Tiện ích,Utilities,false
+NTP,Nhựa Tiền Phong,Công ty Cổ phần Nhựa Thiếu niên Tiền Phong,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+OGC,Tập đoàn Đại Dương,Công ty Cổ phần Tập đoàn Đại Dương,HSX,8600,Bất động sản,Real Estate,false
+PGS,Khí Miền Nam,Công ty Cổ phần Kinh doanh Khí Miền Nam,HNX,7500,Tiện ích,Utilities,false
+PNJ,Vàng Phú Nhuận,Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+PRC,Vận tải Portserco,Công ty Cổ phần Logistics Portserco,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PTI,Bảo hiểm Bưu điện,Tổng Công ty Cổ phần Bảo hiểm Bưu điện,HNX,8500,Bảo hiểm,Insurance,false
+SAM,SAM Holdings,Công ty Cổ phần SAM Holdings,HSX,9500,Công nghệ thông tin,Technology,false
+SBG,Tập Đoàn Cơ Khí Công Nghệ Cao Siba,Công ty Cổ Phần Tập Đoàn Cơ Khí Công Nghệ Cao Siba,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SC5,Xây dựng Số 5,Công ty Cổ phần Xây dựng số 5,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SDC,Tư vấn Sông Đà,Công ty Cổ phần Tư vấn Sông Đà,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SKG,Tàu Cao tốc Superdong,Công ty Cổ phần Tàu Cao tốc Superdong - Kiên Giang,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+SLS,Mía đường Sơn La,Công ty Cổ phần Mía đường Sơn La,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+SMB,Bia Sài Gòn - Miền Trung,Công ty Cổ phần Bia Sài Gòn - Miền Trung,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+SSI,Chứng khoán SSI,Công ty Cổ phần Chứng khoán SSI,HSX,8700,Dịch vụ tài chính,Financial Services,true
+ST8,Tập đoàn ST8,Công ty Cổ phần Tập đoàn ST8,HSX,9500,Công nghệ thông tin,Technology,false
+SVN,Tập đoàn Vexilla Việt Nam,Công ty Cổ phần Tập đoàn Vexilla Việt Nam,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TDP,Công ty Thuận Đức,Công ty Cổ phần Thuận Đức,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TFC,CTCP Trang,Công ty Cổ phần Trang,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+TMB,Than Miền Bắc - Vinacomin,Công ty Cổ phần Kinh doanh Than Miền Bắc - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+TMC,XNK Thủ Đức,Công ty Cổ phần Thương mại Xuất nhập khẩu Thủ Đức,HNX,7500,Tiện ích,Utilities,false
+V12,VINACONEX 12,Công ty Cổ phần Xây dựng số 12,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VCK,Chứng Khoán VPS,Công ty Cổ phần Chứng Khoán VPS,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VTB,Viettronics Tân Bình,Công ty Cổ phần Viettronics Tân Bình,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VTZ,Nhựa Việt Thành,Công ty Cổ phần Sản xuất và Thương mại Nhựa Việt Thành,HNX,1300,Hoá chất,Chemicals,false
+WCS,Bến xe Miền Tây,Công ty Cổ phần Bến xe Miền Tây,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+ACG,Gỗ An Cường,Công ty Cổ phần Gỗ An Cường,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+AME,Cơ điện Alphanam,Công ty cổ phần Alphanam E&C,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BNA,Tập đoàn Đầu tư Bảo Ngọc,Công ty Cổ phần Tập đoàn Đầu tư Bảo Ngọc,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+BXH,Bao bì Xi măng HP,Công ty Cổ phần VICEM Bao bì Hải Phòng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+C69,Xây dựng 1369,Công ty Cổ phần Xây dựng 1369,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CTG,VietinBank,Ngân hàng Thương mại Cổ phần Công thương Việt Nam,HSX,8300,Ngân hàng,Banks,true
+CX8,Constrexim số 8,Công ty Cổ phần Đầu tư và Xây lắp Constrexim số 8,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DAH,Tập đoàn Khách sạn Đông Á,Công ty Cổ phần Tập đoàn Khách sạn Đông Á,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+DBD,Dược - TB Y tế Bình Định,Công ty Cổ phần Dược - Trang thiết bị y tế Bình Định (BIDIPHAR),HSX,4500,Y tế,Health Care,false
+DMC,Dược phẩm DOMESCO,Công ty Cổ phần Xuất nhập khẩu Y tế DOMESCO,HSX,4500,Y tế,Health Care,false
+DTG,Dược phẩm Tipharco,Công ty Cổ phần Dược phẩm Tipharco,HNX,4500,Y tế,Health Care,false
+GDW,Cấp nước Gia Định,Công ty Cổ phần Cấp nước Gia Định,HNX,7500,Tiện ích,Utilities,false
+GSP,Vận tải Sản phẩm Khí Quốc tế,Công ty Cổ phần Vận tải Sản phẩm Khí Quốc tế,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HAX,Ô tô Hàng Xanh,Công ty Cổ phần Dịch vụ Ô tô Hàng Xanh,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+HHS,Đầu tư DV Hoàng Huy,Công ty Cổ phần Đầu tư Dịch vụ Hoàng Huy,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+HMC,Kim khí TP.HCM,Công ty Cổ phần Kim khí Thành phố Hồ Chí Minh - VNSTEEL,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+ICT,Viễn thông - Tin học Bưu điện,Công ty Cổ phần Viễn thông - Tin học Bưu điện,HSX,9500,Công nghệ thông tin,Technology,false
+IVS,Chứng khoán Guotai Haitong (Việt Nam),Công ty Cổ phần Chứng khoán Guotai Haitong (Việt Nam),HNX,8700,Dịch vụ tài chính,Financial Services,false
+KMT,Kim khí Miền Trung,Công ty Cổ phần Kim khí Miền Trung,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+L14,Licogi 14,Công ty Cổ phần Licogi 14,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LPB,LPBank,Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam,HSX,8300,Ngân hàng,Banks,true
+MAS,Sân bay Đà Nẵng,Công ty cổ phần Dịch vụ Hàng Không Sân Bay Đà Nẵng,HNX,5700,Du lịch & Giải trí,Travel & Leisure,false
+MBG,Tập đoàn MBG,Công ty Cổ phần Tập đoàn MBG,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NAF,Nafoods Group,Công ty Cổ phần Nafoods Group,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+NHC,Gạch ngói Nhị Hiệp,Công ty Cổ phần Gạch ngói Nhị Hiệp,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NLG,BĐS Nam Long,Công ty Cổ phần Đầu tư Nam Long,HSX,8600,Bất động sản,Real Estate,false
+NVL,Novaland,Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va,HSX,8600,Bất động sản,Real Estate,false
+OPC,Dược phẩm OPC,Công ty Cổ phần Dược Phẩm OPC,HSX,4500,Y tế,Health Care,false
+PDN,Cảng Đồng Nai,Công ty Cổ phần Cảng Đồng Nai,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PLP,SX và CN Nhựa Pha Lê,Công ty Cổ phần Sản xuất và Công nghệ Nhựa Pha Lê,HSX,1300,Hoá chất,Chemicals,false
+PRE,Tái bảo hiểm PVI,Tổng Công ty Cổ phần Tái bảo hiểm Hà Nội,HNX,8500,Bảo hiểm,Insurance,false
+PSI,Chứng khoán Dầu khí,Công ty Cổ phần Chứng khoán Dầu khí,HNX,8700,Dịch vụ tài chính,Financial Services,false
+SJD,Thủy điện Cần Đơn,Công ty Cổ phần Thủy điện Cần Đơn,HSX,7500,Tiện ích,Utilities,false
+SZC,Sonadezi Châu Đức,Công ty Cổ phần Sonadezi Châu Đức,HSX,8600,Bất động sản,Real Estate,false
+TA9,Xây lắp Thành An 96,Công ty Cổ phần Xây lắp Thành An 96,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+THS,Thanh Hoa Sông Đà,Công ty Cổ phần Thanh Hoa Sông Đà,HNX,5300,Bán lẻ,Retail,false
+TV3,Tư vấn XD điện 3,Công ty Cổ phần Tư vấn Xây dựng Điện 3,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VCA,Thép VICASA,Công ty Cổ phần Thép VICASA,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+VCS,VICOSTONE,Công ty Cổ phần VICOSTONE,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VE3,Xây dựng điện VNECO 3,Công ty Cổ phần Xây dựng điện VNECO 3,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VHE,Dược liệu và Thực phẩm VN,Công ty Cổ phần Dược liệu và Thực phẩm Việt Nam,HNX,4500,Y tế,Health Care,false
+VIP,Vận tải Xăng dầu VIPCO,Công ty Cổ phần Vận tải Xăng dầu VIPCO,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+ADS,Dệt sợi DAMSAN,Công ty Cổ phần DAMSAN,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+ASG,Tập đoàn ASG,Công ty Cổ phần Tập đoàn ASG,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+C47,Xây dựng 47,Công ty Cổ phần Xây dựng 47,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CLH,Xi măng La Hiên,Công ty Cổ phần Xi măng La Hiên VVMI,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DC2,DIC Số 2,Công ty Cổ phần Đầu tư Phát triển - Xây dựng (DIC) số 2,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DHT,Dược phẩm Hà Tây,Công ty Cổ phần Dược phẩm Hà Tây,HNX,4500,Y tế,Health Care,false
+DSN,Công viên nước Đầm Sen,Công ty Cổ phần Công viên nước Đầm Sen,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+ELC,ELCOM,Công ty Cổ phần Công nghệ - Viễn thông ELCOM,HSX,9500,Công nghệ thông tin,Technology,false
+GIL,XNK Bình Thạnh,Công ty Cổ phần Sản xuất Kinh doanh Xuất nhập khẩu Bình Thạnh,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+HAG,Hoàng Anh Gia Lai,Công ty Cổ phần Hoàng Anh Gia Lai,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+HPX,Đầu tư Hải Phát,Công ty Cổ phần Đầu tư Hải Phát,HSX,8600,Bất động sản,Real Estate,false
+KLB,KienlongBank,Ngân hàng Thương mại Cổ phần Kiên Long,HSX,8300,Ngân hàng,Banks,false
+LCG,LIZEN,Công ty Cổ phần Lizen,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+MWG,Thế giới di động,Công ty Cổ phần Đầu tư Thế Giới Di Động,HSX,5300,Bán lẻ,Retail,true
+PC1,Tập đoàn PC1,Công ty Cổ phần Tập đoàn PC1,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PCT,Vận tải Biển Global Pacific,Công ty Cổ phần Vận tải Biển Global Pacific,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PEN,Xây lắp III Petrolimex,Công ty Cổ phần Xây lắp III Petrolimex,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PHN,Pin Hà Nội,Công ty Cổ phần Pin Hà Nội,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PJC,TM và Vận tải Petrolimex HN,Công ty Cổ phần Thương mại và Vận tải Petrolimex Hà Nội,HNX,7500,Tiện ích,Utilities,false
+PPE,PVPower Engineering,Công ty Cổ phần Tư vấn Đầu tư PP Enterprise,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PSC,Vận tải Petrolimex SG,Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Sài Gòn,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PTB,Công ty Cổ phần Phú Tài,Công ty Cổ phần Phú Tài,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+SBV,Siam Brothers Việt Nam,Công ty Cổ phần Siam Brothers Việt Nam,HSX,5300,Bán lẻ,Retail,false
+SCI,SCI E&C,Công ty Cổ phần SCI E&C,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SGD,Sách GD TP.HCM,Công ty Cổ phần Sách Giáo dục tại Thành phố Hồ Chí Minh,HNX,5500,Truyền thông,Media,false
+SHP,Thủy điện Miền Nam,Công ty Cổ phần Thủy điện Miền Nam,HSX,7500,Tiện ích,Utilities,false
+SRC,Cao su Sao Vàng,Công ty Cổ phần Cao su Sao Vàng,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+SZL,Sonadezi Long Thành,Công ty Cổ phần Sonadezi Long Thành,HSX,8600,Bất động sản,Real Estate,false
+TDM,Nước Thủ Dầu Một,Công ty Cổ phần Nước Thủ Dầu Một,HSX,7500,Tiện ích,Utilities,false
+TLH,Thép Tiến Lên,Công ty Cổ phần Tập đoàn Thép Tiến Lên,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+TMS,Transimex,Công ty Cổ phần Transimex,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TMX,Thương mại Xi măng,Công ty Cổ phần VICEM Thương mại Xi măng,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TOT,Vận tải Transimex,Công ty Cổ phần Transimex Logistics,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TPB,TPBank,Ngân hàng Thương mại Cổ phần Tiên Phong,HSX,8300,Ngân hàng,Banks,false
+TSB,Ắc quy Tia Sáng,Công ty Cổ phần Ắc quy Tia Sáng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+UIC,Phát triển Nhà và Đô thị IDICO,Công ty Cổ phần Đầu tư Phát triển Nhà và Đô thị IDICO,HSX,7500,Tiện ích,Utilities,false
+VCF,VinaCafé Biên Hòa,Công ty Cổ phần VinaCafé Biên Hòa,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+VCI,Chứng khoán Vietcap,Công ty Cổ phần Chứng khoán Vietcap,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VHC,Thủy sản Vĩnh Hoàn,Công ty Cổ phần Vĩnh Hoàn,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+VNG,DL Thành Thành Công,Công ty Cổ phần Du Lịch Thành Thành Công,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+VPX,Chứng khoán VPBank,Công ty Cổ phần Chứng khoán VPBank,HSX,8700,Dịch vụ tài chính,Financial Services,false
+AGR,Agriseco,Công ty Cổ phần Chứng khoán AGRIBANK,HSX,8700,Dịch vụ tài chính,Financial Services,false
+ANV,Thủy sản Nam Việt,Công ty Cổ phần Nam Việt,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+ARM,XNK Hàng không,Công ty Cổ phần Xuất nhập khẩu Hàng không,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BCE,XD và GT Bình Dương,Công ty Cổ phần Xây dựng và Giao thông Bình Dương,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CCI,CIDICO,Công ty Cổ phần Đầu tư Phát triển Công nghiệp Thương mại Củ Chi,HSX,7500,Tiện ích,Utilities,false
+CDC,Chương Dương Corp,Công ty Cổ phần Chương Dương,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CHP,Thủy điện Miền Trung,Công ty Cổ phần Thủy điện Miền Trung,HSX,7500,Tiện ích,Utilities,false
+CMC,Đầu tư CMC,Công ty Cổ phần Đầu tư CMC,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CSM,Cao su Miền Nam,Công ty Cổ phần Công nghiệp Cao su Miền Nam,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+EBS,Sách Giáo dục Hà Nội,Công ty Cổ phần Sách Giáo dục tại Thành phố Hà Nội,HNX,5500,Truyền thông,Media,false
+GKM,GKM Holdings,Công ty Cổ phần GKM Holdings,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HAP,Tập đoàn Hapaco,Công ty Cổ phần Tập Đoàn Hapaco,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+HCD,SX và Thương mại HCD,Công ty Cổ phần Đầu tư Sản xuất và Thương mại HCD,HSX,1300,Hoá chất,Chemicals,false
+HGM,Khoáng sản Hà Giang,Công ty Cổ phần Cơ khí và Khoáng sản Hà Giang,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+HII,An Tiến Industries,Công ty Cổ phần An Tiến Industries,HSX,1300,Hoá chất,Chemicals,false
+HLC,Than Hà Lầm,Công ty Cổ phần Than Hà Lầm - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+HU1,Xây dựng HUD1,Công ty Cổ phần Đầu tư và Xây dựng HUD1,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HVH,Đầu tư và Công nghệ HVC,Công ty Cổ phần Đầu tư và Công nghệ HVC,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+IDJ,Đầu tư IDJ Việt Nam,Công ty Cổ phần Đầu tư IDJ Việt Nam,HNX,8600,Bất động sản,Real Estate,false
+KSD,Đầu tư DNA,Công ty Cổ phần Đầu tư DNA,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+LGC,Đầu tư Cầu đường CII,Công ty Cổ phần Đầu tư Cầu đường CII,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LIG,Licogi 13,Công ty Cổ phần Licogi 13,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NAV,Tấm lợp và gỗ Nam Việt,Công ty Cổ phần Nam Việt,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NBP,Nhiệt điện Ninh Bình,Công ty Cổ phần Nhiệt Điện Ninh Bình,HNX,7500,Tiện ích,Utilities,false
+PGV,Tổng Công ty Phát điện 3,Tổng Công ty Phát điện 3 - Công ty Cổ phần,HSX,7500,Tiện ích,Utilities,false
+PVS,DVKT Dầu khí PTSC,Tổng Công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam,HNX,0500,Dầu khí,Oil & Gas,false
+RCL,Địa Ốc Chợ Lớn,Công ty Cổ phần Địa ốc Chợ Lớn,HNX,8600,Bất động sản,Real Estate,false
+S4A,Thủy điện Sê San 4A,Công ty Cổ phần Thủy điện Sê San 4A,HSX,7500,Tiện ích,Utilities,false
+TCL,Tan Cang Logistics,Công ty Cổ phần Đại lý Giao nhận Vận tải Xếp dỡ Tân Cảng,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TDW,Cấp nước Thủ Đức,Công ty Cổ phần Cấp nước Thủ Đức,HSX,7500,Tiện ích,Utilities,false
+THD,Công ty Thaiholdings,Công ty Cổ phần Thaiholdings,HNX,8600,Bất động sản,Real Estate,false
+TNT,Tập đoàn TNT,Công ty Cổ phần Tập đoàn TNT,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VE1,VNECO 1,Công ty Cổ phần Xây dựng điện VNECO 1,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VFG,Khử trùng Việt Nam,Công ty Cổ phần Khử trùng Việt Nam,HSX,1300,Hoá chất,Chemicals,false
+VGS,Ống thép Việt Đức,Công ty Cổ phần Ống thép Việt - Đức VG PIPE,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+VHL,Viglacera Hạ Long,Công ty Cổ phần Viglacera Hạ Long,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VIF,Lâm nghiệp Việt Nam,Tổng Công ty Lâm nghiệp Việt Nam - Công ty Cổ phần,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+VPB,VPBank,Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng,HSX,8300,Ngân hàng,Banks,true
+VTJ,TM và Đầu tư VINATABA,Công ty Cổ phần Thương mại và Đầu tư VI NA TA BA,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+CAR,Tập đoàn Giáo dục Trí Việt,Công ty cổ phần Tập đoàn Giáo dục Trí Việt,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HMR,Đá Hoàng Mai,Công ty Cổ phần Đá Hoàng Mai,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+GDA,Tôn Đông Á,Công ty Cổ phần Tôn Đông Á,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+AAA,An Phát Bioplastics,Công ty Cổ phần Nhựa An Phát Xanh,HSX,1300,Hoá chất,Chemicals,false
+AMV,Dược-TB Y tế Việt Mỹ,Công ty Cổ phần Sản xuất Kinh doanh Dược và Trang thiết bị Y tế Việt Mỹ,HNX,4500,Y tế,Health Care,false
+ANT,Rau quả thực phẩm An Giang,Công ty Cổ phần Rau quả Thực phẩm An Giang,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+APH,Tập đoàn An Phát Holdings,Công ty Cổ phần Tập đoàn An Phát Holdings,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BHN,HABECO,Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+BKC,Khoáng sản Bắc Kạn,Công ty Cổ phần Khoáng sản Bắc Kạn,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+BMC,Khoáng sản Bình Định,Công ty Cổ phần Khoáng sản Bình Định,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+CAG,Cảng An Giang,Công ty Cổ phần Cảng An Giang,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CET,HTC Holding,Công ty Cổ phần HTC Holding,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+CMS,Tập đoàn CMH Việt Nam,Công ty Cổ phần Tập đoàn CMH Việt Nam,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CTD,Xây dựng Coteccons,Công ty Cổ phần Xây dựng Coteccons,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DHG,Dược Hậu Giang,Công ty Cổ phần Dược Hậu Giang,HSX,4500,Y tế,Health Care,false
+DL1,Tập đoàn Alpha 7,Công ty Cổ phần Tập đoàn Alpha Seven,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DRL,Thủy điện - Điện lực 3,Công ty Cổ phần Thủy điện - Điện lực 3,HSX,7500,Tiện ích,Utilities,false
+HOM,Xi măng VICEM Hoàng Mai,Công ty Cổ phần Xi măng VICEM Hoàng Mai,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HPG,Hòa Phát,Công ty Cổ phần Tập đoàn Hòa Phát,HSX,1700,Tài nguyên cơ bản,Basic Resources,true
+HQC,Địa ốc Hoàng Quân,Công ty Cổ phần Tư vấn - Thương mại - Dịch vụ Địa ốc Hoàng Quân,HSX,8600,Bất động sản,Real Estate,false
+KBC,TCT Đô thị Kinh Bắc,Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP,HSX,8600,Bất động sản,Real Estate,false
+MDG,Xây dựng Miền Đông,Công ty Cổ phần Miền Đông,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+MSN,Tập đoàn Masan,Công ty Cổ phần Tập đoàn Masan,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,true
+NDN,PT Nhà Đà Nẵng,Công ty Cổ phần Đầu tư Phát triển Nhà Đà Nẵng,HNX,8600,Bất động sản,Real Estate,false
+NVT,Ninh Vân Bay,Công ty Cổ phần Bất động sản Du lịch Ninh Vân Bay,HSX,8600,Bất động sản,Real Estate,false
+PGI,Bảo hiểm PJICO,Tổng Công ty Cổ phần Bảo hiểm Petrolimex,HSX,8500,Bảo hiểm,Insurance,false
+PGN,Phụ Gia Nhựa,Công ty Cổ phần Phụ Gia Nhựa,HNX,1300,Hoá chất,Chemicals,false
+PPY,Xăng dầu dầu khí Phú Yên,Công ty Cổ phần Xăng dầu dầu khí Phú Yên,HNX,7500,Tiện ích,Utilities,false
+SGN,Phục vụ mặt đất Sài Gòn,Công ty Cổ phần Phục vụ mặt đất Sài Gòn,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+STC,Sách và TB Trường học TP HCM,Công ty Cổ phần Sách và Thiết bị trường học Thành phố Hồ Chí Minh,HNX,5500,Truyền thông,Media,false
+TCI,Chứng khoán Thành Công,Công ty Cổ phần Chứng khoán Thành Công,HSX,8700,Dịch vụ tài chính,Financial Services,false
+TDH,Thủ Đức House,Công ty Cổ phần Phát triển Nhà Thủ Đức,HSX,8600,Bất động sản,Real Estate,false
+TEG,Trường Thành Energy Group,Công ty Cổ phần Trường Thành Energy Group,HSX,8600,Bất động sản,Real Estate,false
+TET,Bất động sản Pristie,Công ty Cổ phần Bất động sản Pristie,HNX,8600,Bất động sản,Real Estate,false
+TMT,Ô tô TMT,Công ty Cổ phần Ô tô TMT,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+TNI,Tập đoàn Thành Nam,Công ty Cổ phần Tập đoàn Thành Nam,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+TRC,Cao su Tây Ninh,Công ty Cổ phần Cao su Tây Ninh,HSX,1300,Hoá chất,Chemicals,false
+TTA,XD và PT Trường Thành,Công ty Cổ phần Đầu tư Xây dựng và Phát triển Trường Thành,HSX,7500,Tiện ích,Utilities,false
+TTE,ĐT Năng lượng Trường Thịnh,Công ty Cổ phần Đầu tư Năng lượng Trường Thịnh,HSX,7500,Tiện ích,Utilities,false
+TV4,Tư vấn XD Điện 4,Công ty Cổ phần Tư vấn Xây dựng Điện 4,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TYA,Dây và Cáp điện Taya,Công ty Cổ phần Dây và Cáp điện Taya Việt Nam,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VAB,Ngân hàng Việt Á,Ngân hàng Thương mại Cổ phần Việt Á,HSX,8300,Ngân hàng,Banks,false
+VSI,Đầu tư và Xây dựng Cấp thoát nước,Công ty Cổ phần Đầu tư và Xây dựng Cấp thoát nước,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VVS,Đầu tư Phát triển Máy Việt Nam,Công ty Cổ phần Đầu tư Phát triển Máy Việt Nam,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+ADG,Clever Group,Công ty Cổ phần Clever Group,HSX,5500,Truyền thông,Media,false
+APG,Chứng khoán APG,Công ty Cổ phần Chứng khoán APG,HSX,8700,Dịch vụ tài chính,Financial Services,false
+API,Đầu tư Châu Á - Thái Bình Dương,Công ty Cổ phần Đầu tư Châu Á - Thái Bình Dương,HNX,8600,Bất động sản,Real Estate,false
+APS,CK Châu Á - TBD,Công ty Cổ phần Chứng khoán Châu Á - Thái Bình Dương,HNX,8700,Dịch vụ tài chính,Financial Services,false
+BID,BIDV,Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam,HSX,8300,Ngân hàng,Banks,true
+BMI,Bảo hiểm Bảo Minh,Tổng Công ty Cổ phần Bảo Minh,HSX,8500,Bảo hiểm,Insurance,false
+CAN,Đồ hộp Hạ Long,Công ty Cổ phần Đồ hộp Hạ Long,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+CLL,Cảng Cát Lái,Công ty Cổ phần Cảng Cát Lái,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DHP,Điện cơ Hải Phòng,Công ty Cổ phần Điện cơ Hải Phòng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DTA,BĐS Đệ Tam,Công ty Cổ phần Đệ Tam,HSX,8600,Bất động sản,Real Estate,false
+HAD,Bia Hà Nội - Hải Dương,Công ty Cổ phần Bia Hà Nội - Hải Dương,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+HAR,BĐS An Dương Thảo Điền,Công ty Cổ phần Đầu tư Thương mại Bất động sản An Dương Thảo Điền,HSX,8600,Bất động sản,Real Estate,false
+HCM,Chứng khoán HSC,Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh,HSX,8700,Dịch vụ tài chính,Financial Services,false
+HDA,Hãng sơn Đông Á,Công ty Cổ phần Hãng sơn Đông Á,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HVN,Vietnam Airlines,Tổng Công ty Hàng không Việt Nam - CTCP,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+IJC,Becamex IJC,Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật,HSX,8600,Bất động sản,Real Estate,false
+KDC,Tập đoàn KIDO,Công ty Cổ phần Tập đoàn KIDO,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+KKC,Tập đoàn Thành Thái,Công ty Cổ phần Tập đoàn Thành Thái,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+KOS,Công ty KOSY,Công ty Cổ phần KOSY,HSX,8600,Bất động sản,Real Estate,false
+LSS,Mía đường Lam Sơn,Công ty Cổ phần Mía đường Lam Sơn,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+NHH,Nhựa Hà Nội,Công ty Cổ phần Nhựa Hà Nội,HSX,1300,Hoá chất,Chemicals,false
+PAN,Tập đoàn PAN,Công ty Cổ phần Tập đoàn PAN,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+PET,Dịch vụ Tổng hợp Dầu khí,Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí,HSX,5300,Bán lẻ,Retail,false
+PNC,Văn hóa Phương Nam,Công ty Cổ phần Văn hóa Phương Nam,HSX,5500,Truyền thông,Media,false
+PPC,Nhiệt điện Phả Lại,Công ty Cổ phần Nhiệt điện Phả Lại,HSX,7500,Tiện ích,Utilities,false
+PV2,Genea Capital,Công ty Cổ phần Genea Capital,HNX,8600,Bất động sản,Real Estate,false
+PVD,Khoan Dầu khí PVDrilling,Tổng Công ty Cổ phần Khoan và Dịch vụ khoan Dầu khí,HSX,0500,Dầu khí,Oil & Gas,false
+SHS,Chứng khoán SG - HN,Công ty Cổ phần Chứng khoán Sài Gòn - Hà Nội,HNX,8700,Dịch vụ tài chính,Financial Services,false
+SMA,Thiết bị Phụ tùng Sài Gòn,Công ty Cổ phần Thiết bị Phụ tùng Sài Gòn,HSX,7500,Tiện ích,Utilities,false
+SVD,Đầu tư & Thương mại Vũ Đăng,Công ty Cổ phần Đầu tư & Thương mại Vũ Đăng,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+TCM,Dệt may Thành Công,Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+TDT,Đầu tư và Phát triển TDT,Công ty Cổ phần Đầu tư và Phát triển TDT,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+TVC,Tập đoàn Quản lý tài sản T-Corp,Công ty Cổ phần Tập đoàn Quản lý tài sản T-Corp,HNX,8700,Dịch vụ tài chính,Financial Services,false
+TVT,May Việt Thắng,Tổng Công ty Việt Thắng - CTCP,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+V21,Vinaconex 21,Công ty Cổ phần Vinaconex 21,HNX,8600,Bất động sản,Real Estate,false
+VC1,Xây dựng số 1,Công ty Cổ phần Xây dựng số 1,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VFS,Chứng khoán Nhất Việt,Công ty Cổ phần Chứng khoán Nhất Việt,HNX,8700,Dịch vụ tài chính,Financial Services,false
+VMD,Y Dược phẩm Vimedimex,Công ty Cổ phần Y Dược phẩm Vimedimex,HSX,4500,Y tế,Health Care,false
+VNM,VINAMILK,Công ty Cổ phần Sữa Việt Nam,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,true
+VNS,Ánh Dương Việt Nam,Công ty Cổ phần Ánh Dương Việt Nam,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+VTH,Dây cáp điện Việt Thái,Công ty Cổ phần Dây cáp điện Việt Thái,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+GEE,Điện lực Gelex,Công ty Cổ phần Điện lực Gelex,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BAB,Ngân hàng Bắc Á,Ngân hàng Thương mại Cổ phần Bắc Á,HNX,8300,Ngân hàng,Banks,false
+BAF,Nông nghiệp BAF Việt Nam,Công ty Cổ phần Nông nghiệp BAF Việt Nam,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+BTS,Xi măng Bút Sơn,Công ty Cổ phần Xi măng VICEM Bút Sơn,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BTW,Cấp nước Bến Thành,Công ty Cổ phần Cấp nước Bến Thành,HNX,7500,Tiện ích,Utilities,false
+C32,Đầu tư và Xây dựng 3-2,Công ty Cổ phần Đầu tư và Xây dựng 3-2,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CLW,Cấp nước Chợ Lớn,Công ty Cổ phần Cấp nước Chợ Lớn,HSX,7500,Tiện ích,Utilities,false
+CTI,Cường Thuận IDICO,Công ty Cổ phần Đầu tư Phát triển Cường Thuận IDICO,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DPM,Tổng Công ty Phân bón và Hóa chất Dầu khí,Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần,HSX,1300,Hoá chất,Chemicals,false
+DXV,Vật liệu Xây dựng Đà Nẵng,Công ty Cổ phần VICEM Vật liệu Xây dựng Đà Nẵng,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+EVF,Tài chính Tổng hợp Điện lực,Công ty Tài chính Tổng hợp Cổ phần Điện Lực,HSX,8700,Dịch vụ tài chính,Financial Services,false
+HRC,Cao su Hòa Bình,Công ty Cổ phần Cao su Hòa Bình,HSX,1300,Hoá chất,Chemicals,false
+IDI,Đầu tư và PT Đa Quốc Gia I.D.I,Công ty Cổ phần Đầu tư và Phát triển Đa Quốc Gia I.D.I,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+KDM,Tập đoàn GCL,Công ty Cổ phần Tập đoàn GCL,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LAS,Hóa chất Lâm Thao,Công ty Cổ phần Supe Phốt phát và Hóa chất Lâm Thao,HNX,1300,Hoá chất,Chemicals,false
+MHC,CTCP MHC,Công ty Cổ phần MHC,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+MIC,Khoáng sản Quảng Nam,Công ty Cổ phần Kỹ nghệ Khoáng sản Quảng Nam,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+MIG,Bảo hiểm Quân đội,Tổng Công ty Cổ phần Bảo hiểm Quân đội,HSX,8500,Bảo hiểm,Insurance,false
+PGC,Gas Petrolimex,Tổng Công ty Gas Petrolimex - Công ty Cổ phần,HSX,7500,Tiện ích,Utilities,false
+PIC,Đầu tư Điện lực 3,Công ty Cổ phần Đầu tư Điện lực 3,HNX,7500,Tiện ích,Utilities,false
+PMG,ĐT và SX Petro Miền Trung,Công ty Cổ phần Đầu tư và Sản xuất Petro Miền Trung,HSX,7500,Tiện ích,Utilities,false
+PTC,Đầu tư ICAPITAL,Công ty Cổ phần Đầu tư ICAPITAL,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PTS,Vận tải Petrolimex HP,Công ty Cổ phần Vận tải và Dịch vụ Petrolimex Hải Phòng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+QTC,GTVT Quảng Nam,Công ty Cổ phần Công trình Giao thông Vận tải Quảng Nam,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+S55,Sông Đà 505,Công ty Cổ phần Sông Đà 505,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SCG,Xây dựng SCG,Công ty Cổ phần Tập đoàn Xây dựng SCG,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SD9,Sông Đà 9,Công ty Cổ phần Sông Đà 9,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SPM,S.P.M CORP,Công ty Cổ phần S.P.M,HSX,4500,Y tế,Health Care,false
+STP,CN Thương Mại Sông Đà,Công ty Cổ phần Công nghiệp Thương mại Sông Đà,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TLD,ĐT XD và PT Đô thị Thăng Long,Công ty Cổ phần Đầu tư Xây dựng và Phát triển Đô thị Thăng Long,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VC7,BGI Group,Công ty Cổ phần Tập đoàn BGI,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VCM,BV Life,Công ty Cổ phần BV Life,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VGC,Tổng Công ty Viglacera,Tổng Công ty Viglacera - Công ty Cổ phần,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VLA,PT Công nghệ Văn Lang,Công ty Cổ phần Đầu tư và Phát triển Công nghệ Văn Lang,HNX,9500,Công nghệ thông tin,Technology,false
+YBM,Khoáng sản CN Yên Bái,Công ty Cổ phần Khoáng sản Công nghiệp Yên Bái,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+YEG,Tập đoàn Yeah1,Công ty Cổ phần Tập đoàn Yeah1,HSX,5500,Truyền thông,Media,false
+GMH,Minh Hưng Quảng Trị,Công ty Cổ phần Minh Hưng Quảng Trị,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HIO,Helio Energy,Công ty Cổ Phần Helio Energy,HSX,7500,Tiện ích,Utilities,false
+TAL,Đầu Tư Bất Động Sản Taseco,Công Ty Cổ Phần Đầu Tư Bất Động Sản Taseco,HSX,8600,Bất động sản,Real Estate,false
+DSH,Đông Sơn Holdings,Công ty Cổ phần Đông Sơn Holdings,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TD6,Than Đèo Nai - Cọc Sáu - TKV,Công ty Cổ Phần Than Đèo Nai - Cọc Sáu - TKV,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+DMX,Đầu tư Điện Máy Xanh,Công ty Cổ phần Đầu tư Điện Máy Xanh,HSX,5300,Bán lẻ,Retail,false
+DVV,Công ty cổ phần DatViet VAC Group Holdings,Công ty cổ phần DatViet VAC Group Holdings,HSX,5500,Truyền thông,Media,false
+AAN,Lương thực A An,Công ty Cổ phần Lương thực A An,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+GEL,Hạ tầng GELEX,Công ty Cổ phần Hạ tầng GELEX,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BAX,Công ty Thống Nhất,Công ty Cổ phần Thống Nhất,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BED,Sách Đà Nẵng,Công ty Cổ phần Sách và Thiết bị trường học Đà Nẵng,HNX,5500,Truyền thông,Media,false
+BSR,Lọc Hoá dầu Việt Nam,Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam,HSX,0500,Dầu khí,Oil & Gas,true
+CLC,Thuốc lá Cát Lợi,Công ty Cổ phần Cát Lợi,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+CMV,Thương nghiệp Cà Mau,Công ty Cổ phần Thương nghiệp Cà Mau,HSX,5300,Bán lẻ,Retail,false
+DAT,ĐT Du lịch và PT Thủy sản,Công ty Cổ phần Đầu tư Du lịch và Phát triển Thủy sản,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+DIG,DIC Corp,Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng,HSX,8600,Bất động sản,Real Estate,false
+DNC,Điện nước Hải Phòng,Công ty Cổ phần Điện nước Lắp máy Hải Phòng,HNX,7500,Tiện ích,Utilities,false
+DSC,Chứng khoán DSC,Công ty Cổ phần Chứng khoán DSC,HSX,8700,Dịch vụ tài chính,Financial Services,false
+DST,Đầu tư Sao Thăng Long,Công ty Cổ phần Đầu tư Sao Thăng Long,HNX,5500,Truyền thông,Media,false
+EID,Phát triển GD Hà Nội,Công ty Cổ phần Đầu tư và Phát triển Giáo dục Hà Nội,HNX,5500,Truyền thông,Media,false
+FID,Đầu tư và PT doanh nghiệp VN,Công ty Cổ phần Đầu tư và Phát triển Doanh nghiệp Việt Nam,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+GAS,PV Gas,Tổng Công ty Khí Việt Nam - Công ty Cổ phần,HSX,7500,Tiện ích,Utilities,true
+HAS,Hacisco,Công ty Cổ phần Hacisco,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HEV,Sách Đại học - Dạy nghề,Công ty Cổ phần Sách Đại học - Dạy nghề,HNX,5500,Truyền thông,Media,false
+HHV,Đầu tư Hạ tầng Giao thông Đèo Cả,Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HT1,VICEM Hà Tiên,Công ty Cổ phần Xi măng VICEM Hà Tiên,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+ILB,ICD Tân Cảng Long Bình,Công ty Cổ phần ICD Tân Cảng - Long Bình,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+L40,Đầu tư và Xây dựng 40,Công ty Cổ phần Đầu tư và Xây dựng 40,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LBM,Khoáng sản Lâm Đồng,Công ty Cổ phần Khoáng sản và Vật liệu xây dựng Lâm Đồng,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+MCF,Cơ khí và Lương thực Thực phẩm,Công ty Cổ phần Xây lắp Cơ khí và Lương thực Thực phẩm,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+MCM,Giống bò sữa Mộc Châu,Công ty Cổ phần Giống bò sữa Mộc Châu,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+NAG,Tập đoàn Nagakawa,Công ty Cổ phần Tập đoàn Nagakawa,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+NBC,Than Núi Béo,Công ty Cổ phần Than Núi Béo - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+NFC,Phân lân Ninh Bình,Công ty Cổ phần Phân lân Ninh Bình,HNX,1300,Hoá chất,Chemicals,false
+NRC,Tập đoàn Bất động sản Quốc gia,Công ty Cổ phần Tập đoàn Bất động sản Quốc gia,HNX,8600,Bất động sản,Real Estate,false
+ONE,Truyền thông Số 1,Công ty Cổ phần Công nghệ ONE,HNX,9500,Công nghệ thông tin,Technology,false
+ORS,Chứng khoán Tiên Phong,Công ty Cổ phần Chứng khoán Tiên Phong,HSX,8700,Dịch vụ tài chính,Financial Services,false
+PPP,PP.Pharco,Công ty Cổ phần Dược phẩm Phong Phú,HNX,4500,Y tế,Health Care,false
+PVT,Vận tải Dầu khí PVTrans,Tổng Công ty Cổ phần Vận tải Dầu khí,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+QHD,Que hàn Việt Đức,Công ty Cổ phần Que hàn điện Việt Đức,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+S99,Sông Đà 9.09 (SCI),Công ty Cổ phần SCI,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SDN,Sơn Đồng Nai,Công ty Cổ phần Sơn Đồng Nai,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SFI,Vận tải SAFI,Công ty Cổ phần Đại lý Vận tải SAFI,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SGT,Sài Gòn Telecom,Công ty Cổ phần Công nghệ Viễn thông Sài Gòn,HSX,9500,Công nghệ thông tin,Technology,false
+SJ1,Nông nghiệp Hùng Hậu,Công ty Cổ phần Nông nghiệp Hùng Hậu,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+SJS,SJ Group,Công ty Cổ phần SJ Group,HSX,8600,Bất động sản,Real Estate,false
+SPC,BV Thực vật Sài Gòn,Công ty Cổ phần Bảo vệ Thực vật Sài Gòn,HNX,1300,Hoá chất,Chemicals,false
+SSC,Giống cây trồng Miền Nam,Công ty Cổ phần Giống cây trồng Miền Nam,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+TIP,PT KCN Tín Nghĩa,Công ty Cổ phần Phát triển Khu công nghiệp Tín Nghĩa,HSX,8600,Bất động sản,Real Estate,false
+TJC,Dịch vụ Vận tải và Thương mại,Công ty Cổ phần Dịch vụ Vận tải và Thương mại,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TKU,Công nghiệp Tung Kuang,Công ty Cổ phần Công nghiệp Tung Kuang,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+TNG,Đầu tư và Thương mại TNG,Công ty Cổ phần Đầu tư và Thương mại TNG,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+TSC,Kỹ thuật NN Cần Thơ,Công ty Cổ phần Vật tư Kỹ thuật Nông nghiệp Cần Thơ,HSX,1300,Hoá chất,Chemicals,false
+TVD,Than Vàng Danh,Công ty Cổ phần Than Vàng Danh - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+VCG,VINACONEX,Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VPH,Vạn Phát Hưng,Công ty Cổ phần Vạn Phát Hưng,HSX,8600,Bất động sản,Real Estate,false
+VPS,Thuốc sát trùng Việt Nam,Công ty Cổ phần Thuốc sát trùng Việt Nam,HSX,1300,Hoá chất,Chemicals,false
+VSM,Container Miền Trung,Công ty Cổ phần Container Miền Trung,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BCM,Becamex Group,Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP,HSX,8600,Bất động sản,Real Estate,false
+BTP,Nhiệt điện Bà Rịa,Công ty Cổ phần Nhiệt điện Bà Rịa,HSX,7500,Tiện ích,Utilities,false
+COM,Vật tư - Xăng dầu,Công ty Cổ phần Vật tư - Xăng dầu,HSX,5300,Bán lẻ,Retail,false
+D2D,Phát triển Đô thị số 2,Công ty Cổ phần Phát triển Đô thị Công nghiệp số 2,HSX,8600,Bất động sản,Real Estate,false
+DCM,Đạm Cà Mau,Công ty Cổ phần - Tổng Công ty Phân bón Dầu Khí Cà Mau,HSX,1300,Hoá chất,Chemicals,false
+DPG,Tập đoàn Đạt Phương,Công ty Cổ phần Tập đoàn Đạt Phương,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DPR,Cao su Đồng Phú,Công ty Cổ phần Cao su Đồng Phú,HSX,1300,Hoá chất,Chemicals,false
+DXP,Cảng Đoạn Xá,Công ty Cổ phần Cảng Đoạn Xá,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+EVE,Everpia,Công ty Cổ phần Everpia,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+EVG,Tập đoàn Everland,Công ty Cổ phần Tập đoàn Everland,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+EVS,Chứng khoán EVS,Công ty Cổ phần Chứng khoán EVS,HNX,8700,Dịch vụ tài chính,Financial Services,false
+FDC,FIDECO,Công ty Cổ phần Ngoại thương và Phát triển Đầu tư Thành phố Hồ Chí Minh,HSX,8600,Bất động sản,Real Estate,false
+GIC,ĐT Dịch vụ và PT Xanh,Công ty Cổ phần VSC Green Logistics,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HTI,PT Hạ tầng IDICO,Công ty Cổ phần Đầu tư Phát triển Hạ tầng IDICO,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+INN,Bao bì và In Nông Nghiệp,Công ty Cổ phần Bao bì và In Nông nghiệp,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+KSB,Khoáng sản Bình Dương,Công ty Cổ phần Khoáng sản và Xây dựng Bình Dương,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+LHG,KCN Long Hậu,Công ty Cổ phần Long Hậu,HSX,8600,Bất động sản,Real Estate,false
+MAC,Tập đoàn Macstar,Công ty Cổ phần Tập đoàn Macstar,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+NST,Thuốc lá Ngân Sơn,Công ty Cổ phần Ngân Sơn,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+NTH,Thủy điện Nước Trong,Công ty Cổ phần Thủy điện Nước Trong,HNX,7500,Tiện ích,Utilities,false
+PBP,Bao bì Dầu khí VN,Công ty Cổ phần Bao bì Dầu khí Việt Nam,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PCE,Phân bón và Hóa chất DK Miền Trung,Công ty Cổ phần Phân bón và hóa chất dầu khí Miền Trung,HNX,1300,Hoá chất,Chemicals,false
+PLC,Hóa dầu Petrolimex,Tổng Công ty Hóa dầu Petrolimex - Công ty Cổ phần,HNX,1300,Hoá chất,Chemicals,false
+PMC,Pharmedic,Công ty Cổ phần Dược phẩm Dược liệu Pharmedic,HNX,4500,Y tế,Health Care,false
+PSE,Phân bón và hóa chất dầu khí Đông Nam Bộ,Công ty Cổ phần Phân bón và hóa chất dầu khí Đông Nam Bộ,HNX,1300,Hoá chất,Chemicals,false
+PVB,Bọc ống Dầu khí Việt Nam,Công ty Cổ phần Bọc ống Dầu khí Việt Nam,HNX,0500,Dầu khí,Oil & Gas,false
+QCG,Quốc Cường Gia Lai,Công ty Cổ phần Quốc Cường Gia Lai,HSX,8600,Bất động sản,Real Estate,false
+SD5,Sông Đà 5,Công ty Cổ phần Sông Đà 5,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SDG,Sadico Cần Thơ,Công ty Cổ phần Sadico Cần Thơ,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SDU,Đô thị Sông Đà,Công ty Cổ phần Đầu tư Xây dựng và Phát triển Đô thị Sông Đà,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SFN,Dệt lưới Sài Gòn,Công ty Cổ phần Dệt lưới Sài Gòn,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SRA,SARA Việt Nam,Công ty Cổ phần SARA Việt Nam,HNX,4500,Y tế,Health Care,false
+STG,Kho Vận Miền Nam,Công ty Cổ phần Kho Vận Miền Nam,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SVC,SAVICO,Công ty Cổ phần Dịch vụ tổng hợp Sài Gòn,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+SZB,Sonadezi Long Bình,Công ty Cổ phần Sonadezi Long Bình,HNX,8600,Bất động sản,Real Estate,false
+TCO,Janus Group,Công ty Cổ phần Janus Group,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+TTL,TCT Thăng Long,Tổng Công ty Thăng Long - Công ty Cổ phần,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TV2,Tư vấn XD Điện 2,Công ty Cổ phần Tư vấn Xây dựng Điện 2,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TVB,Chứng khoán T-Cap,Công ty Cổ phần Chứng khoán T-Cap,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VC2,Đầu tư và Xây dựng VINA2,Công ty Cổ phần Đầu tư và Xây dựng VINA2,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VC6,Visicons,Công ty cổ phần Xây dựng và Đầu tư Visicons,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VC9,Xây dựng số 9,Công ty Cổ phần Xây dựng số 9 - VC9,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VCC,Vinaconex 25,Công ty Cổ phần Vinaconex 25,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VIB,VIBBank,Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam,HSX,8300,Ngân hàng,Banks,true
+VNL,Vinalink Logistics,Công ty Cổ phần Logistics Vinalink,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VPG,Đầu tư TMại XNK Việt Phát,Công ty Cổ phần Đầu tư Thương mại Xuất nhập khẩu Việt Phát,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+WSS,Chứng khoán Phố Wall,Công ty Cổ phần Chứng khoán Phố Wall,HNX,8700,Dịch vụ tài chính,Financial Services,false
+ACC,Đầu tư và XD Bình Dương ACC,Công ty Cổ phần Đầu tư và Xây dựng Bình Dương ACC,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+AST,Dịch vụ Hàng không Taseco,Công ty Cổ phần Dịch vụ Hàng không Taseco,HSX,5300,Bán lẻ,Retail,false
+BFC,Phân bón Bình Điền,Công ty Cổ phần Phân bón Bình Điền,HSX,1300,Hoá chất,Chemicals,false
+BKG,Đầu tư BKG Việt Nam,Công ty Cổ phần Đầu tư BKG Việt Nam,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+BVS,Chứng khoán Bảo Việt,Công ty Cổ phần Chứng khoán Bảo Việt,HNX,8700,Dịch vụ tài chính,Financial Services,false
+CAP,Lâm nông sản Yên Bái,Công ty Cổ phần Lâm Nông sản Thực phẩm Yên Bái,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+CDN,Cảng Đà Nẵng,Công ty Cổ phần Cảng Đà Nẵng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CIA,DV Sân Bay Cam Ranh,Công ty Cổ Phần Dịch Vụ Sân Bay Quốc Tế Cam Ranh,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CMG,Tập đoàn Công nghệ CMC,Công ty Cổ phần Tập đoàn Công nghệ CMC,HSX,9500,Công nghệ thông tin,Technology,false
+DHM,Đầu tư và Thương mại DHM,Công ty Cổ phần Đầu tư và Thương mại DHM,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+DIH,PT Xây dựng Hội An,Công ty Cổ phần Đầu tư Phát triển Xây dựng - Hội An,HNX,8600,Bất động sản,Real Estate,false
+DQC,Tập đoàn Điện Quang,Công ty Cổ phần Tập đoàn Điện Quang,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+DTK,Vinacomin Power,Tổng Công ty Điện lực TKV - Công ty Cổ phần,HNX,7500,Tiện ích,Utilities,false
+FRT,Bán lẻ FPT,Công ty Cổ phần Bán lẻ Kỹ thuật số FPT,HSX,5300,Bán lẻ,Retail,false
+GLT,KT Điện Toàn Cầu,Công ty Cổ phần Kỹ thuật điện Toàn Cầu,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+GTA,Gỗ Thuận An,Công ty Cổ phần Chế biến Gỗ Thuận An,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+HLD,Bất động sản HUDLAND,Công ty Cổ phần Đầu tư và Phát triển Bất động sản HUDLAND,HNX,8600,Bất động sản,Real Estate,false
+HSL,Công nghệ Sinh học Helios,Công ty Cổ phần Công nghệ Sinh học Helios,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+HTL,Ô tô Trường Long,Công ty Cổ phần Kỹ thuật và Ô tô Trường Long,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+IDC,IDICO,Tổng Công ty IDICO - CTCP,HNX,8600,Bất động sản,Real Estate,false
+IDV,PT Hạ tầng Vĩnh Phúc,Công ty Cổ phần Phát triển Hạ tầng Vĩnh Phúc,HNX,8600,Bất động sản,Real Estate,false
+IPA,Tập đoàn Đầu tư I.P.A,Công ty Cổ phần Tập đoàn Đầu tư I.P.A,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+ITD,Công nghệ ITD,Công ty Cổ phần Công nghệ ITD,HSX,9500,Công nghệ thông tin,Technology,false
+KHG,Tập đoàn Khải Hoàn Land,Công ty Cổ phần Tập đoàn Khải Hoàn Land,HSX,8600,Bất động sản,Real Estate,false
+KTS,Đường Kon Tum,Công ty Cổ phần Đường Kon Tum,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+LHC,XD Thủy lợi Lâm Đồng,Công ty Cổ phần Đầu tư và Xây dựng Thủy lợi Lâm Đồng,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+MCC,Gạch ngói cao cấp,Công ty Cổ phần Gạch ngói cao cấp,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+NSC,Tập đoàn Giống cây trồng Việt Nam,Công ty Cổ phần Tập đoàn Giống cây trồng Việt Nam,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+PMB,Phân bón và Hóa chất Dầu khí Miền Bắc,Công ty Cổ phần Phân bón và Hóa chất Dầu khí Miền Bắc,HNX,1300,Hoá chất,Chemicals,false
+PMS,Cơ khí xăng dầu,Công ty Cổ phần Cơ khí Xăng dầu,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PSW,Phân bón hóa chất dầu khí Tây Nam Bộ,Công ty Cổ phần Phân bón và hóa chất dầu khí Tây Nam Bộ,HNX,1300,Hoá chất,Chemicals,false
+RAL,Bóng đèn Phích nước Rạng Đông,Công ty Cổ phần Bóng đèn Phích nước Rạng Đông,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+SFC,Nhiên liệu Sài Gòn,Công ty Cổ phần Nhiên liệu Sài Gòn,HSX,7500,Tiện ích,Utilities,false
+SGR,Địa ốc Sài Gòn,Công ty Cổ phần Tổng Công ty Cổ phần Địa ốc Sài Gòn,HSX,8600,Bất động sản,Real Estate,false
+SSB,SeABank,Ngân hàng Thương mại Cổ phần Đông Nam Á,HSX,8300,Ngân hàng,Banks,true
+TCH,ĐT DV Tài chính Hoàng Huy,Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy,HSX,8600,Bất động sản,Real Estate,false
+TDC,Becamex TDC,Công ty Cổ phần Kinh doanh và Phát triển Bình Dương,HSX,8600,Bất động sản,Real Estate,false
+THB,Bia Hà Nội - Thanh Hóa,Công ty Cổ phần Bia Hà Nội - Thanh Hóa,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+THG,XD Tiền Giang,Công ty Cổ phần Đầu tư và Xây dựng Tiền Giang,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+THT,Than Hà Tu,Công ty Cổ phần Than Hà Tu - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+TLG,Tập đoàn Thiên Long,Công ty Cổ phần Tập đoàn Thiên Long,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+TNC,Cao su Thống Nhất,Công ty Cổ phần Cao su Thống Nhất,HSX,1300,Hoá chất,Chemicals,false
+TNH,Tập đoàn Bệnh viện TNH,Công ty Cổ phần Tập đoàn Bệnh viện TNH,HSX,4500,Y tế,Health Care,false
+TPP,Nhựa Tân Phú VN,Công ty Cổ phần Tân Phú Việt Nam,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+TXM,Thạch cao Xi măng,Công ty Cổ phần VICEM Thạch cao Xi Măng,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VC3,Tập đoàn Nam Mê Kông,Công ty Cổ phần Tập đoàn Nam Mê Kông,HNX,8600,Bất động sản,Real Estate,false
+VIG,Chứng khoán Đầu tư Tài chính Việt Nam,Công ty Cổ phần Chứng khoán Đầu tư Tài chính Việt Nam,HNX,8700,Dịch vụ tài chính,Financial Services,false
+VPD,Phát triển Điện lực Việt Nam,Công ty Cổ phần Phát triển Điện lực Việt Nam,HSX,7500,Tiện ích,Utilities,false
+VPI,Đầu tư Văn Phú - Invest,Công ty Cổ phần Phát triển Bất động sản Văn Phú,HSX,8600,Bất động sản,Real Estate,false
+DSE,Chứng Khoán DNSE,Công ty Cổ phần Chứng khoán DNSE,HSX,8700,Dịch vụ tài chính,Financial Services,false
+AAM,Thủy sản Mekong,Công ty Cổ Phần Thủy Sản MeKong,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+ACL,Thủy sản CL An Giang,Công ty Cổ phần Xuất nhập khẩu Thủy sản Cửu Long An Giang,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+BCF,Thực phẩm Bích Chi,Công ty Cổ phần Thực phẩm Bích Chi,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+BMP,Nhựa Bình Minh,Công ty Cổ phần Nhựa Bình Minh,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BVH,Tập đoàn Bảo Việt,Tập đoàn Bảo Việt,HSX,8500,Bảo hiểm,Insurance,false
+CEO,Tập đoàn CEO,Công ty Cổ phần Tập đoàn C.E.O,HNX,8600,Bất động sản,Real Estate,false
+CMX,CAMIMEX Group,Công ty Cổ phần CAMIMEX Group,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+CNG,CNG Việt Nam,Công ty Cổ phần CNG Việt Nam,HSX,7500,Tiện ích,Utilities,false
+CTB,Bơm Hải Dương,Công ty Cổ phần Chế tạo Bơm Hải Dương,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+CTS,Chứng khoán Vietinbank,Công ty Cổ phần Chứng khoán Vietinbank,HSX,8700,Dịch vụ tài chính,Financial Services,false
+CVT,CMC JSC,Công ty Cổ phần CMC,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DHC,Đông Hải Bến Tre,Công ty Cổ phần Đông Hải Bến Tre,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+DTD,Đầu tư Phát triển Thành Đạt,Công ty Cổ phần Đầu tư Phát triển Thành Đạt,HNX,8600,Bất động sản,Real Estate,false
+DTT,Kỹ nghệ Đô Thành,Công ty Cổ phần Kỹ nghệ Đô Thành,HSX,1300,Hoá chất,Chemicals,false
+FCN,FECON CORP,Công ty Cổ phần Tập đoàn FECON,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+GEG,Điện Gia Lai,Công ty Cổ phần Điện Gia Lai,HSX,7500,Tiện ích,Utilities,false
+HAH,Vận tải và Xếp dỡ Hải An,Công ty Cổ phần Vận tải và Xếp dỡ Hải An,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HBS,Chứng khoán Hòa Bình,Công ty Cổ phần Chứng khoán Hòa Bình,HNX,8700,Dịch vụ tài chính,Financial Services,false
+HCT,TM - DV - Vận tải Xi măng Hải Phòng,Công ty Cổ phần Thương mại - Dịch vụ - Vận tải Xi măng Hải Phòng,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HDC,Phát triển Nhà Bà Rịa Vũng Tàu,Công ty Cổ phần Phát triển Nhà Bà Rịa Vũng Tàu,HSX,8600,Bất động sản,Real Estate,false
+HSG,Tập đoàn Hoa Sen,Công ty Cổ phần Tập đoàn Hoa Sen,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+HTN,Hưng Thịnh Incons,Công ty Cổ phần Hưng Thịnh Incons,HSX,8600,Bất động sản,Real Estate,false
+INC,Tư vấn Đầu tư IDICO,Công ty Cổ phần Tư vấn Đầu tư IDICO,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+KHP,Điện lực Khánh Hòa,Công ty Cổ phần Điện lực Khánh Hòa,HSX,7500,Tiện ích,Utilities,false
+KMR,MIRAE,Công ty Cổ phần Mirae,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+LIX,Bột Giặt LIX,Công ty Cổ phần Bột Giặt LIX,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+MVB,Mỏ Việt Bắc - TKV,Tổng Công ty Công nghiệp mỏ Việt Bắc TKV - Công ty Cổ phần,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+PDB,DIN Capital,Công ty Cổ phần Tập đoàn Đầu tư DIN Capital,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+PIA,Tin học Viễn thông Petrolimex,Công ty Cổ phần Tin học Viễn thông Petrolimex,HNX,6500,Viễn thông,Telecommunications,false
+PIT,XNK PETROLIMEX,Công ty Cổ phần Xuất nhập khẩu Petrolimex,HSX,5300,Bán lẻ,Retail,false
+PLX,Petrolimex,Tập đoàn Xăng dầu Việt Nam,HSX,0500,Dầu khí,Oil & Gas,false
+SAV,Savimex,Công ty Cổ phần Hợp tác Kinh tế và Xuất nhập khẩu Savimex,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+SED,Phát triển GD Phương Nam,Công ty Cổ phần Đầu tư và Phát triển Giáo dục Phương Nam,HNX,5500,Truyền thông,Media,false
+SHN,Đầu tư Tổng hợp Hà Nội,Công ty Cổ phần Đầu tư Tổng hợp Hà Nội,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+SJE,Sông Đà 11,Công ty Cổ phần Sông Đà 11,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SMC,Đầu tư Thương mại SMC,Công ty Cổ phần Đầu tư Thương mại SMC,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+SMT,SAMETEL,Công ty Cổ phần SAMETEL,HNX,9500,Công nghệ thông tin,Technology,false
+SSM,Kết cấu Thép VNECO,Công ty Cổ phần Chế tạo kết cấu thép VNECO.SSM,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+TPC,Nhựa Tân Đại Hưng,Công ty Cổ phần Nhựa Tân Đại Hưng,HSX,1300,Hoá chất,Chemicals,false
+TRA,Traphaco,Công ty Cổ phần Traphaco,HSX,4500,Y tế,Health Care,false
+TTC,Gạch men Thanh Thanh,Công ty Cổ phần Gạch men Thanh Thanh,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VBC,Nhựa - Bao bì Vinh,"Công ty Cổ phần Nhựa, Bao bì Vinh",HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VMC,VIMECO,Công ty Cổ phần VIMECO,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VNF,VINAFREIGHT,Công ty Cổ phần Vinafreight,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VRE,Vincom Retail,Công ty Cổ phần Vincom Retail,HSX,8600,Bất động sản,Real Estate,true
+VSH,Thủy điện Vĩnh Sơn - Sông Hinh,Công ty Cổ phần Thủy điện Vĩnh Sơn - Sông Hinh,HSX,7500,Tiện ích,Utilities,false
+SGC,Bánh phồng tôm Sa Giang,Công ty Cổ phần Xuất nhập khẩu Sa Giang,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+AMC,Khoáng sản Á Châu,Công ty Cổ phần Khoáng sản Á Châu,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+BCC,Xi măng Bỉm Sơn,Công ty Cổ phần Xi măng Bỉm Sơn,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+BPC,Bao bì Bỉm Sơn,Công ty Cổ phần Vicem Bao bì Bỉm Sơn,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+BSI,Chứng khoán BIDV,Công ty Cổ phần Chứng khoán BIDV,HSX,8700,Dịch vụ tài chính,Financial Services,false
+CII,Hạ tầng Kỹ thuật TP.HCM,Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DAD,Phát triển GD Đà Nẵng,Công ty Cổ phần Đầu tư và Phát triển Giáo dục Đà Nẵng,HNX,5500,Truyền thông,Media,false
+DAE,Sách Giáo dục Đà Nẵng,Công ty Cổ phần Sách Giáo dục tại Thành phố Đà Nẵng,HNX,5500,Truyền thông,Media,false
+DGC,Hóa chất Đức Giang,Công ty Cổ phần Tập đoàn Hóa chất Đức Giang,HSX,1300,Hoá chất,Chemicals,false
+DHA,Hóa An,Công ty Cổ phần Hóa An,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DRC,Cao su Đà Nẵng,Công ty Cổ phần Cao su Đà Nẵng,HSX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+FIR,Địa ốc First Real,Công ty Cổ phần Địa ốc First Real,HSX,8600,Bất động sản,Real Estate,false
+FMC,Thực phẩm Sao Ta,Công ty Cổ phần Thực phẩm Sao Ta,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+FPT,FPT Corp,Công ty Cổ phần FPT,HSX,9500,Công nghệ thông tin,Technology,true
+HDB,HDBank,Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh,HSX,8300,Ngân hàng,Banks,true
+HDG,Tập đoàn Hà Đô,Công ty Cổ phần Tập đoàn Hà Đô,HSX,7500,Tiện ích,Utilities,false
+HHC,Bánh kẹo Hải Hà,Công ty Cổ phần Bánh kẹo Hải Hà,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+HTC,Thương mại Hóc Môn,Công ty Cổ phần Thương mại Hóc Môn,HNX,7500,Tiện ích,Utilities,false
+HUB,Xây lắp Huế,Công ty Cổ phần Xây lắp Thừa Thiên Huế,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+HUT,Tasco- CTCP,Công ty Cổ phần Tasco,HNX,3300,Ô tô & Phụ tùng,Automobiles & Parts,false
+ITQ,Tập đoàn Thiên Quang,Công ty Cổ phần Tập đoàn Thiên Quang,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+KHS,Thủy sản Kiên Hùng,Công ty Cổ phần Kiên Hùng,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+KSF,Tập đoàn Sunshine,Công ty Cổ phần Tập đoàn Sunshine,HNX,8600,Bất động sản,Real Estate,false
+MCH,Hàng Tiêu Dùng MaSan,Công ty Cổ phần Hàng Tiêu Dùng MaSan,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,true
+MDC,Than Mông Dương,Công ty Cổ phần Than Mông Dương - Vinacomin,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+MKV,Dược Thú Y Cai Lậy,Công ty Cổ phần Dược Thú Y Cai Lậy,HNX,4500,Y tế,Health Care,false
+MSH,May Sông Hồng,Công ty Cổ phần May Sông Hồng,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+NAB,Ngân hàng Nam Á,Ngân hàng Thương mại Cổ phần Nam Á,HSX,8300,Ngân hàng,Banks,false
+NTC,KCN Nam Tân Uyên,Công ty Cổ phần Khu Công nghiệp Nam Tân Uyên,HSX,8600,Bất động sản,Real Estate,false
+NVB,Ngân hàng Quốc Dân,Ngân hàng Thương mại Cổ phần Quốc Dân,HNX,8300,Ngân hàng,Banks,false
+OCH,Khách sạn và Dịch vụ OCH,Công ty Cổ phần One Capital Hospitality,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+REE,Cơ Điện Lạnh REE,Công ty Cổ phần Cơ điện Lạnh,HSX,7500,Tiện ích,Utilities,false
+SEB,Điện miền Trung,Công ty Cổ phần Đầu tư và Phát triển Điện Miền Trung,HNX,7500,Tiện ích,Utilities,false
+SFG,Phân bón Miền Nam,Công ty Cổ phần Phân bón Miền Nam,HSX,1300,Hoá chất,Chemicals,false
+SRF,SEAREFICO,Công ty Cổ phần Searefico,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+STB,NH Sài Gòn Tài Lộc (SACOMBANK),Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc,HSX,8300,Ngân hàng,Banks,true
+TIX,TANIMEX,Công ty Cổ phần Sản xuất Kinh doanh Xuất nhập khẩu Dịch vụ và Đầu tư Tân Bình,HSX,8600,Bất động sản,Real Estate,false
+TMP,Thủy điện Thác Mơ,Công ty Cổ phần Thủy điện Thác Mơ,HSX,7500,Tiện ích,Utilities,false
+TTH,TM và DV Tiến Thành,Công ty Cổ phần Thương mại và Dịch vụ Tiến Thành,HNX,1700,Tài nguyên cơ bản,Basic Resources,false
+TVS,Chứng khoán Thiên Việt,Công ty Cổ phần Chứng khoán Thiên Việt,HSX,8700,Dịch vụ tài chính,Financial Services,false
+UNI,Đầu tư và Phát triển Sao Mai Việt,Công ty Cổ phần Đầu tư và Phát triển Sao Mai Việt,HNX,9500,Công nghệ thông tin,Technology,false
+VCB,Vietcombank,Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam,HSX,8300,Ngân hàng,Banks,true
+VDL,Thực phẩm Lâm Đồng,Công ty Cổ phần Thực phẩm Lâm Đồng,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+VDP,Dược phẩm VIDIPHA,Công ty Cổ phần Dược phẩm Trung ương VIDIPHA,HSX,4500,Y tế,Health Care,false
+VDS,Chứng khoán Rồng Việt,Công ty Cổ phần Chứng khoán Rồng Việt,HSX,8700,Dịch vụ tài chính,Financial Services,false
+VE4,Xây dựng điện VNECO4,Công ty Cổ phần Xây dựng điện VNECO4,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+VJC,Vietjet Air,Công ty Cổ phần Hàng không Vietjet,HSX,5700,Du lịch & Giải trí,Travel & Leisure,true
+VNT,Vận tải ngoại thương,Công ty Cổ phần Giao nhận Vận tải Ngoại Thương,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VSA,Đại lý Hàng hải VN,Công ty Cổ phần Đại lý Hàng hải Việt Nam,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VTC,Viễn thông VTC,Công ty Cổ phần Viễn Thông VTC,HNX,9500,Công nghệ thông tin,Technology,false
+VTV,Năng lượng và Môi trường VICEM,Công ty Cổ phần Năng lượng và Môi trường VICEM,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CCC,Xây Dựng CDC,Công ty Cổ Phần Xây Dựng CDC,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CRV,Tập đoàn Bất động sản CRV,Công ty Cổ phần Tập đoàn Bất động sản CRV,HSX,8600,Bất động sản,Real Estate,false
+MZG,Miza Corp,Công ty Cổ Phần Miza,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+AFX,XNK Nông sản Thực phẩm An Giang,Công ty Cổ phần Xuất Nhập khẩu Nông sản Thực phẩm An Giang,HSX,5300,Bán lẻ,Retail,false
+AGG,Bất động sản An Gia,Công ty Cổ phần Đầu tư và Phát triển Bất động sản An Gia,HSX,8600,Bất động sản,Real Estate,false
+ALT,Văn hóa Tân Bình,Công ty Cổ phần Văn hóa Tân Bình,HNX,5500,Truyền thông,Media,false
+BMJ,Khoáng sản Miền Đông AHP,Công ty Cổ phần Khoáng sản Miền Đông AHP,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+CIG,Xây dựng COMA 18,Công ty Cổ phần COMA 18,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CPC,Thuốc sát trùng Cần Thơ,Công ty Cổ phần Thuốc sát trùng Cần Thơ,HNX,1300,Hoá chất,Chemicals,false
+CRC,Create Capital Việt Nam,Công ty Cổ phần Create Capital Việt Nam,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+CTP,CTP Group,Công ty Cổ phần Tập đoàn CTP Group,HNX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+DC4,Dicera Holdings,Công ty Cổ phần Dicera Holdings,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+DCL,Dược phẩm Cửu Long,Công ty Cổ phần Dược phẩm Cửu Long,HSX,4500,Y tế,Health Care,false
+DTL,Đại Thiên Lộc,Công ty Cổ phần Đại Thiên Lộc,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+FTS,Chứng khoán FPT,Công ty Cổ phần Chứng khoán FPT,HSX,8700,Dịch vụ tài chính,Financial Services,false
+GEX,Tập đoàn Gelex,Công ty Cổ phần Tập đoàn Gelex,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HHP,HHP Global,Công ty Cổ phần HHP Global,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+HJS,Thủy điện Nậm Mu,Công ty Cổ phần Thủy điện Nậm Mu,HNX,7500,Tiện ích,Utilities,false
+HMH,Tập đoàn Hải Minh,Công ty Cổ phần Hải Minh,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+HNA,Thủy điện Hủa Na,Công ty Cổ phần Thủy điện Hủa Na,HSX,7500,Tiện ích,Utilities,false
+HTG,Dệt may Hòa Thọ,Tổng Công ty Cổ phần Dệt may Hòa Thọ,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+ICG,Xây dựng Sông Hồng,Công ty Cổ phần Xây dựng Sông Hồng,HNX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+KDH,Nhà Khang Điền,Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền,HSX,8600,Bất động sản,Real Estate,false
+LBE,Thương mại và Dịch vụ LVA,Công ty Cổ phần Thương mại và Dịch vụ LVA,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+MED,Dược Mediplantex,Công ty Cổ phần Dược Trung ương Mediplantex,HNX,4500,Y tế,Health Care,false
+MSB,MSB Bank,Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam,HSX,8300,Ngân hàng,Banks,false
+NAP,Cảng Nghệ Tĩnh,Công ty Cổ phần Cảng Nghệ Tĩnh,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+NBW,Cấp nước Nhà Bè,Công ty Cổ phần Cấp nước Nhà Bè,HNX,7500,Tiện ích,Utilities,false
+NCT,DV Hàng hóa Nội Bài,Công ty Cổ phần Dịch vụ Hàng hóa Nội Bài,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+NET,Bột giặt Net,Công ty Cổ phần Bột giặt Net,HNX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+PDV,Vận tải Phương Đông Việt,Công ty Cổ phần Vận tải và Tiếp vận Phương Đông Việt,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PPS,DVKT Điện lực Dầu khí,Công ty Cổ phần Dịch vụ Kỹ thuật Điện lực Dầu khí Việt Nam,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+PPT,Petro Times,Công ty cổ phần Petro Times,HNX,7500,Tiện ích,Utilities,false
+PSD,Phân phối Tổng hợp Dầu khí,Công ty Cổ phần Dịch vụ Phân phối Tổng hợp Dầu khí,HNX,5300,Bán lẻ,Retail,false
+PVG,Kinh doanh LPG Việt Nam,Công ty Cổ phần Kinh doanh LPG Việt Nam,HNX,7500,Tiện ích,Utilities,false
+PVI,PVI Holdings,Công ty Cổ phần PVI,HNX,8500,Bảo hiểm,Insurance,false
+PVP,Vận tải Dầu khí Thái Bình Dương,Công ty Cổ phần Vận tải Dầu khí Thái Bình Dương,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+QNP,Cảng Quy Nhơn,Công ty Cổ phần Cảng Quy Nhơn,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+SCR,TTC Land,Công ty Cổ phần Địa Ốc Sài Gòn Thương Tín,HSX,8600,Bất động sản,Real Estate,false
+SCS,DV Hàng hóa Sài Gòn,Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn,HSX,5700,Du lịch & Giải trí,Travel & Leisure,false
+SHA,Sơn Hà Sài Gòn,Công ty Cổ phần Sơn Hà Sài Gòn,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+SHB,SHB,Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội,HSX,8300,Ngân hàng,Banks,true
+STK,Sợi Thế Kỷ,Công ty Cổ phần Sợi Thế Kỷ,HSX,3700,Hàng cá nhân & Gia dụng,Personal & Household Goods,false
+SVT,Công nghệ SG Viễn Đông,Công ty Cổ phần Công nghệ Sài Gòn Viễn Đông,HSX,5300,Bán lẻ,Retail,false
+TCX,Chứng khoán TCBS,Công ty Cổ phần Chứng khoán Kỹ Thương,HSX,8700,Dịch vụ tài chính,Financial Services,true
+TTF,Gỗ Trường Thành,Công ty Cổ phần Tập đoàn Kỹ nghệ Gỗ Trường Thành,HSX,1700,Tài nguyên cơ bản,Basic Resources,false
+VMS,Phát triển Hàng Hải,Công ty Cổ phần Phát triển Hàng Hải,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VNC,VINACONTROL,Công ty Cổ phần Tập đoàn Vinacontrol,HNX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VNR,Tái bảo hiểm Quốc gia,Tổng Công ty Cổ phần Tái bảo hiểm Quốc gia Việt Nam,HNX,8500,Bảo hiểm,Insurance,false
+VPL,Vinpearl,Công ty Cổ phần Vinpearl,HSX,5700,Du lịch & Giải trí,Travel & Leisure,true
+VSC,VICONSHIP,Công ty Cổ phần Container Việt Nam,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+VTP,Bưu chính Viettel,Tổng Công ty Cổ phần Bưu chính Viettel,HSX,2700,Hàng & Dịch vụ công nghiệp,Industrial Goods & Services,false
+DVM,Dược liệu Việt Nam,Công ty Cổ phần Dược liệu Việt Nam,HNX,4500,Y tế,Health Care,false
+PCH,Picomat Holding,Công ty Cổ phần Picomat Holding,HNX,1300,Hoá chất,Chemicals,false
+RYG,Sản xuất và Đầu tư Hoàng Gia,Công ty Cổ phần Sản xuất và Đầu tư Hoàng Gia,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+TSA,Đầu Tư Và Xây Lắp Trường Sơn,Công ty Cổ Phần Đầu Tư Và Xây Lắp Trường Sơn,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+ECO,Ecoplastic VN,Công ty Cổ Phần Nhựa Sinh Thái Việt Nam,HSX,1300,Hoá chất,Chemicals,false
+HPA,Phát triển Nông nghiệp Hoà Phát,Công ty Cổ phần Phát triển Nông nghiệp Hoà Phát,HSX,3500,Thực phẩm & Đồ uống,Food & Beverage,false
+LPS,Chứng khoán LPS,Công ty Cổ phần Chứng khoán LPS,HSX,8700,Dịch vụ tài chính,Financial Services,false
+AMY,Công ty cổ phần Công nghiệp Á Mỹ,Công ty cổ phần Công nghiệp Á Mỹ,HSX,2300,Xây dựng & Vật liệu,Construction & Materials,false
+SIP,Đầu tư Sài Gòn VRG,Công ty Cổ phần Đầu tư Sài Gòn VRG,HSX,8600,Bất động sản,Real Estate,false

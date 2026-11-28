@@ -1,0 +1,1621 @@
+period,sector_a,sector_b,corr
+Toàn kỳ,Bán lẻ,Bán lẻ,1.0
+Toàn kỳ,Bán lẻ,Bảo hiểm,0.5142663434012321
+Toàn kỳ,Bán lẻ,Bất động sản,0.6401569453287996
+Toàn kỳ,Bán lẻ,Công nghệ thông tin,0.5300959424849228
+Toàn kỳ,Bán lẻ,Du lịch & Giải trí,0.5206355028690887
+Toàn kỳ,Bán lẻ,Dầu khí,0.5090857778530571
+Toàn kỳ,Bán lẻ,Dịch vụ tài chính,0.5767317702121981
+Toàn kỳ,Bán lẻ,Hoá chất,0.6318856252078632
+Toàn kỳ,Bán lẻ,Hàng & Dịch vụ công nghiệp,0.630386634402315
+Toàn kỳ,Bán lẻ,Hàng cá nhân & Gia dụng,0.6170654916976168
+Toàn kỳ,Bán lẻ,Ngân hàng,0.5526803522042545
+Toàn kỳ,Bán lẻ,Thực phẩm & Đồ uống,0.6531573383193444
+Toàn kỳ,Bán lẻ,Tiện ích,0.6362554119108331
+Toàn kỳ,Bán lẻ,Truyền thông,0.19742793027542507
+Toàn kỳ,Bán lẻ,Tài nguyên cơ bản,0.582160943695203
+Toàn kỳ,Bán lẻ,Xây dựng & Vật liệu,0.6502974042604657
+Toàn kỳ,Bán lẻ,Y tế,0.45805829616936494
+Toàn kỳ,Bán lẻ,Ô tô & Phụ tùng,0.5619408341902346
+Toàn kỳ,Bảo hiểm,Bán lẻ,0.5142663434012321
+Toàn kỳ,Bảo hiểm,Bảo hiểm,1.0
+Toàn kỳ,Bảo hiểm,Bất động sản,0.5610022431582891
+Toàn kỳ,Bảo hiểm,Công nghệ thông tin,0.49292918468574
+Toàn kỳ,Bảo hiểm,Du lịch & Giải trí,0.4472783015164903
+Toàn kỳ,Bảo hiểm,Dầu khí,0.4658355092271464
+Toàn kỳ,Bảo hiểm,Dịch vụ tài chính,0.5079897771312016
+Toàn kỳ,Bảo hiểm,Hoá chất,0.554701029795604
+Toàn kỳ,Bảo hiểm,Hàng & Dịch vụ công nghiệp,0.5443095106150677
+Toàn kỳ,Bảo hiểm,Hàng cá nhân & Gia dụng,0.5218469438419336
+Toàn kỳ,Bảo hiểm,Ngân hàng,0.519233227519067
+Toàn kỳ,Bảo hiểm,Thực phẩm & Đồ uống,0.5889389312382406
+Toàn kỳ,Bảo hiểm,Tiện ích,0.5861545378697958
+Toàn kỳ,Bảo hiểm,Truyền thông,0.14161535741812487
+Toàn kỳ,Bảo hiểm,Tài nguyên cơ bản,0.5245962099933928
+Toàn kỳ,Bảo hiểm,Xây dựng & Vật liệu,0.5772346789610001
+Toàn kỳ,Bảo hiểm,Y tế,0.41939812374688795
+Toàn kỳ,Bảo hiểm,Ô tô & Phụ tùng,0.4944163051815772
+Toàn kỳ,Bất động sản,Bán lẻ,0.6401569453287996
+Toàn kỳ,Bất động sản,Bảo hiểm,0.5610022431582891
+Toàn kỳ,Bất động sản,Bất động sản,1.0
+Toàn kỳ,Bất động sản,Công nghệ thông tin,0.6655758111270972
+Toàn kỳ,Bất động sản,Du lịch & Giải trí,0.6015542183410343
+Toàn kỳ,Bất động sản,Dầu khí,0.5545955386642345
+Toàn kỳ,Bất động sản,Dịch vụ tài chính,0.7617829619700173
+Toàn kỳ,Bất động sản,Hoá chất,0.7595067351795944
+Toàn kỳ,Bất động sản,Hàng & Dịch vụ công nghiệp,0.741847534502792
+Toàn kỳ,Bất động sản,Hàng cá nhân & Gia dụng,0.6934409607959816
+Toàn kỳ,Bất động sản,Ngân hàng,0.6685016958008039
+Toàn kỳ,Bất động sản,Thực phẩm & Đồ uống,0.7641285698839076
+Toàn kỳ,Bất động sản,Tiện ích,0.7148223377564709
+Toàn kỳ,Bất động sản,Truyền thông,0.2563134678914702
+Toàn kỳ,Bất động sản,Tài nguyên cơ bản,0.7558320860795488
+Toàn kỳ,Bất động sản,Xây dựng & Vật liệu,0.8845340988980922
+Toàn kỳ,Bất động sản,Y tế,0.6254050465254472
+Toàn kỳ,Bất động sản,Ô tô & Phụ tùng,0.7306132752200379
+Toàn kỳ,Công nghệ thông tin,Bán lẻ,0.5300959424849228
+Toàn kỳ,Công nghệ thông tin,Bảo hiểm,0.49292918468574
+Toàn kỳ,Công nghệ thông tin,Bất động sản,0.6655758111270972
+Toàn kỳ,Công nghệ thông tin,Công nghệ thông tin,1.0
+Toàn kỳ,Công nghệ thông tin,Du lịch & Giải trí,0.485029248411597
+Toàn kỳ,Công nghệ thông tin,Dầu khí,0.4533169591179053
+Toàn kỳ,Công nghệ thông tin,Dịch vụ tài chính,0.5960794410677547
+Toàn kỳ,Công nghệ thông tin,Hoá chất,0.6035989025366039
+Toàn kỳ,Công nghệ thông tin,Hàng & Dịch vụ công nghiệp,0.6140167156899385
+Toàn kỳ,Công nghệ thông tin,Hàng cá nhân & Gia dụng,0.5668814379116023
+Toàn kỳ,Công nghệ thông tin,Ngân hàng,0.5437798662460991
+Toàn kỳ,Công nghệ thông tin,Thực phẩm & Đồ uống,0.6099976870800421
+Toàn kỳ,Công nghệ thông tin,Tiện ích,0.5909918991839935
+Toàn kỳ,Công nghệ thông tin,Truyền thông,0.1913475206652757
+Toàn kỳ,Công nghệ thông tin,Tài nguyên cơ bản,0.5974521712955677
+Toàn kỳ,Công nghệ thông tin,Xây dựng & Vật liệu,0.6613647372351585
+Toàn kỳ,Công nghệ thông tin,Y tế,0.5027265786179554
+Toàn kỳ,Công nghệ thông tin,Ô tô & Phụ tùng,0.5645161200871105
+Toàn kỳ,Du lịch & Giải trí,Bán lẻ,0.5206355028690887
+Toàn kỳ,Du lịch & Giải trí,Bảo hiểm,0.4472783015164903
+Toàn kỳ,Du lịch & Giải trí,Bất động sản,0.6015542183410343
+Toàn kỳ,Du lịch & Giải trí,Công nghệ thông tin,0.485029248411597
+Toàn kỳ,Du lịch & Giải trí,Du lịch & Giải trí,1.0
+Toàn kỳ,Du lịch & Giải trí,Dầu khí,0.42518208207488334
+Toàn kỳ,Du lịch & Giải trí,Dịch vụ tài chính,0.5271641876518156
+Toàn kỳ,Du lịch & Giải trí,Hoá chất,0.5498829896820242
+Toàn kỳ,Du lịch & Giải trí,Hàng & Dịch vụ công nghiệp,0.5535719574998199
+Toàn kỳ,Du lịch & Giải trí,Hàng cá nhân & Gia dụng,0.519213687182087
+Toàn kỳ,Du lịch & Giải trí,Ngân hàng,0.5281212568630382
+Toàn kỳ,Du lịch & Giải trí,Thực phẩm & Đồ uống,0.5698391154478772
+Toàn kỳ,Du lịch & Giải trí,Tiện ích,0.5297413200740144
+Toàn kỳ,Du lịch & Giải trí,Truyền thông,0.19342412621435548
+Toàn kỳ,Du lịch & Giải trí,Tài nguyên cơ bản,0.5415637688384958
+Toàn kỳ,Du lịch & Giải trí,Xây dựng & Vật liệu,0.6139751980381253
+Toàn kỳ,Du lịch & Giải trí,Y tế,0.4444556852863344
+Toàn kỳ,Du lịch & Giải trí,Ô tô & Phụ tùng,0.5046346130119066
+Toàn kỳ,Dầu khí,Bán lẻ,0.5090857778530571
+Toàn kỳ,Dầu khí,Bảo hiểm,0.4658355092271464
+Toàn kỳ,Dầu khí,Bất động sản,0.5545955386642345
+Toàn kỳ,Dầu khí,Công nghệ thông tin,0.4533169591179053
+Toàn kỳ,Dầu khí,Du lịch & Giải trí,0.42518208207488334
+Toàn kỳ,Dầu khí,Dầu khí,1.0
+Toàn kỳ,Dầu khí,Dịch vụ tài chính,0.5157523944378609
+Toàn kỳ,Dầu khí,Hoá chất,0.6081290244545341
+Toàn kỳ,Dầu khí,Hàng & Dịch vụ công nghiệp,0.582118511508145
+Toàn kỳ,Dầu khí,Hàng cá nhân & Gia dụng,0.5104405262634079
+Toàn kỳ,Dầu khí,Ngân hàng,0.4950916405395194
+Toàn kỳ,Dầu khí,Thực phẩm & Đồ uống,0.5543868517257073
+Toàn kỳ,Dầu khí,Tiện ích,0.6773384973468822
+Toàn kỳ,Dầu khí,Truyền thông,0.1613418296605359
+Toàn kỳ,Dầu khí,Tài nguyên cơ bản,0.5296145796599208
+Toàn kỳ,Dầu khí,Xây dựng & Vật liệu,0.5542809564401547
+Toàn kỳ,Dầu khí,Y tế,0.41280990141083673
+Toàn kỳ,Dầu khí,Ô tô & Phụ tùng,0.519621531860172
+Toàn kỳ,Dịch vụ tài chính,Bán lẻ,0.5767317702121981
+Toàn kỳ,Dịch vụ tài chính,Bảo hiểm,0.5079897771312016
+Toàn kỳ,Dịch vụ tài chính,Bất động sản,0.7617829619700173
+Toàn kỳ,Dịch vụ tài chính,Công nghệ thông tin,0.5960794410677547
+Toàn kỳ,Dịch vụ tài chính,Du lịch & Giải trí,0.5271641876518156
+Toàn kỳ,Dịch vụ tài chính,Dầu khí,0.5157523944378609
+Toàn kỳ,Dịch vụ tài chính,Dịch vụ tài chính,1.0
+Toàn kỳ,Dịch vụ tài chính,Hoá chất,0.6627004140661806
+Toàn kỳ,Dịch vụ tài chính,Hàng & Dịch vụ công nghiệp,0.668403353283702
+Toàn kỳ,Dịch vụ tài chính,Hàng cá nhân & Gia dụng,0.5947522965772917
+Toàn kỳ,Dịch vụ tài chính,Ngân hàng,0.7118723253340848
+Toàn kỳ,Dịch vụ tài chính,Thực phẩm & Đồ uống,0.6710818731576986
+Toàn kỳ,Dịch vụ tài chính,Tiện ích,0.6259718792184755
+Toàn kỳ,Dịch vụ tài chính,Truyền thông,0.2253494881868945
+Toàn kỳ,Dịch vụ tài chính,Tài nguyên cơ bản,0.6722859864748482
+Toàn kỳ,Dịch vụ tài chính,Xây dựng & Vật liệu,0.7372940691747926
+Toàn kỳ,Dịch vụ tài chính,Y tế,0.5430536270209683
+Toàn kỳ,Dịch vụ tài chính,Ô tô & Phụ tùng,0.6295510352806923
+Toàn kỳ,Hoá chất,Bán lẻ,0.6318856252078632
+Toàn kỳ,Hoá chất,Bảo hiểm,0.554701029795604
+Toàn kỳ,Hoá chất,Bất động sản,0.7595067351795944
+Toàn kỳ,Hoá chất,Công nghệ thông tin,0.6035989025366039
+Toàn kỳ,Hoá chất,Du lịch & Giải trí,0.5498829896820242
+Toàn kỳ,Hoá chất,Dầu khí,0.6081290244545341
+Toàn kỳ,Hoá chất,Dịch vụ tài chính,0.6627004140661806
+Toàn kỳ,Hoá chất,Hoá chất,1.0
+Toàn kỳ,Hoá chất,Hàng & Dịch vụ công nghiệp,0.7289908746718023
+Toàn kỳ,Hoá chất,Hàng cá nhân & Gia dụng,0.6711995858953067
+Toàn kỳ,Hoá chất,Ngân hàng,0.5833809925077049
+Toàn kỳ,Hoá chất,Thực phẩm & Đồ uống,0.7435147893197667
+Toàn kỳ,Hoá chất,Tiện ích,0.7404778742714939
+Toàn kỳ,Hoá chất,Truyền thông,0.215430893598305
+Toàn kỳ,Hoá chất,Tài nguyên cơ bản,0.7124709757047311
+Toàn kỳ,Hoá chất,Xây dựng & Vật liệu,0.7719574759605834
+Toàn kỳ,Hoá chất,Y tế,0.5919124925958642
+Toàn kỳ,Hoá chất,Ô tô & Phụ tùng,0.6756411784969112
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Bán lẻ,0.630386634402315
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Bảo hiểm,0.5443095106150677
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Bất động sản,0.741847534502792
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Công nghệ thông tin,0.6140167156899385
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Du lịch & Giải trí,0.5535719574998199
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Dầu khí,0.582118511508145
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Dịch vụ tài chính,0.668403353283702
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Hoá chất,0.7289908746718023
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Hàng & Dịch vụ công nghiệp,1.0
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Hàng cá nhân & Gia dụng,0.6582516306550144
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Ngân hàng,0.5864759173734064
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Thực phẩm & Đồ uống,0.7196262654893868
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Tiện ích,0.7154343075931167
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Truyền thông,0.2519404177162525
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Tài nguyên cơ bản,0.6959065934748186
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Xây dựng & Vật liệu,0.7686017412869959
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Y tế,0.5650102679391541
+Toàn kỳ,Hàng & Dịch vụ công nghiệp,Ô tô & Phụ tùng,0.6406338943546214
+Toàn kỳ,Hàng cá nhân & Gia dụng,Bán lẻ,0.6170654916976168
+Toàn kỳ,Hàng cá nhân & Gia dụng,Bảo hiểm,0.5218469438419336
+Toàn kỳ,Hàng cá nhân & Gia dụng,Bất động sản,0.6934409607959816
+Toàn kỳ,Hàng cá nhân & Gia dụng,Công nghệ thông tin,0.5668814379116023
+Toàn kỳ,Hàng cá nhân & Gia dụng,Du lịch & Giải trí,0.519213687182087
+Toàn kỳ,Hàng cá nhân & Gia dụng,Dầu khí,0.5104405262634079
+Toàn kỳ,Hàng cá nhân & Gia dụng,Dịch vụ tài chính,0.5947522965772917
+Toàn kỳ,Hàng cá nhân & Gia dụng,Hoá chất,0.6711995858953067
+Toàn kỳ,Hàng cá nhân & Gia dụng,Hàng & Dịch vụ công nghiệp,0.6582516306550144
+Toàn kỳ,Hàng cá nhân & Gia dụng,Hàng cá nhân & Gia dụng,1.0
+Toàn kỳ,Hàng cá nhân & Gia dụng,Ngân hàng,0.5863657779267852
+Toàn kỳ,Hàng cá nhân & Gia dụng,Thực phẩm & Đồ uống,0.7089885052688766
+Toàn kỳ,Hàng cá nhân & Gia dụng,Tiện ích,0.66838968965734
+Toàn kỳ,Hàng cá nhân & Gia dụng,Truyền thông,0.1984677224085157
+Toàn kỳ,Hàng cá nhân & Gia dụng,Tài nguyên cơ bản,0.6372999960389064
+Toàn kỳ,Hàng cá nhân & Gia dụng,Xây dựng & Vật liệu,0.7173784665683292
+Toàn kỳ,Hàng cá nhân & Gia dụng,Y tế,0.5250736955275682
+Toàn kỳ,Hàng cá nhân & Gia dụng,Ô tô & Phụ tùng,0.6287431191122352
+Toàn kỳ,Ngân hàng,Bán lẻ,0.5526803522042545
+Toàn kỳ,Ngân hàng,Bảo hiểm,0.519233227519067
+Toàn kỳ,Ngân hàng,Bất động sản,0.6685016958008039
+Toàn kỳ,Ngân hàng,Công nghệ thông tin,0.5437798662460991
+Toàn kỳ,Ngân hàng,Du lịch & Giải trí,0.5281212568630382
+Toàn kỳ,Ngân hàng,Dầu khí,0.4950916405395194
+Toàn kỳ,Ngân hàng,Dịch vụ tài chính,0.7118723253340848
+Toàn kỳ,Ngân hàng,Hoá chất,0.5833809925077049
+Toàn kỳ,Ngân hàng,Hàng & Dịch vụ công nghiệp,0.5864759173734064
+Toàn kỳ,Ngân hàng,Hàng cá nhân & Gia dụng,0.5863657779267852
+Toàn kỳ,Ngân hàng,Ngân hàng,1.0
+Toàn kỳ,Ngân hàng,Thực phẩm & Đồ uống,0.6349293635065671
+Toàn kỳ,Ngân hàng,Tiện ích,0.6016797172621738
+Toàn kỳ,Ngân hàng,Truyền thông,0.16414040323624995
+Toàn kỳ,Ngân hàng,Tài nguyên cơ bản,0.6011049834171872
+Toàn kỳ,Ngân hàng,Xây dựng & Vật liệu,0.6371966063311157
+Toàn kỳ,Ngân hàng,Y tế,0.48415092920574143
+Toàn kỳ,Ngân hàng,Ô tô & Phụ tùng,0.5761468102206391
+Toàn kỳ,Thực phẩm & Đồ uống,Bán lẻ,0.6531573383193444
+Toàn kỳ,Thực phẩm & Đồ uống,Bảo hiểm,0.5889389312382406
+Toàn kỳ,Thực phẩm & Đồ uống,Bất động sản,0.7641285698839076
+Toàn kỳ,Thực phẩm & Đồ uống,Công nghệ thông tin,0.6099976870800421
+Toàn kỳ,Thực phẩm & Đồ uống,Du lịch & Giải trí,0.5698391154478772
+Toàn kỳ,Thực phẩm & Đồ uống,Dầu khí,0.5543868517257073
+Toàn kỳ,Thực phẩm & Đồ uống,Dịch vụ tài chính,0.6710818731576986
+Toàn kỳ,Thực phẩm & Đồ uống,Hoá chất,0.7435147893197667
+Toàn kỳ,Thực phẩm & Đồ uống,Hàng & Dịch vụ công nghiệp,0.7196262654893868
+Toàn kỳ,Thực phẩm & Đồ uống,Hàng cá nhân & Gia dụng,0.7089885052688766
+Toàn kỳ,Thực phẩm & Đồ uống,Ngân hàng,0.6349293635065671
+Toàn kỳ,Thực phẩm & Đồ uống,Thực phẩm & Đồ uống,1.0
+Toàn kỳ,Thực phẩm & Đồ uống,Tiện ích,0.7260830808125612
+Toàn kỳ,Thực phẩm & Đồ uống,Truyền thông,0.23013530054594072
+Toàn kỳ,Thực phẩm & Đồ uống,Tài nguyên cơ bản,0.7078232229199438
+Toàn kỳ,Thực phẩm & Đồ uống,Xây dựng & Vật liệu,0.7729838255590047
+Toàn kỳ,Thực phẩm & Đồ uống,Y tế,0.5785999499820569
+Toàn kỳ,Thực phẩm & Đồ uống,Ô tô & Phụ tùng,0.6770140935163377
+Toàn kỳ,Tiện ích,Bán lẻ,0.6362554119108331
+Toàn kỳ,Tiện ích,Bảo hiểm,0.5861545378697958
+Toàn kỳ,Tiện ích,Bất động sản,0.7148223377564709
+Toàn kỳ,Tiện ích,Công nghệ thông tin,0.5909918991839935
+Toàn kỳ,Tiện ích,Du lịch & Giải trí,0.5297413200740144
+Toàn kỳ,Tiện ích,Dầu khí,0.6773384973468822
+Toàn kỳ,Tiện ích,Dịch vụ tài chính,0.6259718792184755
+Toàn kỳ,Tiện ích,Hoá chất,0.7404778742714939
+Toàn kỳ,Tiện ích,Hàng & Dịch vụ công nghiệp,0.7154343075931167
+Toàn kỳ,Tiện ích,Hàng cá nhân & Gia dụng,0.66838968965734
+Toàn kỳ,Tiện ích,Ngân hàng,0.6016797172621738
+Toàn kỳ,Tiện ích,Thực phẩm & Đồ uống,0.7260830808125612
+Toàn kỳ,Tiện ích,Tiện ích,1.0
+Toàn kỳ,Tiện ích,Truyền thông,0.18652228852900984
+Toàn kỳ,Tiện ích,Tài nguyên cơ bản,0.6825150228879818
+Toàn kỳ,Tiện ích,Xây dựng & Vật liệu,0.7359985788525237
+Toàn kỳ,Tiện ích,Y tế,0.5343633702645494
+Toàn kỳ,Tiện ích,Ô tô & Phụ tùng,0.6405904148742326
+Toàn kỳ,Truyền thông,Bán lẻ,0.19742793027542507
+Toàn kỳ,Truyền thông,Bảo hiểm,0.14161535741812487
+Toàn kỳ,Truyền thông,Bất động sản,0.2563134678914702
+Toàn kỳ,Truyền thông,Công nghệ thông tin,0.1913475206652757
+Toàn kỳ,Truyền thông,Du lịch & Giải trí,0.19342412621435548
+Toàn kỳ,Truyền thông,Dầu khí,0.1613418296605359
+Toàn kỳ,Truyền thông,Dịch vụ tài chính,0.2253494881868945
+Toàn kỳ,Truyền thông,Hoá chất,0.215430893598305
+Toàn kỳ,Truyền thông,Hàng & Dịch vụ công nghiệp,0.2519404177162525
+Toàn kỳ,Truyền thông,Hàng cá nhân & Gia dụng,0.1984677224085157
+Toàn kỳ,Truyền thông,Ngân hàng,0.16414040323624995
+Toàn kỳ,Truyền thông,Thực phẩm & Đồ uống,0.23013530054594072
+Toàn kỳ,Truyền thông,Tiện ích,0.18652228852900984
+Toàn kỳ,Truyền thông,Truyền thông,1.0
+Toàn kỳ,Truyền thông,Tài nguyên cơ bản,0.2541627400688542
+Toàn kỳ,Truyền thông,Xây dựng & Vật liệu,0.2681675889200196
+Toàn kỳ,Truyền thông,Y tế,0.1846091340978084
+Toàn kỳ,Truyền thông,Ô tô & Phụ tùng,0.22807428794186033
+Toàn kỳ,Tài nguyên cơ bản,Bán lẻ,0.582160943695203
+Toàn kỳ,Tài nguyên cơ bản,Bảo hiểm,0.5245962099933928
+Toàn kỳ,Tài nguyên cơ bản,Bất động sản,0.7558320860795488
+Toàn kỳ,Tài nguyên cơ bản,Công nghệ thông tin,0.5974521712955677
+Toàn kỳ,Tài nguyên cơ bản,Du lịch & Giải trí,0.5415637688384958
+Toàn kỳ,Tài nguyên cơ bản,Dầu khí,0.5296145796599208
+Toàn kỳ,Tài nguyên cơ bản,Dịch vụ tài chính,0.6722859864748482
+Toàn kỳ,Tài nguyên cơ bản,Hoá chất,0.7124709757047311
+Toàn kỳ,Tài nguyên cơ bản,Hàng & Dịch vụ công nghiệp,0.6959065934748186
+Toàn kỳ,Tài nguyên cơ bản,Hàng cá nhân & Gia dụng,0.6372999960389064
+Toàn kỳ,Tài nguyên cơ bản,Ngân hàng,0.6011049834171872
+Toàn kỳ,Tài nguyên cơ bản,Thực phẩm & Đồ uống,0.7078232229199438
+Toàn kỳ,Tài nguyên cơ bản,Tiện ích,0.6825150228879818
+Toàn kỳ,Tài nguyên cơ bản,Truyền thông,0.2541627400688542
+Toàn kỳ,Tài nguyên cơ bản,Tài nguyên cơ bản,1.0
+Toàn kỳ,Tài nguyên cơ bản,Xây dựng & Vật liệu,0.7853991101052646
+Toàn kỳ,Tài nguyên cơ bản,Y tế,0.59798980359912
+Toàn kỳ,Tài nguyên cơ bản,Ô tô & Phụ tùng,0.6462117757666825
+Toàn kỳ,Xây dựng & Vật liệu,Bán lẻ,0.6502974042604657
+Toàn kỳ,Xây dựng & Vật liệu,Bảo hiểm,0.5772346789610001
+Toàn kỳ,Xây dựng & Vật liệu,Bất động sản,0.8845340988980922
+Toàn kỳ,Xây dựng & Vật liệu,Công nghệ thông tin,0.6613647372351585
+Toàn kỳ,Xây dựng & Vật liệu,Du lịch & Giải trí,0.6139751980381253
+Toàn kỳ,Xây dựng & Vật liệu,Dầu khí,0.5542809564401547
+Toàn kỳ,Xây dựng & Vật liệu,Dịch vụ tài chính,0.7372940691747926
+Toàn kỳ,Xây dựng & Vật liệu,Hoá chất,0.7719574759605834
+Toàn kỳ,Xây dựng & Vật liệu,Hàng & Dịch vụ công nghiệp,0.7686017412869959
+Toàn kỳ,Xây dựng & Vật liệu,Hàng cá nhân & Gia dụng,0.7173784665683292
+Toàn kỳ,Xây dựng & Vật liệu,Ngân hàng,0.6371966063311157
+Toàn kỳ,Xây dựng & Vật liệu,Thực phẩm & Đồ uống,0.7729838255590047
+Toàn kỳ,Xây dựng & Vật liệu,Tiện ích,0.7359985788525237
+Toàn kỳ,Xây dựng & Vật liệu,Truyền thông,0.2681675889200196
+Toàn kỳ,Xây dựng & Vật liệu,Tài nguyên cơ bản,0.7853991101052646
+Toàn kỳ,Xây dựng & Vật liệu,Xây dựng & Vật liệu,1.0
+Toàn kỳ,Xây dựng & Vật liệu,Y tế,0.6462512231003156
+Toàn kỳ,Xây dựng & Vật liệu,Ô tô & Phụ tùng,0.7169475806993686
+Toàn kỳ,Y tế,Bán lẻ,0.45805829616936494
+Toàn kỳ,Y tế,Bảo hiểm,0.41939812374688795
+Toàn kỳ,Y tế,Bất động sản,0.6254050465254472
+Toàn kỳ,Y tế,Công nghệ thông tin,0.5027265786179554
+Toàn kỳ,Y tế,Du lịch & Giải trí,0.4444556852863344
+Toàn kỳ,Y tế,Dầu khí,0.41280990141083673
+Toàn kỳ,Y tế,Dịch vụ tài chính,0.5430536270209683
+Toàn kỳ,Y tế,Hoá chất,0.5919124925958642
+Toàn kỳ,Y tế,Hàng & Dịch vụ công nghiệp,0.5650102679391541
+Toàn kỳ,Y tế,Hàng cá nhân & Gia dụng,0.5250736955275682
+Toàn kỳ,Y tế,Ngân hàng,0.48415092920574143
+Toàn kỳ,Y tế,Thực phẩm & Đồ uống,0.5785999499820569
+Toàn kỳ,Y tế,Tiện ích,0.5343633702645494
+Toàn kỳ,Y tế,Truyền thông,0.1846091340978084
+Toàn kỳ,Y tế,Tài nguyên cơ bản,0.59798980359912
+Toàn kỳ,Y tế,Xây dựng & Vật liệu,0.6462512231003156
+Toàn kỳ,Y tế,Y tế,1.0
+Toàn kỳ,Y tế,Ô tô & Phụ tùng,0.5559777114333633
+Toàn kỳ,Ô tô & Phụ tùng,Bán lẻ,0.5619408341902346
+Toàn kỳ,Ô tô & Phụ tùng,Bảo hiểm,0.4944163051815772
+Toàn kỳ,Ô tô & Phụ tùng,Bất động sản,0.7306132752200379
+Toàn kỳ,Ô tô & Phụ tùng,Công nghệ thông tin,0.5645161200871105
+Toàn kỳ,Ô tô & Phụ tùng,Du lịch & Giải trí,0.5046346130119066
+Toàn kỳ,Ô tô & Phụ tùng,Dầu khí,0.519621531860172
+Toàn kỳ,Ô tô & Phụ tùng,Dịch vụ tài chính,0.6295510352806923
+Toàn kỳ,Ô tô & Phụ tùng,Hoá chất,0.6756411784969112
+Toàn kỳ,Ô tô & Phụ tùng,Hàng & Dịch vụ công nghiệp,0.6406338943546214
+Toàn kỳ,Ô tô & Phụ tùng,Hàng cá nhân & Gia dụng,0.6287431191122352
+Toàn kỳ,Ô tô & Phụ tùng,Ngân hàng,0.5761468102206391
+Toàn kỳ,Ô tô & Phụ tùng,Thực phẩm & Đồ uống,0.6770140935163377
+Toàn kỳ,Ô tô & Phụ tùng,Tiện ích,0.6405904148742326
+Toàn kỳ,Ô tô & Phụ tùng,Truyền thông,0.22807428794186033
+Toàn kỳ,Ô tô & Phụ tùng,Tài nguyên cơ bản,0.6462117757666825
+Toàn kỳ,Ô tô & Phụ tùng,Xây dựng & Vật liệu,0.7169475806993686
+Toàn kỳ,Ô tô & Phụ tùng,Y tế,0.5559777114333633
+Toàn kỳ,Ô tô & Phụ tùng,Ô tô & Phụ tùng,1.0
+2018 điều chỉnh,Bán lẻ,Bán lẻ,1.0
+2018 điều chỉnh,Bán lẻ,Bảo hiểm,0.4888229811718961
+2018 điều chỉnh,Bán lẻ,Bất động sản,0.7346747412662562
+2018 điều chỉnh,Bán lẻ,Công nghệ thông tin,0.5505596336529712
+2018 điều chỉnh,Bán lẻ,Du lịch & Giải trí,0.5770680366050875
+2018 điều chỉnh,Bán lẻ,Dầu khí,0.5753446619078765
+2018 điều chỉnh,Bán lẻ,Dịch vụ tài chính,0.6722091934892156
+2018 điều chỉnh,Bán lẻ,Hoá chất,0.6026925059185603
+2018 điều chỉnh,Bán lẻ,Hàng & Dịch vụ công nghiệp,0.5595035415039668
+2018 điều chỉnh,Bán lẻ,Hàng cá nhân & Gia dụng,0.7077947938898793
+2018 điều chỉnh,Bán lẻ,Ngân hàng,0.6827368191748033
+2018 điều chỉnh,Bán lẻ,Thực phẩm & Đồ uống,0.7621004688799379
+2018 điều chỉnh,Bán lẻ,Tiện ích,0.6815546762577411
+2018 điều chỉnh,Bán lẻ,Truyền thông,0.22713872795641996
+2018 điều chỉnh,Bán lẻ,Tài nguyên cơ bản,0.603413079087351
+2018 điều chỉnh,Bán lẻ,Xây dựng & Vật liệu,0.6652327208565593
+2018 điều chỉnh,Bán lẻ,Y tế,0.44504931065866293
+2018 điều chỉnh,Bán lẻ,Ô tô & Phụ tùng,0.5962096724496374
+2018 điều chỉnh,Bảo hiểm,Bán lẻ,0.4888229811718961
+2018 điều chỉnh,Bảo hiểm,Bảo hiểm,1.0
+2018 điều chỉnh,Bảo hiểm,Bất động sản,0.625074478492026
+2018 điều chỉnh,Bảo hiểm,Công nghệ thông tin,0.4583182096419001
+2018 điều chỉnh,Bảo hiểm,Du lịch & Giải trí,0.5926410032486684
+2018 điều chỉnh,Bảo hiểm,Dầu khí,0.5692826273807445
+2018 điều chỉnh,Bảo hiểm,Dịch vụ tài chính,0.5472388313520284
+2018 điều chỉnh,Bảo hiểm,Hoá chất,0.5528309663539597
+2018 điều chỉnh,Bảo hiểm,Hàng & Dịch vụ công nghiệp,0.3638620428329011
+2018 điều chỉnh,Bảo hiểm,Hàng cá nhân & Gia dụng,0.5084120357692447
+2018 điều chỉnh,Bảo hiểm,Ngân hàng,0.6657695604218405
+2018 điều chỉnh,Bảo hiểm,Thực phẩm & Đồ uống,0.5983764387163887
+2018 điều chỉnh,Bảo hiểm,Tiện ích,0.6504161822520853
+2018 điều chỉnh,Bảo hiểm,Truyền thông,-0.026453645133674018
+2018 điều chỉnh,Bảo hiểm,Tài nguyên cơ bản,0.5851030137441944
+2018 điều chỉnh,Bảo hiểm,Xây dựng & Vật liệu,0.6161212822691753
+2018 điều chỉnh,Bảo hiểm,Y tế,0.44940741429025083
+2018 điều chỉnh,Bảo hiểm,Ô tô & Phụ tùng,0.5206963551294596
+2018 điều chỉnh,Bất động sản,Bán lẻ,0.7346747412662562
+2018 điều chỉnh,Bất động sản,Bảo hiểm,0.625074478492026
+2018 điều chỉnh,Bất động sản,Bất động sản,1.0
+2018 điều chỉnh,Bất động sản,Công nghệ thông tin,0.7990674629873258
+2018 điều chỉnh,Bất động sản,Du lịch & Giải trí,0.7257572985324316
+2018 điều chỉnh,Bất động sản,Dầu khí,0.7783148801637667
+2018 điều chỉnh,Bất động sản,Dịch vụ tài chính,0.837238664143284
+2018 điều chỉnh,Bất động sản,Hoá chất,0.7962170476158444
+2018 điều chỉnh,Bất động sản,Hàng & Dịch vụ công nghiệp,0.6105150012734103
+2018 điều chỉnh,Bất động sản,Hàng cá nhân & Gia dụng,0.7582708481650863
+2018 điều chỉnh,Bất động sản,Ngân hàng,0.8594222106961482
+2018 điều chỉnh,Bất động sản,Thực phẩm & Đồ uống,0.8569732824318494
+2018 điều chỉnh,Bất động sản,Tiện ích,0.851548570850609
+2018 điều chỉnh,Bất động sản,Truyền thông,0.12941402306250063
+2018 điều chỉnh,Bất động sản,Tài nguyên cơ bản,0.8339113914405041
+2018 điều chỉnh,Bất động sản,Xây dựng & Vật liệu,0.877344175031586
+2018 điều chỉnh,Bất động sản,Y tế,0.6641333694313822
+2018 điều chỉnh,Bất động sản,Ô tô & Phụ tùng,0.7901811674319607
+2018 điều chỉnh,Công nghệ thông tin,Bán lẻ,0.5505596336529712
+2018 điều chỉnh,Công nghệ thông tin,Bảo hiểm,0.4583182096419001
+2018 điều chỉnh,Công nghệ thông tin,Bất động sản,0.7990674629873258
+2018 điều chỉnh,Công nghệ thông tin,Công nghệ thông tin,1.0
+2018 điều chỉnh,Công nghệ thông tin,Du lịch & Giải trí,0.6230064632820635
+2018 điều chỉnh,Công nghệ thông tin,Dầu khí,0.726479216031807
+2018 điều chỉnh,Công nghệ thông tin,Dịch vụ tài chính,0.7912209146495666
+2018 điều chỉnh,Công nghệ thông tin,Hoá chất,0.6544864428881795
+2018 điều chỉnh,Công nghệ thông tin,Hàng & Dịch vụ công nghiệp,0.5744603943300807
+2018 điều chỉnh,Công nghệ thông tin,Hàng cá nhân & Gia dụng,0.5890915742911801
+2018 điều chỉnh,Công nghệ thông tin,Ngân hàng,0.7503713609786207
+2018 điều chỉnh,Công nghệ thông tin,Thực phẩm & Đồ uống,0.7231948177782899
+2018 điều chỉnh,Công nghệ thông tin,Tiện ích,0.7173186269281756
+2018 điều chỉnh,Công nghệ thông tin,Truyền thông,0.10334598752022946
+2018 điều chỉnh,Công nghệ thông tin,Tài nguyên cơ bản,0.6823516671760762
+2018 điều chỉnh,Công nghệ thông tin,Xây dựng & Vật liệu,0.7648681584690681
+2018 điều chỉnh,Công nghệ thông tin,Y tế,0.6130412457611593
+2018 điều chỉnh,Công nghệ thông tin,Ô tô & Phụ tùng,0.768324142197753
+2018 điều chỉnh,Du lịch & Giải trí,Bán lẻ,0.5770680366050875
+2018 điều chỉnh,Du lịch & Giải trí,Bảo hiểm,0.5926410032486684
+2018 điều chỉnh,Du lịch & Giải trí,Bất động sản,0.7257572985324316
+2018 điều chỉnh,Du lịch & Giải trí,Công nghệ thông tin,0.6230064632820635
+2018 điều chỉnh,Du lịch & Giải trí,Du lịch & Giải trí,1.0
+2018 điều chỉnh,Du lịch & Giải trí,Dầu khí,0.7359327040493276
+2018 điều chỉnh,Du lịch & Giải trí,Dịch vụ tài chính,0.6652636028444583
+2018 điều chỉnh,Du lịch & Giải trí,Hoá chất,0.5987287915628821
+2018 điều chỉnh,Du lịch & Giải trí,Hàng & Dịch vụ công nghiệp,0.43973564501416645
+2018 điều chỉnh,Du lịch & Giải trí,Hàng cá nhân & Gia dụng,0.5694651467892524
+2018 điều chỉnh,Du lịch & Giải trí,Ngân hàng,0.7627994721438672
+2018 điều chỉnh,Du lịch & Giải trí,Thực phẩm & Đồ uống,0.7420485439517167
+2018 điều chỉnh,Du lịch & Giải trí,Tiện ích,0.7432156840725306
+2018 điều chỉnh,Du lịch & Giải trí,Truyền thông,0.029784490853597002
+2018 điều chỉnh,Du lịch & Giải trí,Tài nguyên cơ bản,0.6945775145566696
+2018 điều chỉnh,Du lịch & Giải trí,Xây dựng & Vật liệu,0.7153840644796906
+2018 điều chỉnh,Du lịch & Giải trí,Y tế,0.5416273521080112
+2018 điều chỉnh,Du lịch & Giải trí,Ô tô & Phụ tùng,0.6216906907685901
+2018 điều chỉnh,Dầu khí,Bán lẻ,0.5753446619078765
+2018 điều chỉnh,Dầu khí,Bảo hiểm,0.5692826273807445
+2018 điều chỉnh,Dầu khí,Bất động sản,0.7783148801637667
+2018 điều chỉnh,Dầu khí,Công nghệ thông tin,0.726479216031807
+2018 điều chỉnh,Dầu khí,Du lịch & Giải trí,0.7359327040493276
+2018 điều chỉnh,Dầu khí,Dầu khí,1.0
+2018 điều chỉnh,Dầu khí,Dịch vụ tài chính,0.7221488977800291
+2018 điều chỉnh,Dầu khí,Hoá chất,0.6374257314503061
+2018 điều chỉnh,Dầu khí,Hàng & Dịch vụ công nghiệp,0.5865960821781799
+2018 điều chỉnh,Dầu khí,Hàng cá nhân & Gia dụng,0.5678402911095175
+2018 điều chỉnh,Dầu khí,Ngân hàng,0.7557462070467272
+2018 điều chỉnh,Dầu khí,Thực phẩm & Đồ uống,0.7267491168222963
+2018 điều chỉnh,Dầu khí,Tiện ích,0.8050120276175068
+2018 điều chỉnh,Dầu khí,Truyền thông,0.20498843921052873
+2018 điều chỉnh,Dầu khí,Tài nguyên cơ bản,0.7121365001304504
+2018 điều chỉnh,Dầu khí,Xây dựng & Vật liệu,0.8039157489928591
+2018 điều chỉnh,Dầu khí,Y tế,0.6336161639161209
+2018 điều chỉnh,Dầu khí,Ô tô & Phụ tùng,0.7095770561528184
+2018 điều chỉnh,Dịch vụ tài chính,Bán lẻ,0.6722091934892156
+2018 điều chỉnh,Dịch vụ tài chính,Bảo hiểm,0.5472388313520284
+2018 điều chỉnh,Dịch vụ tài chính,Bất động sản,0.837238664143284
+2018 điều chỉnh,Dịch vụ tài chính,Công nghệ thông tin,0.7912209146495666
+2018 điều chỉnh,Dịch vụ tài chính,Du lịch & Giải trí,0.6652636028444583
+2018 điều chỉnh,Dịch vụ tài chính,Dầu khí,0.7221488977800291
+2018 điều chỉnh,Dịch vụ tài chính,Dịch vụ tài chính,1.0
+2018 điều chỉnh,Dịch vụ tài chính,Hoá chất,0.5968942156932262
+2018 điều chỉnh,Dịch vụ tài chính,Hàng & Dịch vụ công nghiệp,0.5865556706668861
+2018 điều chỉnh,Dịch vụ tài chính,Hàng cá nhân & Gia dụng,0.6794109799900315
+2018 điều chỉnh,Dịch vụ tài chính,Ngân hàng,0.8855579987592741
+2018 điều chỉnh,Dịch vụ tài chính,Thực phẩm & Đồ uống,0.7627945995450295
+2018 điều chỉnh,Dịch vụ tài chính,Tiện ích,0.7395215200409267
+2018 điều chỉnh,Dịch vụ tài chính,Truyền thông,0.1320245208544667
+2018 điều chỉnh,Dịch vụ tài chính,Tài nguyên cơ bản,0.7905142357750232
+2018 điều chỉnh,Dịch vụ tài chính,Xây dựng & Vật liệu,0.8096493546889287
+2018 điều chỉnh,Dịch vụ tài chính,Y tế,0.5975018890768916
+2018 điều chỉnh,Dịch vụ tài chính,Ô tô & Phụ tùng,0.7458800143519613
+2018 điều chỉnh,Hoá chất,Bán lẻ,0.6026925059185603
+2018 điều chỉnh,Hoá chất,Bảo hiểm,0.5528309663539597
+2018 điều chỉnh,Hoá chất,Bất động sản,0.7962170476158444
+2018 điều chỉnh,Hoá chất,Công nghệ thông tin,0.6544864428881795
+2018 điều chỉnh,Hoá chất,Du lịch & Giải trí,0.5987287915628821
+2018 điều chỉnh,Hoá chất,Dầu khí,0.6374257314503061
+2018 điều chỉnh,Hoá chất,Dịch vụ tài chính,0.5968942156932262
+2018 điều chỉnh,Hoá chất,Hoá chất,1.0
+2018 điều chỉnh,Hoá chất,Hàng & Dịch vụ công nghiệp,0.46915795285650497
+2018 điều chỉnh,Hoá chất,Hàng cá nhân & Gia dụng,0.5890866196144645
+2018 điều chỉnh,Hoá chất,Ngân hàng,0.6410186079372963
+2018 điều chỉnh,Hoá chất,Thực phẩm & Đồ uống,0.7396549187700342
+2018 điều chỉnh,Hoá chất,Tiện ích,0.7697685809427117
+2018 điều chỉnh,Hoá chất,Truyền thông,-0.008976047527789232
+2018 điều chỉnh,Hoá chất,Tài nguyên cơ bản,0.7338439057619083
+2018 điều chỉnh,Hoá chất,Xây dựng & Vật liệu,0.7326299422824442
+2018 điều chỉnh,Hoá chất,Y tế,0.635560578024352
+2018 điều chỉnh,Hoá chất,Ô tô & Phụ tùng,0.7165585557115377
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Bán lẻ,0.5595035415039668
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Bảo hiểm,0.3638620428329011
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Bất động sản,0.6105150012734103
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Công nghệ thông tin,0.5744603943300807
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Du lịch & Giải trí,0.43973564501416645
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Dầu khí,0.5865960821781799
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Dịch vụ tài chính,0.5865556706668861
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Hoá chất,0.46915795285650497
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Hàng & Dịch vụ công nghiệp,1.0
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Hàng cá nhân & Gia dụng,0.4514115793037073
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Ngân hàng,0.565981082154645
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Thực phẩm & Đồ uống,0.631934301477997
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Tiện ích,0.5346793030361577
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Truyền thông,0.33296553322820277
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Tài nguyên cơ bản,0.5955298557394134
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Xây dựng & Vật liệu,0.5616615904504852
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Y tế,0.6045237246310484
+2018 điều chỉnh,Hàng & Dịch vụ công nghiệp,Ô tô & Phụ tùng,0.6031721168649278
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Bán lẻ,0.7077947938898793
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Bảo hiểm,0.5084120357692447
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Bất động sản,0.7582708481650863
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Công nghệ thông tin,0.5890915742911801
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Du lịch & Giải trí,0.5694651467892524
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Dầu khí,0.5678402911095175
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Dịch vụ tài chính,0.6794109799900315
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Hoá chất,0.5890866196144645
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Hàng & Dịch vụ công nghiệp,0.4514115793037073
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Hàng cá nhân & Gia dụng,1.0
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Ngân hàng,0.6742409057158956
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Thực phẩm & Đồ uống,0.7009476765858051
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Tiện ích,0.6581671431667004
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Truyền thông,0.014923182110056834
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Tài nguyên cơ bản,0.6328021604602695
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Xây dựng & Vật liệu,0.7201543889100652
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Y tế,0.46887213835237695
+2018 điều chỉnh,Hàng cá nhân & Gia dụng,Ô tô & Phụ tùng,0.628755134975113
+2018 điều chỉnh,Ngân hàng,Bán lẻ,0.6827368191748033
+2018 điều chỉnh,Ngân hàng,Bảo hiểm,0.6657695604218405
+2018 điều chỉnh,Ngân hàng,Bất động sản,0.8594222106961482
+2018 điều chỉnh,Ngân hàng,Công nghệ thông tin,0.7503713609786207
+2018 điều chỉnh,Ngân hàng,Du lịch & Giải trí,0.7627994721438672
+2018 điều chỉnh,Ngân hàng,Dầu khí,0.7557462070467272
+2018 điều chỉnh,Ngân hàng,Dịch vụ tài chính,0.8855579987592741
+2018 điều chỉnh,Ngân hàng,Hoá chất,0.6410186079372963
+2018 điều chỉnh,Ngân hàng,Hàng & Dịch vụ công nghiệp,0.565981082154645
+2018 điều chỉnh,Ngân hàng,Hàng cá nhân & Gia dụng,0.6742409057158956
+2018 điều chỉnh,Ngân hàng,Ngân hàng,1.0
+2018 điều chỉnh,Ngân hàng,Thực phẩm & Đồ uống,0.8375961067109668
+2018 điều chỉnh,Ngân hàng,Tiện ích,0.8082737527605192
+2018 điều chỉnh,Ngân hàng,Truyền thông,0.12598865396107217
+2018 điều chỉnh,Ngân hàng,Tài nguyên cơ bản,0.8251860558159306
+2018 điều chỉnh,Ngân hàng,Xây dựng & Vật liệu,0.8212846756189989
+2018 điều chỉnh,Ngân hàng,Y tế,0.5467589859238927
+2018 điều chỉnh,Ngân hàng,Ô tô & Phụ tùng,0.783378701352197
+2018 điều chỉnh,Thực phẩm & Đồ uống,Bán lẻ,0.7621004688799379
+2018 điều chỉnh,Thực phẩm & Đồ uống,Bảo hiểm,0.5983764387163887
+2018 điều chỉnh,Thực phẩm & Đồ uống,Bất động sản,0.8569732824318494
+2018 điều chỉnh,Thực phẩm & Đồ uống,Công nghệ thông tin,0.7231948177782899
+2018 điều chỉnh,Thực phẩm & Đồ uống,Du lịch & Giải trí,0.7420485439517167
+2018 điều chỉnh,Thực phẩm & Đồ uống,Dầu khí,0.7267491168222963
+2018 điều chỉnh,Thực phẩm & Đồ uống,Dịch vụ tài chính,0.7627945995450295
+2018 điều chỉnh,Thực phẩm & Đồ uống,Hoá chất,0.7396549187700342
+2018 điều chỉnh,Thực phẩm & Đồ uống,Hàng & Dịch vụ công nghiệp,0.631934301477997
+2018 điều chỉnh,Thực phẩm & Đồ uống,Hàng cá nhân & Gia dụng,0.7009476765858051
+2018 điều chỉnh,Thực phẩm & Đồ uống,Ngân hàng,0.8375961067109668
+2018 điều chỉnh,Thực phẩm & Đồ uống,Thực phẩm & Đồ uống,1.0
+2018 điều chỉnh,Thực phẩm & Đồ uống,Tiện ích,0.7766756241346751
+2018 điều chỉnh,Thực phẩm & Đồ uống,Truyền thông,0.144510110393278
+2018 điều chỉnh,Thực phẩm & Đồ uống,Tài nguyên cơ bản,0.7711867504451908
+2018 điều chỉnh,Thực phẩm & Đồ uống,Xây dựng & Vật liệu,0.7965980083223212
+2018 điều chỉnh,Thực phẩm & Đồ uống,Y tế,0.6657944015032324
+2018 điều chỉnh,Thực phẩm & Đồ uống,Ô tô & Phụ tùng,0.7756849027262835
+2018 điều chỉnh,Tiện ích,Bán lẻ,0.6815546762577411
+2018 điều chỉnh,Tiện ích,Bảo hiểm,0.6504161822520853
+2018 điều chỉnh,Tiện ích,Bất động sản,0.851548570850609
+2018 điều chỉnh,Tiện ích,Công nghệ thông tin,0.7173186269281756
+2018 điều chỉnh,Tiện ích,Du lịch & Giải trí,0.7432156840725306
+2018 điều chỉnh,Tiện ích,Dầu khí,0.8050120276175068
+2018 điều chỉnh,Tiện ích,Dịch vụ tài chính,0.7395215200409267
+2018 điều chỉnh,Tiện ích,Hoá chất,0.7697685809427117
+2018 điều chỉnh,Tiện ích,Hàng & Dịch vụ công nghiệp,0.5346793030361577
+2018 điều chỉnh,Tiện ích,Hàng cá nhân & Gia dụng,0.6581671431667004
+2018 điều chỉnh,Tiện ích,Ngân hàng,0.8082737527605192
+2018 điều chỉnh,Tiện ích,Thực phẩm & Đồ uống,0.7766756241346751
+2018 điều chỉnh,Tiện ích,Tiện ích,1.0
+2018 điều chỉnh,Tiện ích,Truyền thông,0.12727120172695444
+2018 điều chỉnh,Tiện ích,Tài nguyên cơ bản,0.7854826197473109
+2018 điều chỉnh,Tiện ích,Xây dựng & Vật liệu,0.7844457139385279
+2018 điều chỉnh,Tiện ích,Y tế,0.5469381187855565
+2018 điều chỉnh,Tiện ích,Ô tô & Phụ tùng,0.7342935702252525
+2018 điều chỉnh,Truyền thông,Bán lẻ,0.22713872795641996
+2018 điều chỉnh,Truyền thông,Bảo hiểm,-0.026453645133674018
+2018 điều chỉnh,Truyền thông,Bất động sản,0.12941402306250063
+2018 điều chỉnh,Truyền thông,Công nghệ thông tin,0.10334598752022946
+2018 điều chỉnh,Truyền thông,Du lịch & Giải trí,0.029784490853597002
+2018 điều chỉnh,Truyền thông,Dầu khí,0.20498843921052873
+2018 điều chỉnh,Truyền thông,Dịch vụ tài chính,0.1320245208544667
+2018 điều chỉnh,Truyền thông,Hoá chất,-0.008976047527789232
+2018 điều chỉnh,Truyền thông,Hàng & Dịch vụ công nghiệp,0.33296553322820277
+2018 điều chỉnh,Truyền thông,Hàng cá nhân & Gia dụng,0.014923182110056834
+2018 điều chỉnh,Truyền thông,Ngân hàng,0.12598865396107217
+2018 điều chỉnh,Truyền thông,Thực phẩm & Đồ uống,0.144510110393278
+2018 điều chỉnh,Truyền thông,Tiện ích,0.12727120172695444
+2018 điều chỉnh,Truyền thông,Truyền thông,1.0
+2018 điều chỉnh,Truyền thông,Tài nguyên cơ bản,0.1276117350746006
+2018 điều chỉnh,Truyền thông,Xây dựng & Vật liệu,0.01392439539626262
+2018 điều chỉnh,Truyền thông,Y tế,0.13469442788825217
+2018 điều chỉnh,Truyền thông,Ô tô & Phụ tùng,0.1841282075578589
+2018 điều chỉnh,Tài nguyên cơ bản,Bán lẻ,0.603413079087351
+2018 điều chỉnh,Tài nguyên cơ bản,Bảo hiểm,0.5851030137441944
+2018 điều chỉnh,Tài nguyên cơ bản,Bất động sản,0.8339113914405041
+2018 điều chỉnh,Tài nguyên cơ bản,Công nghệ thông tin,0.6823516671760762
+2018 điều chỉnh,Tài nguyên cơ bản,Du lịch & Giải trí,0.6945775145566696
+2018 điều chỉnh,Tài nguyên cơ bản,Dầu khí,0.7121365001304504
+2018 điều chỉnh,Tài nguyên cơ bản,Dịch vụ tài chính,0.7905142357750232
+2018 điều chỉnh,Tài nguyên cơ bản,Hoá chất,0.7338439057619083
+2018 điều chỉnh,Tài nguyên cơ bản,Hàng & Dịch vụ công nghiệp,0.5955298557394134
+2018 điều chỉnh,Tài nguyên cơ bản,Hàng cá nhân & Gia dụng,0.6328021604602695
+2018 điều chỉnh,Tài nguyên cơ bản,Ngân hàng,0.8251860558159306
+2018 điều chỉnh,Tài nguyên cơ bản,Thực phẩm & Đồ uống,0.7711867504451908
+2018 điều chỉnh,Tài nguyên cơ bản,Tiện ích,0.7854826197473109
+2018 điều chỉnh,Tài nguyên cơ bản,Truyền thông,0.1276117350746006
+2018 điều chỉnh,Tài nguyên cơ bản,Tài nguyên cơ bản,1.0
+2018 điều chỉnh,Tài nguyên cơ bản,Xây dựng & Vật liệu,0.7873470304855248
+2018 điều chỉnh,Tài nguyên cơ bản,Y tế,0.6804653705354343
+2018 điều chỉnh,Tài nguyên cơ bản,Ô tô & Phụ tùng,0.7328772352723859
+2018 điều chỉnh,Xây dựng & Vật liệu,Bán lẻ,0.6652327208565593
+2018 điều chỉnh,Xây dựng & Vật liệu,Bảo hiểm,0.6161212822691753
+2018 điều chỉnh,Xây dựng & Vật liệu,Bất động sản,0.877344175031586
+2018 điều chỉnh,Xây dựng & Vật liệu,Công nghệ thông tin,0.7648681584690681
+2018 điều chỉnh,Xây dựng & Vật liệu,Du lịch & Giải trí,0.7153840644796906
+2018 điều chỉnh,Xây dựng & Vật liệu,Dầu khí,0.8039157489928591
+2018 điều chỉnh,Xây dựng & Vật liệu,Dịch vụ tài chính,0.8096493546889287
+2018 điều chỉnh,Xây dựng & Vật liệu,Hoá chất,0.7326299422824442
+2018 điều chỉnh,Xây dựng & Vật liệu,Hàng & Dịch vụ công nghiệp,0.5616615904504852
+2018 điều chỉnh,Xây dựng & Vật liệu,Hàng cá nhân & Gia dụng,0.7201543889100652
+2018 điều chỉnh,Xây dựng & Vật liệu,Ngân hàng,0.8212846756189989
+2018 điều chỉnh,Xây dựng & Vật liệu,Thực phẩm & Đồ uống,0.7965980083223212
+2018 điều chỉnh,Xây dựng & Vật liệu,Tiện ích,0.7844457139385279
+2018 điều chỉnh,Xây dựng & Vật liệu,Truyền thông,0.01392439539626262
+2018 điều chỉnh,Xây dựng & Vật liệu,Tài nguyên cơ bản,0.7873470304855248
+2018 điều chỉnh,Xây dựng & Vật liệu,Xây dựng & Vật liệu,1.0
+2018 điều chỉnh,Xây dựng & Vật liệu,Y tế,0.6138174309198443
+2018 điều chỉnh,Xây dựng & Vật liệu,Ô tô & Phụ tùng,0.758094780094942
+2018 điều chỉnh,Y tế,Bán lẻ,0.44504931065866293
+2018 điều chỉnh,Y tế,Bảo hiểm,0.44940741429025083
+2018 điều chỉnh,Y tế,Bất động sản,0.6641333694313822
+2018 điều chỉnh,Y tế,Công nghệ thông tin,0.6130412457611593
+2018 điều chỉnh,Y tế,Du lịch & Giải trí,0.5416273521080112
+2018 điều chỉnh,Y tế,Dầu khí,0.6336161639161209
+2018 điều chỉnh,Y tế,Dịch vụ tài chính,0.5975018890768916
+2018 điều chỉnh,Y tế,Hoá chất,0.635560578024352
+2018 điều chỉnh,Y tế,Hàng & Dịch vụ công nghiệp,0.6045237246310484
+2018 điều chỉnh,Y tế,Hàng cá nhân & Gia dụng,0.46887213835237695
+2018 điều chỉnh,Y tế,Ngân hàng,0.5467589859238927
+2018 điều chỉnh,Y tế,Thực phẩm & Đồ uống,0.6657944015032324
+2018 điều chỉnh,Y tế,Tiện ích,0.5469381187855565
+2018 điều chỉnh,Y tế,Truyền thông,0.13469442788825217
+2018 điều chỉnh,Y tế,Tài nguyên cơ bản,0.6804653705354343
+2018 điều chỉnh,Y tế,Xây dựng & Vật liệu,0.6138174309198443
+2018 điều chỉnh,Y tế,Y tế,1.0
+2018 điều chỉnh,Y tế,Ô tô & Phụ tùng,0.548838126354232
+2018 điều chỉnh,Ô tô & Phụ tùng,Bán lẻ,0.5962096724496374
+2018 điều chỉnh,Ô tô & Phụ tùng,Bảo hiểm,0.5206963551294596
+2018 điều chỉnh,Ô tô & Phụ tùng,Bất động sản,0.7901811674319607
+2018 điều chỉnh,Ô tô & Phụ tùng,Công nghệ thông tin,0.768324142197753
+2018 điều chỉnh,Ô tô & Phụ tùng,Du lịch & Giải trí,0.6216906907685901
+2018 điều chỉnh,Ô tô & Phụ tùng,Dầu khí,0.7095770561528184
+2018 điều chỉnh,Ô tô & Phụ tùng,Dịch vụ tài chính,0.7458800143519613
+2018 điều chỉnh,Ô tô & Phụ tùng,Hoá chất,0.7165585557115377
+2018 điều chỉnh,Ô tô & Phụ tùng,Hàng & Dịch vụ công nghiệp,0.6031721168649278
+2018 điều chỉnh,Ô tô & Phụ tùng,Hàng cá nhân & Gia dụng,0.628755134975113
+2018 điều chỉnh,Ô tô & Phụ tùng,Ngân hàng,0.783378701352197
+2018 điều chỉnh,Ô tô & Phụ tùng,Thực phẩm & Đồ uống,0.7756849027262835
+2018 điều chỉnh,Ô tô & Phụ tùng,Tiện ích,0.7342935702252525
+2018 điều chỉnh,Ô tô & Phụ tùng,Truyền thông,0.1841282075578589
+2018 điều chỉnh,Ô tô & Phụ tùng,Tài nguyên cơ bản,0.7328772352723859
+2018 điều chỉnh,Ô tô & Phụ tùng,Xây dựng & Vật liệu,0.758094780094942
+2018 điều chỉnh,Ô tô & Phụ tùng,Y tế,0.548838126354232
+2018 điều chỉnh,Ô tô & Phụ tùng,Ô tô & Phụ tùng,1.0
+2020 COVID-19,Bán lẻ,Bán lẻ,1.0
+2020 COVID-19,Bán lẻ,Bảo hiểm,0.6298526496904104
+2020 COVID-19,Bán lẻ,Bất động sản,0.809082252743098
+2020 COVID-19,Bán lẻ,Công nghệ thông tin,0.7205785759035799
+2020 COVID-19,Bán lẻ,Du lịch & Giải trí,0.6248679693779949
+2020 COVID-19,Bán lẻ,Dầu khí,0.7307019527175691
+2020 COVID-19,Bán lẻ,Dịch vụ tài chính,0.8030943297691492
+2020 COVID-19,Bán lẻ,Hoá chất,0.635190505520558
+2020 COVID-19,Bán lẻ,Hàng & Dịch vụ công nghiệp,0.7537226888151798
+2020 COVID-19,Bán lẻ,Hàng cá nhân & Gia dụng,0.8089605939163216
+2020 COVID-19,Bán lẻ,Ngân hàng,0.8550677292834693
+2020 COVID-19,Bán lẻ,Thực phẩm & Đồ uống,0.7630352952734928
+2020 COVID-19,Bán lẻ,Tiện ích,0.8472874635546213
+2020 COVID-19,Bán lẻ,Truyền thông,0.25849908458698395
+2020 COVID-19,Bán lẻ,Tài nguyên cơ bản,0.8355916870894468
+2020 COVID-19,Bán lẻ,Xây dựng & Vật liệu,0.8846781666426552
+2020 COVID-19,Bán lẻ,Y tế,0.7874935598586734
+2020 COVID-19,Bán lẻ,Ô tô & Phụ tùng,0.7635871409974243
+2020 COVID-19,Bảo hiểm,Bán lẻ,0.6298526496904104
+2020 COVID-19,Bảo hiểm,Bảo hiểm,1.0
+2020 COVID-19,Bảo hiểm,Bất động sản,0.6480897737656919
+2020 COVID-19,Bảo hiểm,Công nghệ thông tin,0.5224128475495069
+2020 COVID-19,Bảo hiểm,Du lịch & Giải trí,0.5671474433004213
+2020 COVID-19,Bảo hiểm,Dầu khí,0.5914468745520552
+2020 COVID-19,Bảo hiểm,Dịch vụ tài chính,0.538509897003384
+2020 COVID-19,Bảo hiểm,Hoá chất,0.592781792564982
+2020 COVID-19,Bảo hiểm,Hàng & Dịch vụ công nghiệp,0.7321806752711596
+2020 COVID-19,Bảo hiểm,Hàng cá nhân & Gia dụng,0.6920475837455535
+2020 COVID-19,Bảo hiểm,Ngân hàng,0.6733553349614996
+2020 COVID-19,Bảo hiểm,Thực phẩm & Đồ uống,0.7254605577511528
+2020 COVID-19,Bảo hiểm,Tiện ích,0.6739680256044078
+2020 COVID-19,Bảo hiểm,Truyền thông,0.26903698438518847
+2020 COVID-19,Bảo hiểm,Tài nguyên cơ bản,0.6863292675658765
+2020 COVID-19,Bảo hiểm,Xây dựng & Vật liệu,0.6299396887276775
+2020 COVID-19,Bảo hiểm,Y tế,0.5623761819695398
+2020 COVID-19,Bảo hiểm,Ô tô & Phụ tùng,0.5282369699320353
+2020 COVID-19,Bất động sản,Bán lẻ,0.809082252743098
+2020 COVID-19,Bất động sản,Bảo hiểm,0.6480897737656919
+2020 COVID-19,Bất động sản,Bất động sản,1.0
+2020 COVID-19,Bất động sản,Công nghệ thông tin,0.8169135703037106
+2020 COVID-19,Bất động sản,Du lịch & Giải trí,0.7349648210970495
+2020 COVID-19,Bất động sản,Dầu khí,0.8196849024745673
+2020 COVID-19,Bất động sản,Dịch vụ tài chính,0.8954082316397781
+2020 COVID-19,Bất động sản,Hoá chất,0.8660927703860034
+2020 COVID-19,Bất động sản,Hàng & Dịch vụ công nghiệp,0.810499080850516
+2020 COVID-19,Bất động sản,Hàng cá nhân & Gia dụng,0.9028891217165779
+2020 COVID-19,Bất động sản,Ngân hàng,0.896377628635788
+2020 COVID-19,Bất động sản,Thực phẩm & Đồ uống,0.9278664925833768
+2020 COVID-19,Bất động sản,Tiện ích,0.9293158735080648
+2020 COVID-19,Bất động sản,Truyền thông,0.27081690424096644
+2020 COVID-19,Bất động sản,Tài nguyên cơ bản,0.9283510898661993
+2020 COVID-19,Bất động sản,Xây dựng & Vật liệu,0.933006296799094
+2020 COVID-19,Bất động sản,Y tế,0.9171274866225941
+2020 COVID-19,Bất động sản,Ô tô & Phụ tùng,0.8749501516782536
+2020 COVID-19,Công nghệ thông tin,Bán lẻ,0.7205785759035799
+2020 COVID-19,Công nghệ thông tin,Bảo hiểm,0.5224128475495069
+2020 COVID-19,Công nghệ thông tin,Bất động sản,0.8169135703037106
+2020 COVID-19,Công nghệ thông tin,Công nghệ thông tin,1.0
+2020 COVID-19,Công nghệ thông tin,Du lịch & Giải trí,0.4874101182297318
+2020 COVID-19,Công nghệ thông tin,Dầu khí,0.6812565240537451
+2020 COVID-19,Công nghệ thông tin,Dịch vụ tài chính,0.7298494261868188
+2020 COVID-19,Công nghệ thông tin,Hoá chất,0.8452930399550663
+2020 COVID-19,Công nghệ thông tin,Hàng & Dịch vụ công nghiệp,0.6970694856928896
+2020 COVID-19,Công nghệ thông tin,Hàng cá nhân & Gia dụng,0.7704406445536538
+2020 COVID-19,Công nghệ thông tin,Ngân hàng,0.8449634839854089
+2020 COVID-19,Công nghệ thông tin,Thực phẩm & Đồ uống,0.7798972494864976
+2020 COVID-19,Công nghệ thông tin,Tiện ích,0.8384690803516807
+2020 COVID-19,Công nghệ thông tin,Truyền thông,0.11524148913409935
+2020 COVID-19,Công nghệ thông tin,Tài nguyên cơ bản,0.8216360767808636
+2020 COVID-19,Công nghệ thông tin,Xây dựng & Vật liệu,0.7846566757077136
+2020 COVID-19,Công nghệ thông tin,Y tế,0.816615390470491
+2020 COVID-19,Công nghệ thông tin,Ô tô & Phụ tùng,0.837643115806693
+2020 COVID-19,Du lịch & Giải trí,Bán lẻ,0.6248679693779949
+2020 COVID-19,Du lịch & Giải trí,Bảo hiểm,0.5671474433004213
+2020 COVID-19,Du lịch & Giải trí,Bất động sản,0.7349648210970495
+2020 COVID-19,Du lịch & Giải trí,Công nghệ thông tin,0.4874101182297318
+2020 COVID-19,Du lịch & Giải trí,Du lịch & Giải trí,1.0
+2020 COVID-19,Du lịch & Giải trí,Dầu khí,0.6137754375161059
+2020 COVID-19,Du lịch & Giải trí,Dịch vụ tài chính,0.694883647277939
+2020 COVID-19,Du lịch & Giải trí,Hoá chất,0.5740138085667296
+2020 COVID-19,Du lịch & Giải trí,Hàng & Dịch vụ công nghiệp,0.7324638140422137
+2020 COVID-19,Du lịch & Giải trí,Hàng cá nhân & Gia dụng,0.6863270855642903
+2020 COVID-19,Du lịch & Giải trí,Ngân hàng,0.6081803326732994
+2020 COVID-19,Du lịch & Giải trí,Thực phẩm & Đồ uống,0.755817950373623
+2020 COVID-19,Du lịch & Giải trí,Tiện ích,0.723357515780506
+2020 COVID-19,Du lịch & Giải trí,Truyền thông,0.17374899664331667
+2020 COVID-19,Du lịch & Giải trí,Tài nguyên cơ bản,0.7740041309570915
+2020 COVID-19,Du lịch & Giải trí,Xây dựng & Vật liệu,0.6847396489112124
+2020 COVID-19,Du lịch & Giải trí,Y tế,0.68474701275977
+2020 COVID-19,Du lịch & Giải trí,Ô tô & Phụ tùng,0.5202178061366026
+2020 COVID-19,Dầu khí,Bán lẻ,0.7307019527175691
+2020 COVID-19,Dầu khí,Bảo hiểm,0.5914468745520552
+2020 COVID-19,Dầu khí,Bất động sản,0.8196849024745673
+2020 COVID-19,Dầu khí,Công nghệ thông tin,0.6812565240537451
+2020 COVID-19,Dầu khí,Du lịch & Giải trí,0.6137754375161059
+2020 COVID-19,Dầu khí,Dầu khí,1.0
+2020 COVID-19,Dầu khí,Dịch vụ tài chính,0.907500735852195
+2020 COVID-19,Dầu khí,Hoá chất,0.7746295751762958
+2020 COVID-19,Dầu khí,Hàng & Dịch vụ công nghiệp,0.7442941620932332
+2020 COVID-19,Dầu khí,Hàng cá nhân & Gia dụng,0.7577502185527288
+2020 COVID-19,Dầu khí,Ngân hàng,0.8620236985428985
+2020 COVID-19,Dầu khí,Thực phẩm & Đồ uống,0.7931403987144378
+2020 COVID-19,Dầu khí,Tiện ích,0.8657436961090391
+2020 COVID-19,Dầu khí,Truyền thông,0.2719462338590089
+2020 COVID-19,Dầu khí,Tài nguyên cơ bản,0.7463221903314309
+2020 COVID-19,Dầu khí,Xây dựng & Vật liệu,0.8769429525290776
+2020 COVID-19,Dầu khí,Y tế,0.7780518280565399
+2020 COVID-19,Dầu khí,Ô tô & Phụ tùng,0.8196555836807955
+2020 COVID-19,Dịch vụ tài chính,Bán lẻ,0.8030943297691492
+2020 COVID-19,Dịch vụ tài chính,Bảo hiểm,0.538509897003384
+2020 COVID-19,Dịch vụ tài chính,Bất động sản,0.8954082316397781
+2020 COVID-19,Dịch vụ tài chính,Công nghệ thông tin,0.7298494261868188
+2020 COVID-19,Dịch vụ tài chính,Du lịch & Giải trí,0.694883647277939
+2020 COVID-19,Dịch vụ tài chính,Dầu khí,0.907500735852195
+2020 COVID-19,Dịch vụ tài chính,Dịch vụ tài chính,1.0
+2020 COVID-19,Dịch vụ tài chính,Hoá chất,0.7566021100183007
+2020 COVID-19,Dịch vụ tài chính,Hàng & Dịch vụ công nghiệp,0.764255347065092
+2020 COVID-19,Dịch vụ tài chính,Hàng cá nhân & Gia dụng,0.835385638659382
+2020 COVID-19,Dịch vụ tài chính,Ngân hàng,0.8718299090327004
+2020 COVID-19,Dịch vụ tài chính,Thực phẩm & Đồ uống,0.8039979606558626
+2020 COVID-19,Dịch vụ tài chính,Tiện ích,0.898992067518354
+2020 COVID-19,Dịch vụ tài chính,Truyền thông,0.29079429385405287
+2020 COVID-19,Dịch vụ tài chính,Tài nguyên cơ bản,0.8157987420850257
+2020 COVID-19,Dịch vụ tài chính,Xây dựng & Vật liệu,0.8882386976707023
+2020 COVID-19,Dịch vụ tài chính,Y tế,0.853458097939087
+2020 COVID-19,Dịch vụ tài chính,Ô tô & Phụ tùng,0.8152149672164017
+2020 COVID-19,Hoá chất,Bán lẻ,0.635190505520558
+2020 COVID-19,Hoá chất,Bảo hiểm,0.592781792564982
+2020 COVID-19,Hoá chất,Bất động sản,0.8660927703860034
+2020 COVID-19,Hoá chất,Công nghệ thông tin,0.8452930399550663
+2020 COVID-19,Hoá chất,Du lịch & Giải trí,0.5740138085667296
+2020 COVID-19,Hoá chất,Dầu khí,0.7746295751762958
+2020 COVID-19,Hoá chất,Dịch vụ tài chính,0.7566021100183007
+2020 COVID-19,Hoá chất,Hoá chất,1.0
+2020 COVID-19,Hoá chất,Hàng & Dịch vụ công nghiệp,0.7676126718366189
+2020 COVID-19,Hoá chất,Hàng cá nhân & Gia dụng,0.793861026678234
+2020 COVID-19,Hoá chất,Ngân hàng,0.7996820850954846
+2020 COVID-19,Hoá chất,Thực phẩm & Đồ uống,0.8462080774247739
+2020 COVID-19,Hoá chất,Tiện ích,0.8583844832654152
+2020 COVID-19,Hoá chất,Truyền thông,0.15894683003096194
+2020 COVID-19,Hoá chất,Tài nguyên cơ bản,0.8008404978383462
+2020 COVID-19,Hoá chất,Xây dựng & Vật liệu,0.8391413986823836
+2020 COVID-19,Hoá chất,Y tế,0.8471982553218106
+2020 COVID-19,Hoá chất,Ô tô & Phụ tùng,0.8094790233515626
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Bán lẻ,0.7537226888151798
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Bảo hiểm,0.7321806752711596
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Bất động sản,0.810499080850516
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Công nghệ thông tin,0.6970694856928896
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Du lịch & Giải trí,0.7324638140422137
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Dầu khí,0.7442941620932332
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Dịch vụ tài chính,0.764255347065092
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Hoá chất,0.7676126718366189
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Hàng & Dịch vụ công nghiệp,1.0
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Hàng cá nhân & Gia dụng,0.7173146360964617
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Ngân hàng,0.7135215564993147
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Thực phẩm & Đồ uống,0.7870614769077816
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Tiện ích,0.8257990594352136
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Truyền thông,0.05173988140818296
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Tài nguyên cơ bản,0.759015211266625
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Xây dựng & Vật liệu,0.7999528899639468
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Y tế,0.7682362762024261
+2020 COVID-19,Hàng & Dịch vụ công nghiệp,Ô tô & Phụ tùng,0.7305588401252109
+2020 COVID-19,Hàng cá nhân & Gia dụng,Bán lẻ,0.8089605939163216
+2020 COVID-19,Hàng cá nhân & Gia dụng,Bảo hiểm,0.6920475837455535
+2020 COVID-19,Hàng cá nhân & Gia dụng,Bất động sản,0.9028891217165779
+2020 COVID-19,Hàng cá nhân & Gia dụng,Công nghệ thông tin,0.7704406445536538
+2020 COVID-19,Hàng cá nhân & Gia dụng,Du lịch & Giải trí,0.6863270855642903
+2020 COVID-19,Hàng cá nhân & Gia dụng,Dầu khí,0.7577502185527288
+2020 COVID-19,Hàng cá nhân & Gia dụng,Dịch vụ tài chính,0.835385638659382
+2020 COVID-19,Hàng cá nhân & Gia dụng,Hoá chất,0.793861026678234
+2020 COVID-19,Hàng cá nhân & Gia dụng,Hàng & Dịch vụ công nghiệp,0.7173146360964617
+2020 COVID-19,Hàng cá nhân & Gia dụng,Hàng cá nhân & Gia dụng,1.0
+2020 COVID-19,Hàng cá nhân & Gia dụng,Ngân hàng,0.9091222608616688
+2020 COVID-19,Hàng cá nhân & Gia dụng,Thực phẩm & Đồ uống,0.866876195332087
+2020 COVID-19,Hàng cá nhân & Gia dụng,Tiện ích,0.9263480843755397
+2020 COVID-19,Hàng cá nhân & Gia dụng,Truyền thông,0.29859274035494604
+2020 COVID-19,Hàng cá nhân & Gia dụng,Tài nguyên cơ bản,0.8859177518119165
+2020 COVID-19,Hàng cá nhân & Gia dụng,Xây dựng & Vật liệu,0.8782120301696746
+2020 COVID-19,Hàng cá nhân & Gia dụng,Y tế,0.835091660619676
+2020 COVID-19,Hàng cá nhân & Gia dụng,Ô tô & Phụ tùng,0.8114592921758385
+2020 COVID-19,Ngân hàng,Bán lẻ,0.8550677292834693
+2020 COVID-19,Ngân hàng,Bảo hiểm,0.6733553349614996
+2020 COVID-19,Ngân hàng,Bất động sản,0.896377628635788
+2020 COVID-19,Ngân hàng,Công nghệ thông tin,0.8449634839854089
+2020 COVID-19,Ngân hàng,Du lịch & Giải trí,0.6081803326732994
+2020 COVID-19,Ngân hàng,Dầu khí,0.8620236985428985
+2020 COVID-19,Ngân hàng,Dịch vụ tài chính,0.8718299090327004
+2020 COVID-19,Ngân hàng,Hoá chất,0.7996820850954846
+2020 COVID-19,Ngân hàng,Hàng & Dịch vụ công nghiệp,0.7135215564993147
+2020 COVID-19,Ngân hàng,Hàng cá nhân & Gia dụng,0.9091222608616688
+2020 COVID-19,Ngân hàng,Ngân hàng,1.0
+2020 COVID-19,Ngân hàng,Thực phẩm & Đồ uống,0.8595359921612837
+2020 COVID-19,Ngân hàng,Tiện ích,0.9263537918604517
+2020 COVID-19,Ngân hàng,Truyền thông,0.349662115540623
+2020 COVID-19,Ngân hàng,Tài nguyên cơ bản,0.8898045925229501
+2020 COVID-19,Ngân hàng,Xây dựng & Vật liệu,0.9216096300469928
+2020 COVID-19,Ngân hàng,Y tế,0.8429966268261468
+2020 COVID-19,Ngân hàng,Ô tô & Phụ tùng,0.8782666548297613
+2020 COVID-19,Thực phẩm & Đồ uống,Bán lẻ,0.7630352952734928
+2020 COVID-19,Thực phẩm & Đồ uống,Bảo hiểm,0.7254605577511528
+2020 COVID-19,Thực phẩm & Đồ uống,Bất động sản,0.9278664925833768
+2020 COVID-19,Thực phẩm & Đồ uống,Công nghệ thông tin,0.7798972494864976
+2020 COVID-19,Thực phẩm & Đồ uống,Du lịch & Giải trí,0.755817950373623
+2020 COVID-19,Thực phẩm & Đồ uống,Dầu khí,0.7931403987144378
+2020 COVID-19,Thực phẩm & Đồ uống,Dịch vụ tài chính,0.8039979606558626
+2020 COVID-19,Thực phẩm & Đồ uống,Hoá chất,0.8462080774247739
+2020 COVID-19,Thực phẩm & Đồ uống,Hàng & Dịch vụ công nghiệp,0.7870614769077816
+2020 COVID-19,Thực phẩm & Đồ uống,Hàng cá nhân & Gia dụng,0.866876195332087
+2020 COVID-19,Thực phẩm & Đồ uống,Ngân hàng,0.8595359921612837
+2020 COVID-19,Thực phẩm & Đồ uống,Thực phẩm & Đồ uống,1.0
+2020 COVID-19,Thực phẩm & Đồ uống,Tiện ích,0.8980960682946497
+2020 COVID-19,Thực phẩm & Đồ uống,Truyền thông,0.37275139794065765
+2020 COVID-19,Thực phẩm & Đồ uống,Tài nguyên cơ bản,0.9484561564547702
+2020 COVID-19,Thực phẩm & Đồ uống,Xây dựng & Vật liệu,0.8841613092370197
+2020 COVID-19,Thực phẩm & Đồ uống,Y tế,0.887696076708202
+2020 COVID-19,Thực phẩm & Đồ uống,Ô tô & Phụ tùng,0.8375743648834305
+2020 COVID-19,Tiện ích,Bán lẻ,0.8472874635546213
+2020 COVID-19,Tiện ích,Bảo hiểm,0.6739680256044078
+2020 COVID-19,Tiện ích,Bất động sản,0.9293158735080648
+2020 COVID-19,Tiện ích,Công nghệ thông tin,0.8384690803516807
+2020 COVID-19,Tiện ích,Du lịch & Giải trí,0.723357515780506
+2020 COVID-19,Tiện ích,Dầu khí,0.8657436961090391
+2020 COVID-19,Tiện ích,Dịch vụ tài chính,0.898992067518354
+2020 COVID-19,Tiện ích,Hoá chất,0.8583844832654152
+2020 COVID-19,Tiện ích,Hàng & Dịch vụ công nghiệp,0.8257990594352136
+2020 COVID-19,Tiện ích,Hàng cá nhân & Gia dụng,0.9263480843755397
+2020 COVID-19,Tiện ích,Ngân hàng,0.9263537918604517
+2020 COVID-19,Tiện ích,Thực phẩm & Đồ uống,0.8980960682946497
+2020 COVID-19,Tiện ích,Tiện ích,1.0
+2020 COVID-19,Tiện ích,Truyền thông,0.24792225971494194
+2020 COVID-19,Tiện ích,Tài nguyên cơ bản,0.8961304283155763
+2020 COVID-19,Tiện ích,Xây dựng & Vật liệu,0.9384869382754013
+2020 COVID-19,Tiện ích,Y tế,0.8708015771951891
+2020 COVID-19,Tiện ích,Ô tô & Phụ tùng,0.8297127109618123
+2020 COVID-19,Truyền thông,Bán lẻ,0.25849908458698395
+2020 COVID-19,Truyền thông,Bảo hiểm,0.26903698438518847
+2020 COVID-19,Truyền thông,Bất động sản,0.27081690424096644
+2020 COVID-19,Truyền thông,Công nghệ thông tin,0.11524148913409935
+2020 COVID-19,Truyền thông,Du lịch & Giải trí,0.17374899664331667
+2020 COVID-19,Truyền thông,Dầu khí,0.2719462338590089
+2020 COVID-19,Truyền thông,Dịch vụ tài chính,0.29079429385405287
+2020 COVID-19,Truyền thông,Hoá chất,0.15894683003096194
+2020 COVID-19,Truyền thông,Hàng & Dịch vụ công nghiệp,0.05173988140818296
+2020 COVID-19,Truyền thông,Hàng cá nhân & Gia dụng,0.29859274035494604
+2020 COVID-19,Truyền thông,Ngân hàng,0.349662115540623
+2020 COVID-19,Truyền thông,Thực phẩm & Đồ uống,0.37275139794065765
+2020 COVID-19,Truyền thông,Tiện ích,0.24792225971494194
+2020 COVID-19,Truyền thông,Truyền thông,1.0
+2020 COVID-19,Truyền thông,Tài nguyên cơ bản,0.28529106095938794
+2020 COVID-19,Truyền thông,Xây dựng & Vật liệu,0.2591265910613481
+2020 COVID-19,Truyền thông,Y tế,0.17884773733228201
+2020 COVID-19,Truyền thông,Ô tô & Phụ tùng,0.20214301940424417
+2020 COVID-19,Tài nguyên cơ bản,Bán lẻ,0.8355916870894468
+2020 COVID-19,Tài nguyên cơ bản,Bảo hiểm,0.6863292675658765
+2020 COVID-19,Tài nguyên cơ bản,Bất động sản,0.9283510898661993
+2020 COVID-19,Tài nguyên cơ bản,Công nghệ thông tin,0.8216360767808636
+2020 COVID-19,Tài nguyên cơ bản,Du lịch & Giải trí,0.7740041309570915
+2020 COVID-19,Tài nguyên cơ bản,Dầu khí,0.7463221903314309
+2020 COVID-19,Tài nguyên cơ bản,Dịch vụ tài chính,0.8157987420850257
+2020 COVID-19,Tài nguyên cơ bản,Hoá chất,0.8008404978383462
+2020 COVID-19,Tài nguyên cơ bản,Hàng & Dịch vụ công nghiệp,0.759015211266625
+2020 COVID-19,Tài nguyên cơ bản,Hàng cá nhân & Gia dụng,0.8859177518119165
+2020 COVID-19,Tài nguyên cơ bản,Ngân hàng,0.8898045925229501
+2020 COVID-19,Tài nguyên cơ bản,Thực phẩm & Đồ uống,0.9484561564547702
+2020 COVID-19,Tài nguyên cơ bản,Tiện ích,0.8961304283155763
+2020 COVID-19,Tài nguyên cơ bản,Truyền thông,0.28529106095938794
+2020 COVID-19,Tài nguyên cơ bản,Tài nguyên cơ bản,1.0
+2020 COVID-19,Tài nguyên cơ bản,Xây dựng & Vật liệu,0.8976517661680538
+2020 COVID-19,Tài nguyên cơ bản,Y tế,0.8902167291735429
+2020 COVID-19,Tài nguyên cơ bản,Ô tô & Phụ tùng,0.84176017321087
+2020 COVID-19,Xây dựng & Vật liệu,Bán lẻ,0.8846781666426552
+2020 COVID-19,Xây dựng & Vật liệu,Bảo hiểm,0.6299396887276775
+2020 COVID-19,Xây dựng & Vật liệu,Bất động sản,0.933006296799094
+2020 COVID-19,Xây dựng & Vật liệu,Công nghệ thông tin,0.7846566757077136
+2020 COVID-19,Xây dựng & Vật liệu,Du lịch & Giải trí,0.6847396489112124
+2020 COVID-19,Xây dựng & Vật liệu,Dầu khí,0.8769429525290776
+2020 COVID-19,Xây dựng & Vật liệu,Dịch vụ tài chính,0.8882386976707023
+2020 COVID-19,Xây dựng & Vật liệu,Hoá chất,0.8391413986823836
+2020 COVID-19,Xây dựng & Vật liệu,Hàng & Dịch vụ công nghiệp,0.7999528899639468
+2020 COVID-19,Xây dựng & Vật liệu,Hàng cá nhân & Gia dụng,0.8782120301696746
+2020 COVID-19,Xây dựng & Vật liệu,Ngân hàng,0.9216096300469928
+2020 COVID-19,Xây dựng & Vật liệu,Thực phẩm & Đồ uống,0.8841613092370197
+2020 COVID-19,Xây dựng & Vật liệu,Tiện ích,0.9384869382754013
+2020 COVID-19,Xây dựng & Vật liệu,Truyền thông,0.2591265910613481
+2020 COVID-19,Xây dựng & Vật liệu,Tài nguyên cơ bản,0.8976517661680538
+2020 COVID-19,Xây dựng & Vật liệu,Xây dựng & Vật liệu,1.0
+2020 COVID-19,Xây dựng & Vật liệu,Y tế,0.9210365845163255
+2020 COVID-19,Xây dựng & Vật liệu,Ô tô & Phụ tùng,0.8732814082603587
+2020 COVID-19,Y tế,Bán lẻ,0.7874935598586734
+2020 COVID-19,Y tế,Bảo hiểm,0.5623761819695398
+2020 COVID-19,Y tế,Bất động sản,0.9171274866225941
+2020 COVID-19,Y tế,Công nghệ thông tin,0.816615390470491
+2020 COVID-19,Y tế,Du lịch & Giải trí,0.68474701275977
+2020 COVID-19,Y tế,Dầu khí,0.7780518280565399
+2020 COVID-19,Y tế,Dịch vụ tài chính,0.853458097939087
+2020 COVID-19,Y tế,Hoá chất,0.8471982553218106
+2020 COVID-19,Y tế,Hàng & Dịch vụ công nghiệp,0.7682362762024261
+2020 COVID-19,Y tế,Hàng cá nhân & Gia dụng,0.835091660619676
+2020 COVID-19,Y tế,Ngân hàng,0.8429966268261468
+2020 COVID-19,Y tế,Thực phẩm & Đồ uống,0.887696076708202
+2020 COVID-19,Y tế,Tiện ích,0.8708015771951891
+2020 COVID-19,Y tế,Truyền thông,0.17884773733228201
+2020 COVID-19,Y tế,Tài nguyên cơ bản,0.8902167291735429
+2020 COVID-19,Y tế,Xây dựng & Vật liệu,0.9210365845163255
+2020 COVID-19,Y tế,Y tế,1.0
+2020 COVID-19,Y tế,Ô tô & Phụ tùng,0.8895949305079747
+2020 COVID-19,Ô tô & Phụ tùng,Bán lẻ,0.7635871409974243
+2020 COVID-19,Ô tô & Phụ tùng,Bảo hiểm,0.5282369699320353
+2020 COVID-19,Ô tô & Phụ tùng,Bất động sản,0.8749501516782536
+2020 COVID-19,Ô tô & Phụ tùng,Công nghệ thông tin,0.837643115806693
+2020 COVID-19,Ô tô & Phụ tùng,Du lịch & Giải trí,0.5202178061366026
+2020 COVID-19,Ô tô & Phụ tùng,Dầu khí,0.8196555836807955
+2020 COVID-19,Ô tô & Phụ tùng,Dịch vụ tài chính,0.8152149672164017
+2020 COVID-19,Ô tô & Phụ tùng,Hoá chất,0.8094790233515626
+2020 COVID-19,Ô tô & Phụ tùng,Hàng & Dịch vụ công nghiệp,0.7305588401252109
+2020 COVID-19,Ô tô & Phụ tùng,Hàng cá nhân & Gia dụng,0.8114592921758385
+2020 COVID-19,Ô tô & Phụ tùng,Ngân hàng,0.8782666548297613
+2020 COVID-19,Ô tô & Phụ tùng,Thực phẩm & Đồ uống,0.8375743648834305
+2020 COVID-19,Ô tô & Phụ tùng,Tiện ích,0.8297127109618123
+2020 COVID-19,Ô tô & Phụ tùng,Truyền thông,0.20214301940424417
+2020 COVID-19,Ô tô & Phụ tùng,Tài nguyên cơ bản,0.84176017321087
+2020 COVID-19,Ô tô & Phụ tùng,Xây dựng & Vật liệu,0.8732814082603587
+2020 COVID-19,Ô tô & Phụ tùng,Y tế,0.8895949305079747
+2020 COVID-19,Ô tô & Phụ tùng,Ô tô & Phụ tùng,1.0
+2022 thắt chặt,Bán lẻ,Bán lẻ,1.0
+2022 thắt chặt,Bán lẻ,Bảo hiểm,0.7076394444538268
+2022 thắt chặt,Bán lẻ,Bất động sản,0.634281207489432
+2022 thắt chặt,Bán lẻ,Công nghệ thông tin,0.6470498599792901
+2022 thắt chặt,Bán lẻ,Du lịch & Giải trí,0.6239798582026038
+2022 thắt chặt,Bán lẻ,Dầu khí,0.6510369389823295
+2022 thắt chặt,Bán lẻ,Dịch vụ tài chính,0.5862874014317214
+2022 thắt chặt,Bán lẻ,Hoá chất,0.7980855852218652
+2022 thắt chặt,Bán lẻ,Hàng & Dịch vụ công nghiệp,0.7176094306703732
+2022 thắt chặt,Bán lẻ,Hàng cá nhân & Gia dụng,0.8229117110251105
+2022 thắt chặt,Bán lẻ,Ngân hàng,0.6291861992049287
+2022 thắt chặt,Bán lẻ,Thực phẩm & Đồ uống,0.7867798783656966
+2022 thắt chặt,Bán lẻ,Tiện ích,0.8059984709977739
+2022 thắt chặt,Bán lẻ,Truyền thông,0.37145767049557216
+2022 thắt chặt,Bán lẻ,Tài nguyên cơ bản,0.634619998410641
+2022 thắt chặt,Bán lẻ,Xây dựng & Vật liệu,0.660649738460809
+2022 thắt chặt,Bán lẻ,Y tế,0.5984298067815785
+2022 thắt chặt,Bán lẻ,Ô tô & Phụ tùng,0.6583772663431647
+2022 thắt chặt,Bảo hiểm,Bán lẻ,0.7076394444538268
+2022 thắt chặt,Bảo hiểm,Bảo hiểm,1.0
+2022 thắt chặt,Bảo hiểm,Bất động sản,0.6354798296998535
+2022 thắt chặt,Bảo hiểm,Công nghệ thông tin,0.6457174101574313
+2022 thắt chặt,Bảo hiểm,Du lịch & Giải trí,0.6133223259451485
+2022 thắt chặt,Bảo hiểm,Dầu khí,0.6162200529849114
+2022 thắt chặt,Bảo hiểm,Dịch vụ tài chính,0.5965910101267423
+2022 thắt chặt,Bảo hiểm,Hoá chất,0.7358886292808198
+2022 thắt chặt,Bảo hiểm,Hàng & Dịch vụ công nghiệp,0.7094755985800255
+2022 thắt chặt,Bảo hiểm,Hàng cá nhân & Gia dụng,0.7752953430474406
+2022 thắt chặt,Bảo hiểm,Ngân hàng,0.6542108076066893
+2022 thắt chặt,Bảo hiểm,Thực phẩm & Đồ uống,0.7827293232351152
+2022 thắt chặt,Bảo hiểm,Tiện ích,0.7502409515312437
+2022 thắt chặt,Bảo hiểm,Truyền thông,0.36826055551680065
+2022 thắt chặt,Bảo hiểm,Tài nguyên cơ bản,0.6220807319772012
+2022 thắt chặt,Bảo hiểm,Xây dựng & Vật liệu,0.6680778490411798
+2022 thắt chặt,Bảo hiểm,Y tế,0.6691728170773021
+2022 thắt chặt,Bảo hiểm,Ô tô & Phụ tùng,0.6764707646790081
+2022 thắt chặt,Bất động sản,Bán lẻ,0.634281207489432
+2022 thắt chặt,Bất động sản,Bảo hiểm,0.6354798296998535
+2022 thắt chặt,Bất động sản,Bất động sản,1.0
+2022 thắt chặt,Bất động sản,Công nghệ thông tin,0.826454659358149
+2022 thắt chặt,Bất động sản,Du lịch & Giải trí,0.8322273217527402
+2022 thắt chặt,Bất động sản,Dầu khí,0.6926494381900954
+2022 thắt chặt,Bất động sản,Dịch vụ tài chính,0.9019553451942305
+2022 thắt chặt,Bất động sản,Hoá chất,0.8748212425811771
+2022 thắt chặt,Bất động sản,Hàng & Dịch vụ công nghiệp,0.9143912584118907
+2022 thắt chặt,Bất động sản,Hàng cá nhân & Gia dụng,0.8274249009637527
+2022 thắt chặt,Bất động sản,Ngân hàng,0.8430995005902053
+2022 thắt chặt,Bất động sản,Thực phẩm & Đồ uống,0.8208331924968936
+2022 thắt chặt,Bất động sản,Tiện ích,0.7688590529045689
+2022 thắt chặt,Bất động sản,Truyền thông,0.660259180501304
+2022 thắt chặt,Bất động sản,Tài nguyên cơ bản,0.9161480594359054
+2022 thắt chặt,Bất động sản,Xây dựng & Vật liệu,0.9653264592452746
+2022 thắt chặt,Bất động sản,Y tế,0.9037686581819265
+2022 thắt chặt,Bất động sản,Ô tô & Phụ tùng,0.847425516030353
+2022 thắt chặt,Công nghệ thông tin,Bán lẻ,0.6470498599792901
+2022 thắt chặt,Công nghệ thông tin,Bảo hiểm,0.6457174101574313
+2022 thắt chặt,Công nghệ thông tin,Bất động sản,0.826454659358149
+2022 thắt chặt,Công nghệ thông tin,Công nghệ thông tin,1.0
+2022 thắt chặt,Công nghệ thông tin,Du lịch & Giải trí,0.7110691088696565
+2022 thắt chặt,Công nghệ thông tin,Dầu khí,0.6786478839460895
+2022 thắt chặt,Công nghệ thông tin,Dịch vụ tài chính,0.7698069497715668
+2022 thắt chặt,Công nghệ thông tin,Hoá chất,0.7994867697727065
+2022 thắt chặt,Công nghệ thông tin,Hàng & Dịch vụ công nghiệp,0.8296885986710154
+2022 thắt chặt,Công nghệ thông tin,Hàng cá nhân & Gia dụng,0.7711841912573635
+2022 thắt chặt,Công nghệ thông tin,Ngân hàng,0.703067883545447
+2022 thắt chặt,Công nghệ thông tin,Thực phẩm & Đồ uống,0.7764967835661263
+2022 thắt chặt,Công nghệ thông tin,Tiện ích,0.7629200911021533
+2022 thắt chặt,Công nghệ thông tin,Truyền thông,0.5524549954869882
+2022 thắt chặt,Công nghệ thông tin,Tài nguyên cơ bản,0.7982529235334418
+2022 thắt chặt,Công nghệ thông tin,Xây dựng & Vật liệu,0.8114406553410631
+2022 thắt chặt,Công nghệ thông tin,Y tế,0.8004894394708175
+2022 thắt chặt,Công nghệ thông tin,Ô tô & Phụ tùng,0.7731808246600622
+2022 thắt chặt,Du lịch & Giải trí,Bán lẻ,0.6239798582026038
+2022 thắt chặt,Du lịch & Giải trí,Bảo hiểm,0.6133223259451485
+2022 thắt chặt,Du lịch & Giải trí,Bất động sản,0.8322273217527402
+2022 thắt chặt,Du lịch & Giải trí,Công nghệ thông tin,0.7110691088696565
+2022 thắt chặt,Du lịch & Giải trí,Du lịch & Giải trí,1.0
+2022 thắt chặt,Du lịch & Giải trí,Dầu khí,0.6040097500800186
+2022 thắt chặt,Du lịch & Giải trí,Dịch vụ tài chính,0.8059512547584349
+2022 thắt chặt,Du lịch & Giải trí,Hoá chất,0.7607523764876272
+2022 thắt chặt,Du lịch & Giải trí,Hàng & Dịch vụ công nghiệp,0.7993302942301959
+2022 thắt chặt,Du lịch & Giải trí,Hàng cá nhân & Gia dụng,0.7278617492265257
+2022 thắt chặt,Du lịch & Giải trí,Ngân hàng,0.8102094287120216
+2022 thắt chặt,Du lịch & Giải trí,Thực phẩm & Đồ uống,0.7598108939601982
+2022 thắt chặt,Du lịch & Giải trí,Tiện ích,0.6745826439485265
+2022 thắt chặt,Du lịch & Giải trí,Truyền thông,0.5997589974237495
+2022 thắt chặt,Du lịch & Giải trí,Tài nguyên cơ bản,0.8105529502015151
+2022 thắt chặt,Du lịch & Giải trí,Xây dựng & Vật liệu,0.8288665530696135
+2022 thắt chặt,Du lịch & Giải trí,Y tế,0.7441147250372273
+2022 thắt chặt,Du lịch & Giải trí,Ô tô & Phụ tùng,0.7378319177254035
+2022 thắt chặt,Dầu khí,Bán lẻ,0.6510369389823295
+2022 thắt chặt,Dầu khí,Bảo hiểm,0.6162200529849114
+2022 thắt chặt,Dầu khí,Bất động sản,0.6926494381900954
+2022 thắt chặt,Dầu khí,Công nghệ thông tin,0.6786478839460895
+2022 thắt chặt,Dầu khí,Du lịch & Giải trí,0.6040097500800186
+2022 thắt chặt,Dầu khí,Dầu khí,1.0
+2022 thắt chặt,Dầu khí,Dịch vụ tài chính,0.6395293533455073
+2022 thắt chặt,Dầu khí,Hoá chất,0.7695168934475249
+2022 thắt chặt,Dầu khí,Hàng & Dịch vụ công nghiệp,0.7824477653955285
+2022 thắt chặt,Dầu khí,Hàng cá nhân & Gia dụng,0.725049781230354
+2022 thắt chặt,Dầu khí,Ngân hàng,0.5835617066341511
+2022 thắt chặt,Dầu khí,Thực phẩm & Đồ uống,0.6996802479486419
+2022 thắt chặt,Dầu khí,Tiện ích,0.8350539842498306
+2022 thắt chặt,Dầu khí,Truyền thông,0.4848235226450371
+2022 thắt chặt,Dầu khí,Tài nguyên cơ bản,0.6705270730769602
+2022 thắt chặt,Dầu khí,Xây dựng & Vật liệu,0.7046961705860758
+2022 thắt chặt,Dầu khí,Y tế,0.6359707842664216
+2022 thắt chặt,Dầu khí,Ô tô & Phụ tùng,0.6791591147559569
+2022 thắt chặt,Dịch vụ tài chính,Bán lẻ,0.5862874014317214
+2022 thắt chặt,Dịch vụ tài chính,Bảo hiểm,0.5965910101267423
+2022 thắt chặt,Dịch vụ tài chính,Bất động sản,0.9019553451942305
+2022 thắt chặt,Dịch vụ tài chính,Công nghệ thông tin,0.7698069497715668
+2022 thắt chặt,Dịch vụ tài chính,Du lịch & Giải trí,0.8059512547584349
+2022 thắt chặt,Dịch vụ tài chính,Dầu khí,0.6395293533455073
+2022 thắt chặt,Dịch vụ tài chính,Dịch vụ tài chính,1.0
+2022 thắt chặt,Dịch vụ tài chính,Hoá chất,0.8227841803629983
+2022 thắt chặt,Dịch vụ tài chính,Hàng & Dịch vụ công nghiệp,0.8543826654089341
+2022 thắt chặt,Dịch vụ tài chính,Hàng cá nhân & Gia dụng,0.7505156682037212
+2022 thắt chặt,Dịch vụ tài chính,Ngân hàng,0.8434323251737191
+2022 thắt chặt,Dịch vụ tài chính,Thực phẩm & Đồ uống,0.7504186085489166
+2022 thắt chặt,Dịch vụ tài chính,Tiện ích,0.6885456467269497
+2022 thắt chặt,Dịch vụ tài chính,Truyền thông,0.6079123458977002
+2022 thắt chặt,Dịch vụ tài chính,Tài nguyên cơ bản,0.8764901918229083
+2022 thắt chặt,Dịch vụ tài chính,Xây dựng & Vật liệu,0.8826988087964059
+2022 thắt chặt,Dịch vụ tài chính,Y tế,0.8359676465229571
+2022 thắt chặt,Dịch vụ tài chính,Ô tô & Phụ tùng,0.826989406211854
+2022 thắt chặt,Hoá chất,Bán lẻ,0.7980855852218652
+2022 thắt chặt,Hoá chất,Bảo hiểm,0.7358886292808198
+2022 thắt chặt,Hoá chất,Bất động sản,0.8748212425811771
+2022 thắt chặt,Hoá chất,Công nghệ thông tin,0.7994867697727065
+2022 thắt chặt,Hoá chất,Du lịch & Giải trí,0.7607523764876272
+2022 thắt chặt,Hoá chất,Dầu khí,0.7695168934475249
+2022 thắt chặt,Hoá chất,Dịch vụ tài chính,0.8227841803629983
+2022 thắt chặt,Hoá chất,Hoá chất,1.0
+2022 thắt chặt,Hoá chất,Hàng & Dịch vụ công nghiệp,0.8968551334804082
+2022 thắt chặt,Hoá chất,Hàng cá nhân & Gia dụng,0.8940535324594386
+2022 thắt chặt,Hoá chất,Ngân hàng,0.8072985632498483
+2022 thắt chặt,Hoá chất,Thực phẩm & Đồ uống,0.884044010710228
+2022 thắt chặt,Hoá chất,Tiện ích,0.8825463179019574
+2022 thắt chặt,Hoá chất,Truyền thông,0.5574640688889009
+2022 thắt chặt,Hoá chất,Tài nguyên cơ bản,0.8721748288009662
+2022 thắt chặt,Hoá chất,Xây dựng & Vật liệu,0.898458513327164
+2022 thắt chặt,Hoá chất,Y tế,0.8344523435712065
+2022 thắt chặt,Hoá chất,Ô tô & Phụ tùng,0.8457941787800799
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Bán lẻ,0.7176094306703732
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Bảo hiểm,0.7094755985800255
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Bất động sản,0.9143912584118907
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Công nghệ thông tin,0.8296885986710154
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Du lịch & Giải trí,0.7993302942301959
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Dầu khí,0.7824477653955285
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Dịch vụ tài chính,0.8543826654089341
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Hoá chất,0.8968551334804082
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Hàng & Dịch vụ công nghiệp,1.0
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Hàng cá nhân & Gia dụng,0.8619065113753184
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Ngân hàng,0.8094833177149712
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Thực phẩm & Đồ uống,0.8854621075915661
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Tiện ích,0.8744409084030806
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Truyền thông,0.6381887910223419
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Tài nguyên cơ bản,0.9005753194738376
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Xây dựng & Vật liệu,0.9223900994882972
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Y tế,0.8527037862030163
+2022 thắt chặt,Hàng & Dịch vụ công nghiệp,Ô tô & Phụ tùng,0.8402327255135452
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Bán lẻ,0.8229117110251105
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Bảo hiểm,0.7752953430474406
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Bất động sản,0.8274249009637527
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Công nghệ thông tin,0.7711841912573635
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Du lịch & Giải trí,0.7278617492265257
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Dầu khí,0.725049781230354
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Dịch vụ tài chính,0.7505156682037212
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Hoá chất,0.8940535324594386
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Hàng & Dịch vụ công nghiệp,0.8619065113753184
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Hàng cá nhân & Gia dụng,1.0
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Ngân hàng,0.7508465514029828
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Thực phẩm & Đồ uống,0.8819128534089786
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Tiện ích,0.8658123906564754
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Truyền thông,0.5195933502552229
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Tài nguyên cơ bản,0.8207902523844349
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Xây dựng & Vật liệu,0.841857366861641
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Y tế,0.781016040957205
+2022 thắt chặt,Hàng cá nhân & Gia dụng,Ô tô & Phụ tùng,0.7924022247962818
+2022 thắt chặt,Ngân hàng,Bán lẻ,0.6291861992049287
+2022 thắt chặt,Ngân hàng,Bảo hiểm,0.6542108076066893
+2022 thắt chặt,Ngân hàng,Bất động sản,0.8430995005902053
+2022 thắt chặt,Ngân hàng,Công nghệ thông tin,0.703067883545447
+2022 thắt chặt,Ngân hàng,Du lịch & Giải trí,0.8102094287120216
+2022 thắt chặt,Ngân hàng,Dầu khí,0.5835617066341511
+2022 thắt chặt,Ngân hàng,Dịch vụ tài chính,0.8434323251737191
+2022 thắt chặt,Ngân hàng,Hoá chất,0.8072985632498483
+2022 thắt chặt,Ngân hàng,Hàng & Dịch vụ công nghiệp,0.8094833177149712
+2022 thắt chặt,Ngân hàng,Hàng cá nhân & Gia dụng,0.7508465514029828
+2022 thắt chặt,Ngân hàng,Ngân hàng,1.0
+2022 thắt chặt,Ngân hàng,Thực phẩm & Đồ uống,0.7657931920281009
+2022 thắt chặt,Ngân hàng,Tiện ích,0.7025789180083639
+2022 thắt chặt,Ngân hàng,Truyền thông,0.5361065866624856
+2022 thắt chặt,Ngân hàng,Tài nguyên cơ bản,0.8208236759007705
+2022 thắt chặt,Ngân hàng,Xây dựng & Vật liệu,0.8336129351522421
+2022 thắt chặt,Ngân hàng,Y tế,0.8079645855548301
+2022 thắt chặt,Ngân hàng,Ô tô & Phụ tùng,0.7416104129543266
+2022 thắt chặt,Thực phẩm & Đồ uống,Bán lẻ,0.7867798783656966
+2022 thắt chặt,Thực phẩm & Đồ uống,Bảo hiểm,0.7827293232351152
+2022 thắt chặt,Thực phẩm & Đồ uống,Bất động sản,0.8208331924968936
+2022 thắt chặt,Thực phẩm & Đồ uống,Công nghệ thông tin,0.7764967835661263
+2022 thắt chặt,Thực phẩm & Đồ uống,Du lịch & Giải trí,0.7598108939601982
+2022 thắt chặt,Thực phẩm & Đồ uống,Dầu khí,0.6996802479486419
+2022 thắt chặt,Thực phẩm & Đồ uống,Dịch vụ tài chính,0.7504186085489166
+2022 thắt chặt,Thực phẩm & Đồ uống,Hoá chất,0.884044010710228
+2022 thắt chặt,Thực phẩm & Đồ uống,Hàng & Dịch vụ công nghiệp,0.8854621075915661
+2022 thắt chặt,Thực phẩm & Đồ uống,Hàng cá nhân & Gia dụng,0.8819128534089786
+2022 thắt chặt,Thực phẩm & Đồ uống,Ngân hàng,0.7657931920281009
+2022 thắt chặt,Thực phẩm & Đồ uống,Thực phẩm & Đồ uống,1.0
+2022 thắt chặt,Thực phẩm & Đồ uống,Tiện ích,0.861172839834111
+2022 thắt chặt,Thực phẩm & Đồ uống,Truyền thông,0.5237407786064197
+2022 thắt chặt,Thực phẩm & Đồ uống,Tài nguyên cơ bản,0.8181989679015239
+2022 thắt chặt,Thực phẩm & Đồ uống,Xây dựng & Vật liệu,0.8413382063137318
+2022 thắt chặt,Thực phẩm & Đồ uống,Y tế,0.793345691121919
+2022 thắt chặt,Thực phẩm & Đồ uống,Ô tô & Phụ tùng,0.7927322980639187
+2022 thắt chặt,Tiện ích,Bán lẻ,0.8059984709977739
+2022 thắt chặt,Tiện ích,Bảo hiểm,0.7502409515312437
+2022 thắt chặt,Tiện ích,Bất động sản,0.7688590529045689
+2022 thắt chặt,Tiện ích,Công nghệ thông tin,0.7629200911021533
+2022 thắt chặt,Tiện ích,Du lịch & Giải trí,0.6745826439485265
+2022 thắt chặt,Tiện ích,Dầu khí,0.8350539842498306
+2022 thắt chặt,Tiện ích,Dịch vụ tài chính,0.6885456467269497
+2022 thắt chặt,Tiện ích,Hoá chất,0.8825463179019574
+2022 thắt chặt,Tiện ích,Hàng & Dịch vụ công nghiệp,0.8744409084030806
+2022 thắt chặt,Tiện ích,Hàng cá nhân & Gia dụng,0.8658123906564754
+2022 thắt chặt,Tiện ích,Ngân hàng,0.7025789180083639
+2022 thắt chặt,Tiện ích,Thực phẩm & Đồ uống,0.861172839834111
+2022 thắt chặt,Tiện ích,Tiện ích,1.0
+2022 thắt chặt,Tiện ích,Truyền thông,0.5248635145879168
+2022 thắt chặt,Tiện ích,Tài nguyên cơ bản,0.7610109232259906
+2022 thắt chặt,Tiện ích,Xây dựng & Vật liệu,0.7909070799040442
+2022 thắt chặt,Tiện ích,Y tế,0.7042076092565868
+2022 thắt chặt,Tiện ích,Ô tô & Phụ tùng,0.7519823520285961
+2022 thắt chặt,Truyền thông,Bán lẻ,0.37145767049557216
+2022 thắt chặt,Truyền thông,Bảo hiểm,0.36826055551680065
+2022 thắt chặt,Truyền thông,Bất động sản,0.660259180501304
+2022 thắt chặt,Truyền thông,Công nghệ thông tin,0.5524549954869882
+2022 thắt chặt,Truyền thông,Du lịch & Giải trí,0.5997589974237495
+2022 thắt chặt,Truyền thông,Dầu khí,0.4848235226450371
+2022 thắt chặt,Truyền thông,Dịch vụ tài chính,0.6079123458977002
+2022 thắt chặt,Truyền thông,Hoá chất,0.5574640688889009
+2022 thắt chặt,Truyền thông,Hàng & Dịch vụ công nghiệp,0.6381887910223419
+2022 thắt chặt,Truyền thông,Hàng cá nhân & Gia dụng,0.5195933502552229
+2022 thắt chặt,Truyền thông,Ngân hàng,0.5361065866624856
+2022 thắt chặt,Truyền thông,Thực phẩm & Đồ uống,0.5237407786064197
+2022 thắt chặt,Truyền thông,Tiện ích,0.5248635145879168
+2022 thắt chặt,Truyền thông,Truyền thông,1.0
+2022 thắt chặt,Truyền thông,Tài nguyên cơ bản,0.6308084774733747
+2022 thắt chặt,Truyền thông,Xây dựng & Vật liệu,0.6605042448106431
+2022 thắt chặt,Truyền thông,Y tế,0.509218524307473
+2022 thắt chặt,Truyền thông,Ô tô & Phụ tùng,0.5792273803068827
+2022 thắt chặt,Tài nguyên cơ bản,Bán lẻ,0.634619998410641
+2022 thắt chặt,Tài nguyên cơ bản,Bảo hiểm,0.6220807319772012
+2022 thắt chặt,Tài nguyên cơ bản,Bất động sản,0.9161480594359054
+2022 thắt chặt,Tài nguyên cơ bản,Công nghệ thông tin,0.7982529235334418
+2022 thắt chặt,Tài nguyên cơ bản,Du lịch & Giải trí,0.8105529502015151
+2022 thắt chặt,Tài nguyên cơ bản,Dầu khí,0.6705270730769602
+2022 thắt chặt,Tài nguyên cơ bản,Dịch vụ tài chính,0.8764901918229083
+2022 thắt chặt,Tài nguyên cơ bản,Hoá chất,0.8721748288009662
+2022 thắt chặt,Tài nguyên cơ bản,Hàng & Dịch vụ công nghiệp,0.9005753194738376
+2022 thắt chặt,Tài nguyên cơ bản,Hàng cá nhân & Gia dụng,0.8207902523844349
+2022 thắt chặt,Tài nguyên cơ bản,Ngân hàng,0.8208236759007705
+2022 thắt chặt,Tài nguyên cơ bản,Thực phẩm & Đồ uống,0.8181989679015239
+2022 thắt chặt,Tài nguyên cơ bản,Tiện ích,0.7610109232259906
+2022 thắt chặt,Tài nguyên cơ bản,Truyền thông,0.6308084774733747
+2022 thắt chặt,Tài nguyên cơ bản,Tài nguyên cơ bản,1.0
+2022 thắt chặt,Tài nguyên cơ bản,Xây dựng & Vật liệu,0.9287214834317755
+2022 thắt chặt,Tài nguyên cơ bản,Y tế,0.8675789794345865
+2022 thắt chặt,Tài nguyên cơ bản,Ô tô & Phụ tùng,0.8372981230036383
+2022 thắt chặt,Xây dựng & Vật liệu,Bán lẻ,0.660649738460809
+2022 thắt chặt,Xây dựng & Vật liệu,Bảo hiểm,0.6680778490411798
+2022 thắt chặt,Xây dựng & Vật liệu,Bất động sản,0.9653264592452746
+2022 thắt chặt,Xây dựng & Vật liệu,Công nghệ thông tin,0.8114406553410631
+2022 thắt chặt,Xây dựng & Vật liệu,Du lịch & Giải trí,0.8288665530696135
+2022 thắt chặt,Xây dựng & Vật liệu,Dầu khí,0.7046961705860758
+2022 thắt chặt,Xây dựng & Vật liệu,Dịch vụ tài chính,0.8826988087964059
+2022 thắt chặt,Xây dựng & Vật liệu,Hoá chất,0.898458513327164
+2022 thắt chặt,Xây dựng & Vật liệu,Hàng & Dịch vụ công nghiệp,0.9223900994882972
+2022 thắt chặt,Xây dựng & Vật liệu,Hàng cá nhân & Gia dụng,0.841857366861641
+2022 thắt chặt,Xây dựng & Vật liệu,Ngân hàng,0.8336129351522421
+2022 thắt chặt,Xây dựng & Vật liệu,Thực phẩm & Đồ uống,0.8413382063137318
+2022 thắt chặt,Xây dựng & Vật liệu,Tiện ích,0.7909070799040442
+2022 thắt chặt,Xây dựng & Vật liệu,Truyền thông,0.6605042448106431
+2022 thắt chặt,Xây dựng & Vật liệu,Tài nguyên cơ bản,0.9287214834317755
+2022 thắt chặt,Xây dựng & Vật liệu,Xây dựng & Vật liệu,1.0
+2022 thắt chặt,Xây dựng & Vật liệu,Y tế,0.8937103787240079
+2022 thắt chặt,Xây dựng & Vật liệu,Ô tô & Phụ tùng,0.857606702693684
+2022 thắt chặt,Y tế,Bán lẻ,0.5984298067815785
+2022 thắt chặt,Y tế,Bảo hiểm,0.6691728170773021
+2022 thắt chặt,Y tế,Bất động sản,0.9037686581819265
+2022 thắt chặt,Y tế,Công nghệ thông tin,0.8004894394708175
+2022 thắt chặt,Y tế,Du lịch & Giải trí,0.7441147250372273
+2022 thắt chặt,Y tế,Dầu khí,0.6359707842664216
+2022 thắt chặt,Y tế,Dịch vụ tài chính,0.8359676465229571
+2022 thắt chặt,Y tế,Hoá chất,0.8344523435712065
+2022 thắt chặt,Y tế,Hàng & Dịch vụ công nghiệp,0.8527037862030163
+2022 thắt chặt,Y tế,Hàng cá nhân & Gia dụng,0.781016040957205
+2022 thắt chặt,Y tế,Ngân hàng,0.8079645855548301
+2022 thắt chặt,Y tế,Thực phẩm & Đồ uống,0.793345691121919
+2022 thắt chặt,Y tế,Tiện ích,0.7042076092565868
+2022 thắt chặt,Y tế,Truyền thông,0.509218524307473
+2022 thắt chặt,Y tế,Tài nguyên cơ bản,0.8675789794345865
+2022 thắt chặt,Y tế,Xây dựng & Vật liệu,0.8937103787240079
+2022 thắt chặt,Y tế,Y tế,1.0
+2022 thắt chặt,Y tế,Ô tô & Phụ tùng,0.800333268268938
+2022 thắt chặt,Ô tô & Phụ tùng,Bán lẻ,0.6583772663431647
+2022 thắt chặt,Ô tô & Phụ tùng,Bảo hiểm,0.6764707646790081
+2022 thắt chặt,Ô tô & Phụ tùng,Bất động sản,0.847425516030353
+2022 thắt chặt,Ô tô & Phụ tùng,Công nghệ thông tin,0.7731808246600622
+2022 thắt chặt,Ô tô & Phụ tùng,Du lịch & Giải trí,0.7378319177254035
+2022 thắt chặt,Ô tô & Phụ tùng,Dầu khí,0.6791591147559569
+2022 thắt chặt,Ô tô & Phụ tùng,Dịch vụ tài chính,0.826989406211854
+2022 thắt chặt,Ô tô & Phụ tùng,Hoá chất,0.8457941787800799
+2022 thắt chặt,Ô tô & Phụ tùng,Hàng & Dịch vụ công nghiệp,0.8402327255135452
+2022 thắt chặt,Ô tô & Phụ tùng,Hàng cá nhân & Gia dụng,0.7924022247962818
+2022 thắt chặt,Ô tô & Phụ tùng,Ngân hàng,0.7416104129543266
+2022 thắt chặt,Ô tô & Phụ tùng,Thực phẩm & Đồ uống,0.7927322980639187
+2022 thắt chặt,Ô tô & Phụ tùng,Tiện ích,0.7519823520285961
+2022 thắt chặt,Ô tô & Phụ tùng,Truyền thông,0.5792273803068827
+2022 thắt chặt,Ô tô & Phụ tùng,Tài nguyên cơ bản,0.8372981230036383
+2022 thắt chặt,Ô tô & Phụ tùng,Xây dựng & Vật liệu,0.857606702693684
+2022 thắt chặt,Ô tô & Phụ tùng,Y tế,0.800333268268938
+2022 thắt chặt,Ô tô & Phụ tùng,Ô tô & Phụ tùng,1.0
+Bình thường,Bán lẻ,Bán lẻ,1.0
+Bình thường,Bán lẻ,Bảo hiểm,0.4648468199203433
+Bình thường,Bán lẻ,Bất động sản,0.6261718795860431
+Bình thường,Bán lẻ,Công nghệ thông tin,0.5001487755727675
+Bình thường,Bán lẻ,Du lịch & Giải trí,0.4904785046575689
+Bình thường,Bán lẻ,Dầu khí,0.46533218389823633
+Bình thường,Bán lẻ,Dịch vụ tài chính,0.5642953607226586
+Bình thường,Bán lẻ,Hoá chất,0.592098445390014
+Bình thường,Bán lẻ,Hàng & Dịch vụ công nghiệp,0.6062135353653162
+Bình thường,Bán lẻ,Hàng cá nhân & Gia dụng,0.5598948485612816
+Bình thường,Bán lẻ,Ngân hàng,0.515945770270004
+Bình thường,Bán lẻ,Thực phẩm & Đồ uống,0.6064675337432743
+Bình thường,Bán lẻ,Tiện ích,0.576571043840243
+Bình thường,Bán lẻ,Truyền thông,0.18372389285606686
+Bình thường,Bán lẻ,Tài nguyên cơ bản,0.5546501163900249
+Bình thường,Bán lẻ,Xây dựng & Vật liệu,0.6305095063954215
+Bình thường,Bán lẻ,Y tế,0.41707220396194616
+Bình thường,Bán lẻ,Ô tô & Phụ tùng,0.5294558376584225
+Bình thường,Bảo hiểm,Bán lẻ,0.4648468199203433
+Bình thường,Bảo hiểm,Bảo hiểm,1.0
+Bình thường,Bảo hiểm,Bất động sản,0.5345570882960327
+Bình thường,Bảo hiểm,Công nghệ thông tin,0.46331828236206973
+Bình thường,Bảo hiểm,Du lịch & Giải trí,0.4004584738921348
+Bình thường,Bảo hiểm,Dầu khí,0.42236799837599337
+Bình thường,Bảo hiểm,Dịch vụ tài chính,0.4844028455990564
+Bình thường,Bảo hiểm,Hoá chất,0.5105975081355295
+Bình thường,Bảo hiểm,Hàng & Dịch vụ công nghiệp,0.5089295127925634
+Bình thường,Bảo hiểm,Hàng cá nhân & Gia dụng,0.46559150153005613
+Bình thường,Bảo hiểm,Ngân hàng,0.47342330797914944
+Bình thường,Bảo hiểm,Thực phẩm & Đồ uống,0.5354716686213391
+Bình thường,Bảo hiểm,Tiện ích,0.5356602065495516
+Bình thường,Bảo hiểm,Truyền thông,0.1319422437656062
+Bình thường,Bảo hiểm,Tài nguyên cơ bản,0.4920512410846656
+Bình thường,Bảo hiểm,Xây dựng & Vật liệu,0.548651490285653
+Bình thường,Bảo hiểm,Y tế,0.36515080211386924
+Bình thường,Bảo hiểm,Ô tô & Phụ tùng,0.452051934256078
+Bình thường,Bất động sản,Bán lẻ,0.6261718795860431
+Bình thường,Bất động sản,Bảo hiểm,0.5345570882960327
+Bình thường,Bất động sản,Bất động sản,1.0
+Bình thường,Bất động sản,Công nghệ thông tin,0.6248336157432587
+Bình thường,Bất động sản,Du lịch & Giải trí,0.5477501237756036
+Bình thường,Bất động sản,Dầu khí,0.5070485206474399
+Bình thường,Bất động sản,Dịch vụ tài chính,0.726225400004668
+Bình thường,Bất động sản,Hoá chất,0.7263512690338475
+Bình thường,Bất động sản,Hàng & Dịch vụ công nghiệp,0.7088066867056465
+Bình thường,Bất động sản,Hàng cá nhân & Gia dụng,0.6563252814770617
+Bình thường,Bất động sản,Ngân hàng,0.6196292465163932
+Bình thường,Bất động sản,Thực phẩm & Đồ uống,0.7379141967110696
+Bình thường,Bất động sản,Tiện ích,0.6855121557115494
+Bình thường,Bất động sản,Truyền thông,0.23542366726662667
+Bình thường,Bất động sản,Tài nguyên cơ bản,0.7119190957526296
+Bình thường,Bất động sản,Xây dựng & Vật liệu,0.8638223874871127
+Bình thường,Bất động sản,Y tế,0.5643825826948692
+Bình thường,Bất động sản,Ô tô & Phụ tùng,0.699440192415442
+Bình thường,Công nghệ thông tin,Bán lẻ,0.5001487755727675
+Bình thường,Công nghệ thông tin,Bảo hiểm,0.46331828236206973
+Bình thường,Công nghệ thông tin,Bất động sản,0.6248336157432587
+Bình thường,Công nghệ thông tin,Công nghệ thông tin,1.0
+Bình thường,Công nghệ thông tin,Du lịch & Giải trí,0.4404286245293588
+Bình thường,Công nghệ thông tin,Dầu khí,0.3958698796596267
+Bình thường,Công nghệ thông tin,Dịch vụ tài chính,0.5522604181737173
+Bình thường,Công nghệ thông tin,Hoá chất,0.5554629283243175
+Bình thường,Công nghệ thông tin,Hàng & Dịch vụ công nghiệp,0.573924611873244
+Bình thường,Công nghệ thông tin,Hàng cá nhân & Gia dụng,0.5264729072514726
+Bình thường,Công nghệ thông tin,Ngân hàng,0.49987417540979956
+Bình thường,Công nghệ thông tin,Thực phẩm & Đồ uống,0.5668846500481328
+Bình thường,Công nghệ thông tin,Tiện ích,0.5439800252766195
+Bình thường,Công nghệ thông tin,Truyền thông,0.1731263658258557
+Bình thường,Công nghệ thông tin,Tài nguyên cơ bản,0.550177863329613
+Bình thường,Công nghệ thông tin,Xây dựng & Vật liệu,0.6237571300740552
+Bình thường,Công nghệ thông tin,Y tế,0.44170105647647145
+Bình thường,Công nghệ thông tin,Ô tô & Phụ tùng,0.5115307072510639
+Bình thường,Du lịch & Giải trí,Bán lẻ,0.4904785046575689
+Bình thường,Du lịch & Giải trí,Bảo hiểm,0.4004584738921348
+Bình thường,Du lịch & Giải trí,Bất động sản,0.5477501237756036
+Bình thường,Du lịch & Giải trí,Công nghệ thông tin,0.4404286245293588
+Bình thường,Du lịch & Giải trí,Du lịch & Giải trí,1.0
+Bình thường,Du lịch & Giải trí,Dầu khí,0.3690645396508937
+Bình thường,Du lịch & Giải trí,Dịch vụ tài chính,0.4673521098095306
+Bình thường,Du lịch & Giải trí,Hoá chất,0.5053967855912157
+Bình thường,Du lịch & Giải trí,Hàng & Dịch vụ công nghiệp,0.5072164233372888
+Bình thường,Du lịch & Giải trí,Hàng cá nhân & Gia dụng,0.47165628685476396
+Bình thường,Du lịch & Giải trí,Ngân hàng,0.4626066350975024
+Bình thường,Du lịch & Giải trí,Thực phẩm & Đồ uống,0.514733330523388
+Bình thường,Du lịch & Giải trí,Tiện ích,0.47952040138192875
+Bình thường,Du lịch & Giải trí,Truyền thông,0.17695295324131308
+Bình thường,Du lịch & Giải trí,Tài nguyên cơ bản,0.4769773485887991
+Bình thường,Du lịch & Giải trí,Xây dựng & Vật liệu,0.5638003854021856
+Bình thường,Du lịch & Giải trí,Y tế,0.3822023305570759
+Bình thường,Du lịch & Giải trí,Ô tô & Phụ tùng,0.4554217854659401
+Bình thường,Dầu khí,Bán lẻ,0.46533218389823633
+Bình thường,Dầu khí,Bảo hiểm,0.42236799837599337
+Bình thường,Dầu khí,Bất động sản,0.5070485206474399
+Bình thường,Dầu khí,Công nghệ thông tin,0.3958698796596267
+Bình thường,Dầu khí,Du lịch & Giải trí,0.3690645396508937
+Bình thường,Dầu khí,Dầu khí,1.0
+Bình thường,Dầu khí,Dịch vụ tài chính,0.47314418080377457
+Bình thường,Dầu khí,Hoá chất,0.5677288863991905
+Bình thường,Dầu khí,Hàng & Dịch vụ công nghiệp,0.536834181300787
+Bình thường,Dầu khí,Hàng cá nhân & Gia dụng,0.4585865277691845
+Bình thường,Dầu khí,Ngân hàng,0.4471136744256674
+Bình thường,Dầu khí,Thực phẩm & Đồ uống,0.5039569532557417
+Bình thường,Dầu khí,Tiện ích,0.6291891599893218
+Bình thường,Dầu khí,Truyền thông,0.1309194030523659
+Bình thường,Dầu khí,Tài nguyên cơ bản,0.4851558056319086
+Bình thường,Dầu khí,Xây dựng & Vật liệu,0.4986109513624229
+Bình thường,Dầu khí,Y tế,0.35159895820473747
+Bình thường,Dầu khí,Ô tô & Phụ tùng,0.4677658740873493
+Bình thường,Dịch vụ tài chính,Bán lẻ,0.5642953607226586
+Bình thường,Dịch vụ tài chính,Bảo hiểm,0.4844028455990564
+Bình thường,Dịch vụ tài chính,Bất động sản,0.726225400004668
+Bình thường,Dịch vụ tài chính,Công nghệ thông tin,0.5522604181737173
+Bình thường,Dịch vụ tài chính,Du lịch & Giải trí,0.4673521098095306
+Bình thường,Dịch vụ tài chính,Dầu khí,0.47314418080377457
+Bình thường,Dịch vụ tài chính,Dịch vụ tài chính,1.0
+Bình thường,Dịch vụ tài chính,Hoá chất,0.6273174390384921
+Bình thường,Dịch vụ tài chính,Hàng & Dịch vụ công nghiệp,0.6337146986684452
+Bình thường,Dịch vụ tài chính,Hàng cá nhân & Gia dụng,0.5577590834091354
+Bình thường,Dịch vụ tài chính,Ngân hàng,0.6804279966732126
+Bình thường,Dịch vụ tài chính,Thực phẩm & Đồ uống,0.6453649819116839
+Bình thường,Dịch vụ tài chính,Tiện ích,0.6005637458018495
+Bình thường,Dịch vụ tài chính,Truyền thông,0.20279905226589046
+Bình thường,Dịch vụ tài chính,Tài nguyên cơ bản,0.6227755145205026
+Bình thường,Dịch vụ tài chính,Xây dựng & Vật liệu,0.6995081412969653
+Bình thường,Dịch vụ tài chính,Y tế,0.4824086918254466
+Bình thường,Dịch vụ tài chính,Ô tô & Phụ tùng,0.5826166949461291
+Bình thường,Hoá chất,Bán lẻ,0.592098445390014
+Bình thường,Hoá chất,Bảo hiểm,0.5105975081355295
+Bình thường,Hoá chất,Bất động sản,0.7263512690338475
+Bình thường,Hoá chất,Công nghệ thông tin,0.5554629283243175
+Bình thường,Hoá chất,Du lịch & Giải trí,0.5053967855912157
+Bình thường,Hoá chất,Dầu khí,0.5677288863991905
+Bình thường,Hoá chất,Dịch vụ tài chính,0.6273174390384921
+Bình thường,Hoá chất,Hoá chất,1.0
+Bình thường,Hoá chất,Hàng & Dịch vụ công nghiệp,0.7054328313087764
+Bình thường,Hoá chất,Hàng cá nhân & Gia dụng,0.6293822317138026
+Bình thường,Hoá chất,Ngân hàng,0.5348945161861596
+Bình thường,Hoá chất,Thực phẩm & Đồ uống,0.7039194276771379
+Bình thường,Hoá chất,Tiện ích,0.6974970186514285
+Bình thường,Hoá chất,Truyền thông,0.20528268240415182
+Bình thường,Hoá chất,Tài nguyên cơ bản,0.6716113818528527
+Bình thường,Hoá chất,Xây dựng & Vật liệu,0.7362772734077021
+Bình thường,Hoá chất,Y tế,0.5372604910072417
+Bình thường,Hoá chất,Ô tô & Phụ tùng,0.6346395479185912
+Bình thường,Hàng & Dịch vụ công nghiệp,Bán lẻ,0.6062135353653162
+Bình thường,Hàng & Dịch vụ công nghiệp,Bảo hiểm,0.5089295127925634
+Bình thường,Hàng & Dịch vụ công nghiệp,Bất động sản,0.7088066867056465
+Bình thường,Hàng & Dịch vụ công nghiệp,Công nghệ thông tin,0.573924611873244
+Bình thường,Hàng & Dịch vụ công nghiệp,Du lịch & Giải trí,0.5072164233372888
+Bình thường,Hàng & Dịch vụ công nghiệp,Dầu khí,0.536834181300787
+Bình thường,Hàng & Dịch vụ công nghiệp,Dịch vụ tài chính,0.6337146986684452
+Bình thường,Hàng & Dịch vụ công nghiệp,Hoá chất,0.7054328313087764
+Bình thường,Hàng & Dịch vụ công nghiệp,Hàng & Dịch vụ công nghiệp,1.0
+Bình thường,Hàng & Dịch vụ công nghiệp,Hàng cá nhân & Gia dụng,0.6278123434758066
+Bình thường,Hàng & Dịch vụ công nghiệp,Ngân hàng,0.53732718674048
+Bình thường,Hàng & Dịch vụ công nghiệp,Thực phẩm & Đồ uống,0.6822552148997358
+Bình thường,Hàng & Dịch vụ công nghiệp,Tiện ích,0.6824646493085148
+Bình thường,Hàng & Dịch vụ công nghiệp,Truyền thông,0.2259017137590449
+Bình thường,Hàng & Dịch vụ công nghiệp,Tài nguyên cơ bản,0.6569506250064845
+Bình thường,Hàng & Dịch vụ công nghiệp,Xây dựng & Vật liệu,0.7423376690510755
+Bình thường,Hàng & Dịch vụ công nghiệp,Y tế,0.5018294968443926
+Bình thường,Hàng & Dịch vụ công nghiệp,Ô tô & Phụ tùng,0.5988570842139798
+Bình thường,Hàng cá nhân & Gia dụng,Bán lẻ,0.5598948485612816
+Bình thường,Hàng cá nhân & Gia dụng,Bảo hiểm,0.46559150153005613
+Bình thường,Hàng cá nhân & Gia dụng,Bất động sản,0.6563252814770617
+Bình thường,Hàng cá nhân & Gia dụng,Công nghệ thông tin,0.5264729072514726
+Bình thường,Hàng cá nhân & Gia dụng,Du lịch & Giải trí,0.47165628685476396
+Bình thường,Hàng cá nhân & Gia dụng,Dầu khí,0.4585865277691845
+Bình thường,Hàng cá nhân & Gia dụng,Dịch vụ tài chính,0.5577590834091354
+Bình thường,Hàng cá nhân & Gia dụng,Hoá chất,0.6293822317138026
+Bình thường,Hàng cá nhân & Gia dụng,Hàng & Dịch vụ công nghiệp,0.6278123434758066
+Bình thường,Hàng cá nhân & Gia dụng,Hàng cá nhân & Gia dụng,1.0
+Bình thường,Hàng cá nhân & Gia dụng,Ngân hàng,0.5339165206328325
+Bình thường,Hàng cá nhân & Gia dụng,Thực phẩm & Đồ uống,0.6669984691397307
+Bình thường,Hàng cá nhân & Gia dụng,Tiện ích,0.6145913721830278
+Bình thường,Hàng cá nhân & Gia dụng,Truyền thông,0.18596112546195084
+Bình thường,Hàng cá nhân & Gia dụng,Tài nguyên cơ bản,0.5928579898195487
+Bình thường,Hàng cá nhân & Gia dụng,Xây dựng & Vật liệu,0.6850755233764045
+Bình thường,Hàng cá nhân & Gia dụng,Y tế,0.47334536934605337
+Bình thường,Hàng cá nhân & Gia dụng,Ô tô & Phụ tùng,0.5906587762270578
+Bình thường,Ngân hàng,Bán lẻ,0.515945770270004
+Bình thường,Ngân hàng,Bảo hiểm,0.47342330797914944
+Bình thường,Ngân hàng,Bất động sản,0.6196292465163932
+Bình thường,Ngân hàng,Công nghệ thông tin,0.49987417540979956
+Bình thường,Ngân hàng,Du lịch & Giải trí,0.4626066350975024
+Bình thường,Ngân hàng,Dầu khí,0.4471136744256674
+Bình thường,Ngân hàng,Dịch vụ tài chính,0.6804279966732126
+Bình thường,Ngân hàng,Hoá chất,0.5348945161861596
+Bình thường,Ngân hàng,Hàng & Dịch vụ công nghiệp,0.53732718674048
+Bình thường,Ngân hàng,Hàng cá nhân & Gia dụng,0.5339165206328325
+Bình thường,Ngân hàng,Ngân hàng,1.0
+Bình thường,Ngân hàng,Thực phẩm & Đồ uống,0.58646841651761
+Bình thường,Ngân hàng,Tiện ích,0.5519149425330049
+Bình thường,Ngân hàng,Truyền thông,0.1333415289745069
+Bình thường,Ngân hàng,Tài nguyên cơ bản,0.54034215423829
+Bình thường,Ngân hàng,Xây dựng & Vật liệu,0.5794780828429845
+Bình thường,Ngân hàng,Y tế,0.415847507105729
+Bình thường,Ngân hàng,Ô tô & Phụ tùng,0.5182079593265904
+Bình thường,Thực phẩm & Đồ uống,Bán lẻ,0.6064675337432743
+Bình thường,Thực phẩm & Đồ uống,Bảo hiểm,0.5354716686213391
+Bình thường,Thực phẩm & Đồ uống,Bất động sản,0.7379141967110696
+Bình thường,Thực phẩm & Đồ uống,Công nghệ thông tin,0.5668846500481328
+Bình thường,Thực phẩm & Đồ uống,Du lịch & Giải trí,0.514733330523388
+Bình thường,Thực phẩm & Đồ uống,Dầu khí,0.5039569532557417
+Bình thường,Thực phẩm & Đồ uống,Dịch vụ tài chính,0.6453649819116839
+Bình thường,Thực phẩm & Đồ uống,Hoá chất,0.7039194276771379
+Bình thường,Thực phẩm & Đồ uống,Hàng & Dịch vụ công nghiệp,0.6822552148997358
+Bình thường,Thực phẩm & Đồ uống,Hàng cá nhân & Gia dụng,0.6669984691397307
+Bình thường,Thực phẩm & Đồ uống,Ngân hàng,0.58646841651761
+Bình thường,Thực phẩm & Đồ uống,Thực phẩm & Đồ uống,1.0
+Bình thường,Thực phẩm & Đồ uống,Tiện ích,0.6769830211226947
+Bình thường,Thực phẩm & Đồ uống,Truyền thông,0.2107257915166025
+Bình thường,Thực phẩm & Đồ uống,Tài nguyên cơ bản,0.6690035679178468
+Bình thường,Thực phẩm & Đồ uống,Xây dựng & Vật liệu,0.7460286045254723
+Bình thường,Thực phẩm & Đồ uống,Y tế,0.5214694611393007
+Bình thường,Thực phẩm & Đồ uống,Ô tô & Phụ tùng,0.6396218371824955
+Bình thường,Tiện ích,Bán lẻ,0.576571043840243
+Bình thường,Tiện ích,Bảo hiểm,0.5356602065495516
+Bình thường,Tiện ích,Bất động sản,0.6855121557115494
+Bình thường,Tiện ích,Công nghệ thông tin,0.5439800252766195
+Bình thường,Tiện ích,Du lịch & Giải trí,0.47952040138192875
+Bình thường,Tiện ích,Dầu khí,0.6291891599893218
+Bình thường,Tiện ích,Dịch vụ tài chính,0.6005637458018495
+Bình thường,Tiện ích,Hoá chất,0.6974970186514285
+Bình thường,Tiện ích,Hàng & Dịch vụ công nghiệp,0.6824646493085148
+Bình thường,Tiện ích,Hàng cá nhân & Gia dụng,0.6145913721830278
+Bình thường,Tiện ích,Ngân hàng,0.5519149425330049
+Bình thường,Tiện ích,Thực phẩm & Đồ uống,0.6769830211226947
+Bình thường,Tiện ích,Tiện ích,1.0
+Bình thường,Tiện ích,Truyền thông,0.16106687785697713
+Bình thường,Tiện ích,Tài nguyên cơ bản,0.6501633260602233
+Bình thường,Tiện ích,Xây dựng & Vật liệu,0.7062898739707693
+Bình thường,Tiện ích,Y tế,0.4873910579741076
+Bình thường,Tiện ích,Ô tô & Phụ tùng,0.6017080658962115
+Bình thường,Truyền thông,Bán lẻ,0.18372389285606686
+Bình thường,Truyền thông,Bảo hiểm,0.1319422437656062
+Bình thường,Truyền thông,Bất động sản,0.23542366726662667
+Bình thường,Truyền thông,Công nghệ thông tin,0.1731263658258557
+Bình thường,Truyền thông,Du lịch & Giải trí,0.17695295324131308
+Bình thường,Truyền thông,Dầu khí,0.1309194030523659
+Bình thường,Truyền thông,Dịch vụ tài chính,0.20279905226589046
+Bình thường,Truyền thông,Hoá chất,0.20528268240415182
+Bình thường,Truyền thông,Hàng & Dịch vụ công nghiệp,0.2259017137590449
+Bình thường,Truyền thông,Hàng cá nhân & Gia dụng,0.18596112546195084
+Bình thường,Truyền thông,Ngân hàng,0.1333415289745069
+Bình thường,Truyền thông,Thực phẩm & Đồ uống,0.2107257915166025
+Bình thường,Truyền thông,Tiện ích,0.16106687785697713
+Bình thường,Truyền thông,Truyền thông,1.0
+Bình thường,Truyền thông,Tài nguyên cơ bản,0.23553311337036428
+Bình thường,Truyền thông,Xây dựng & Vật liệu,0.256835457839026
+Bình thường,Truyền thông,Y tế,0.16566399756361613
+Bình thường,Truyền thông,Ô tô & Phụ tùng,0.20745785351357288
+Bình thường,Tài nguyên cơ bản,Bán lẻ,0.5546501163900249
+Bình thường,Tài nguyên cơ bản,Bảo hiểm,0.4920512410846656
+Bình thường,Tài nguyên cơ bản,Bất động sản,0.7119190957526296
+Bình thường,Tài nguyên cơ bản,Công nghệ thông tin,0.550177863329613
+Bình thường,Tài nguyên cơ bản,Du lịch & Giải trí,0.4769773485887991
+Bình thường,Tài nguyên cơ bản,Dầu khí,0.4851558056319086
+Bình thường,Tài nguyên cơ bản,Dịch vụ tài chính,0.6227755145205026
+Bình thường,Tài nguyên cơ bản,Hoá chất,0.6716113818528527
+Bình thường,Tài nguyên cơ bản,Hàng & Dịch vụ công nghiệp,0.6569506250064845
+Bình thường,Tài nguyên cơ bản,Hàng cá nhân & Gia dụng,0.5928579898195487
+Bình thường,Tài nguyên cơ bản,Ngân hàng,0.54034215423829
+Bình thường,Tài nguyên cơ bản,Thực phẩm & Đồ uống,0.6690035679178468
+Bình thường,Tài nguyên cơ bản,Tiện ích,0.6501633260602233
+Bình thường,Tài nguyên cơ bản,Truyền thông,0.23553311337036428
+Bình thường,Tài nguyên cơ bản,Tài nguyên cơ bản,1.0
+Bình thường,Tài nguyên cơ bản,Xây dựng & Vật liệu,0.7474125809266516
+Bình thường,Tài nguyên cơ bản,Y tế,0.5374605806987601
+Bình thường,Tài nguyên cơ bản,Ô tô & Phụ tùng,0.5984394024850631
+Bình thường,Xây dựng & Vật liệu,Bán lẻ,0.6305095063954215
+Bình thường,Xây dựng & Vật liệu,Bảo hiểm,0.548651490285653
+Bình thường,Xây dựng & Vật liệu,Bất động sản,0.8638223874871127
+Bình thường,Xây dựng & Vật liệu,Công nghệ thông tin,0.6237571300740552
+Bình thường,Xây dựng & Vật liệu,Du lịch & Giải trí,0.5638003854021856
+Bình thường,Xây dựng & Vật liệu,Dầu khí,0.4986109513624229
+Bình thường,Xây dựng & Vật liệu,Dịch vụ tài chính,0.6995081412969653
+Bình thường,Xây dựng & Vật liệu,Hoá chất,0.7362772734077021
+Bình thường,Xây dựng & Vật liệu,Hàng & Dịch vụ công nghiệp,0.7423376690510755
+Bình thường,Xây dựng & Vật liệu,Hàng cá nhân & Gia dụng,0.6850755233764045
+Bình thường,Xây dựng & Vật liệu,Ngân hàng,0.5794780828429845
+Bình thường,Xây dựng & Vật liệu,Thực phẩm & Đồ uống,0.7460286045254723
+Bình thường,Xây dựng & Vật liệu,Tiện ích,0.7062898739707693
+Bình thường,Xây dựng & Vật liệu,Truyền thông,0.256835457839026
+Bình thường,Xây dựng & Vật liệu,Tài nguyên cơ bản,0.7474125809266516
+Bình thường,Xây dựng & Vật liệu,Xây dựng & Vật liệu,1.0
+Bình thường,Xây dựng & Vật liệu,Y tế,0.591317565923972
+Bình thường,Xây dựng & Vật liệu,Ô tô & Phụ tùng,0.6803519083329576
+Bình thường,Y tế,Bán lẻ,0.41707220396194616
+Bình thường,Y tế,Bảo hiểm,0.36515080211386924
+Bình thường,Y tế,Bất động sản,0.5643825826948692
+Bình thường,Y tế,Công nghệ thông tin,0.44170105647647145
+Bình thường,Y tế,Du lịch & Giải trí,0.3822023305570759
+Bình thường,Y tế,Dầu khí,0.35159895820473747
+Bình thường,Y tế,Dịch vụ tài chính,0.4824086918254466
+Bình thường,Y tế,Hoá chất,0.5372604910072417
+Bình thường,Y tế,Hàng & Dịch vụ công nghiệp,0.5018294968443926
+Bình thường,Y tế,Hàng cá nhân & Gia dụng,0.47334536934605337
+Bình thường,Y tế,Ngân hàng,0.415847507105729
+Bình thường,Y tế,Thực phẩm & Đồ uống,0.5214694611393007
+Bình thường,Y tế,Tiện ích,0.4873910579741076
+Bình thường,Y tế,Truyền thông,0.16566399756361613
+Bình thường,Y tế,Tài nguyên cơ bản,0.5374605806987601
+Bình thường,Y tế,Xây dựng & Vật liệu,0.591317565923972
+Bình thường,Y tế,Y tế,1.0
+Bình thường,Y tế,Ô tô & Phụ tùng,0.5043675178029641
+Bình thường,Ô tô & Phụ tùng,Bán lẻ,0.5294558376584225
+Bình thường,Ô tô & Phụ tùng,Bảo hiểm,0.452051934256078
+Bình thường,Ô tô & Phụ tùng,Bất động sản,0.699440192415442
+Bình thường,Ô tô & Phụ tùng,Công nghệ thông tin,0.5115307072510639
+Bình thường,Ô tô & Phụ tùng,Du lịch & Giải trí,0.4554217854659401
+Bình thường,Ô tô & Phụ tùng,Dầu khí,0.4677658740873493
+Bình thường,Ô tô & Phụ tùng,Dịch vụ tài chính,0.5826166949461291
+Bình thường,Ô tô & Phụ tùng,Hoá chất,0.6346395479185912
+Bình thường,Ô tô & Phụ tùng,Hàng & Dịch vụ công nghiệp,0.5988570842139798
+Bình thường,Ô tô & Phụ tùng,Hàng cá nhân & Gia dụng,0.5906587762270578
+Bình thường,Ô tô & Phụ tùng,Ngân hàng,0.5182079593265904
+Bình thường,Ô tô & Phụ tùng,Thực phẩm & Đồ uống,0.6396218371824955
+Bình thường,Ô tô & Phụ tùng,Tiện ích,0.6017080658962115
+Bình thường,Ô tô & Phụ tùng,Truyền thông,0.20745785351357288
+Bình thường,Ô tô & Phụ tùng,Tài nguyên cơ bản,0.5984394024850631
+Bình thường,Ô tô & Phụ tùng,Xây dựng & Vật liệu,0.6803519083329576
+Bình thường,Ô tô & Phụ tùng,Y tế,0.5043675178029641
+Bình thường,Ô tô & Phụ tùng,Ô tô & Phụ tùng,1.0
