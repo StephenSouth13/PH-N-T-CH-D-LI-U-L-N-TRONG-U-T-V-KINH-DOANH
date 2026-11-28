@@ -11,7 +11,7 @@ ROOT = HERE.parents[1]
 BI = ROOT / "data" / "bi"
 OUT = HERE / "pbip"
 NAME = "VN_Stock_Dashboard"
-DATA_FOLDER = sys.argv[1] if len(sys.argv) > 1 else r"C:\Users\Admin\Downloads\Bao_Kien\Nhom___DeTaiCK_DaoDuyBao_33241026123\data\bi" + "\\"
+DATA_FOLDER = sys.argv[1] if len(sys.argv) > 1 else r"D:\UEH\PHÂN TÍCH DỮ LIỆU LỚN TRONG ĐẦU TƯ VÀ KINH  DOANH\data\bi" + "\\"
 
 TABLES = ["dim_date", "dim_ticker", "dim_sector", "fact_market_daily", "fact_sector_daily", "fact_ticker_month",
           "fact_strategy_monthly", "kpi_sector", "kpi_ticker", "sector_year", "market_regime"]

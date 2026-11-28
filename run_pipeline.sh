@@ -11,9 +11,8 @@ $PY src/02_features.py
 $PY src/03_analytics.py
 $PY src/04_ml.py
 $PY src/05_export_bi.py
-# (tuỳ chọn) vẽ lại hình trong docs/figures và đóng gói lại workbook Tableau
+# (tuỳ chọn) vẽ lại hình trong docs/figures
 if [ -n "${WITH_DOCS:-}" ]; then
   $PY src/06_figures.py; $PY src/07_architecture_diagram.py; $PY src/08_model_diagram.py
-  $PY bi/tableau/build_twb.py
 fi
 echo "Pipeline hoàn tất. Chạy demo: streamlit run app/streamlit_app.py"

@@ -1,5 +1,5 @@
 """
-BƯỚC 5 – XUẤT STAR SCHEMA cho Tableau / Power BI + dataset mẫu
+BƯỚC 5 – XUẤT STAR SCHEMA cho Power BI + dataset mẫu
 --------------------------------------------------------------
 data/bi/:  dim_date, dim_ticker, dim_sector, fact_ticker_month, fact_sector_daily, fact_market_daily,
            fact_strategy_monthly, fact_ticker_year, kpi_ticker, kpi_sector, sector_year, sector_corr, market_regime

@@ -10,7 +10,7 @@ RAW_DIR = DATA_DIR / "raw"            # landing zone: JSON gốc từ API
 BRONZE_DIR = DATA_DIR / "bronze"      # Parquet sau khi đọc & chuẩn hoá schema
 SILVER_DIR = DATA_DIR / "silver"      # Parquet đã làm sạch + feature
 GOLD_DIR = DATA_DIR / "gold"          # bảng phân tích/KPI (Parquet + CSV)
-BI_DIR = DATA_DIR / "bi"              # star-schema CSV cho Tableau / Power BI
+BI_DIR = DATA_DIR / "bi"              # star-schema CSV cho Power BI
 SAMPLE_DIR = DATA_DIR / "sample"
 REF_DIR = ROOT / "config"             # bảng tham chiếu tĩnh (ICB mapping)
 

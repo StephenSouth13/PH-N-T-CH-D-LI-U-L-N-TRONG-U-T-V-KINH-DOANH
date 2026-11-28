@@ -61,7 +61,7 @@ def page_setup():
     with st.sidebar:
         st.markdown("### 📊 VN Stock Big Data")
         st.caption("HOSE + HNX · 2015 → 27/11/2026 · PySpark pipeline")
-        st.caption("Nhóm ___ · UEH · Phân tích dữ liệu lớn trong đầu tư & kinh doanh")
+        st.caption("Quách Thành Long · UEH · Phân tích dữ liệu lớn trong đầu tư & kinh doanh")
 
 def insight(text: str):
     st.markdown(f"<div class='insight'>💡 {text}</div>", unsafe_allow_html=True)

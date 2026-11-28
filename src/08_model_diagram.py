@@ -31,7 +31,7 @@ for a, b in [("dim_date", "fact_market_daily"), ("dim_date", "fact_sector_daily"
 ax.annotate("", (pos["dim_ticker"][0] + 1.5, pos["dim_ticker"][2] - .5), (pos["dim_sector"][0] - 1.5, pos["dim_sector"][2] - .5),
             arrowprops=dict(arrowstyle="-|>", color="#555", lw=1.2, ls="--"))
 ax.text(18.1, 5.3, "(bảng độc lập – backtest)", ha="center", fontsize=8, color="#F28C28")
-ax.text(9.7, 9.9, "Star schema cho Tableau / Power BI (data/bi) – mũi tên: 1 → nhiều", ha="center", fontsize=13, weight="bold", color="#0B3D91")
+ax.text(9.7, 9.9, "Star schema cho Power BI (data/bi) – mũi tên: 1 → nhiều", ha="center", fontsize=13, weight="bold", color="#0B3D91")
 for p in [ROOT / "bi" / "powerbi" / "model_diagram.png", ROOT / "docs" / "figures" / "f23_star_schema.png"]:
     fig.savefig(p, dpi=150, bbox_inches="tight")
 print("ok")
